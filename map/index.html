@@ -4702,7 +4702,29 @@ function drawMtrRouteLine(pLat, pLng, mLat, mLng, pName, mName) {
   if (proj && proj.nearest_mtr && proj.nearest_mtr.route_geometry && proj.nearest_mtr.route_geometry.coordinates) {
     coords = proj.nearest_mtr.route_geometry.coordinates.map(c => [c[1], c[0]]);
   } else {
-    coords = [[pLat, pLng], [mLat, mLng]];
+    let targetLat = Number(mLat);
+    let targetLng = Number(mLng);
+    if (!Number.isFinite(targetLat) || !Number.isFinite(targetLng)) {
+      let fallbackSt = null;
+      if (typeof mtrStationsData !== 'undefined' && Array.isArray(mtrStationsData)) {
+        if (mName) {
+          fallbackSt = mtrStationsData.find(st => (st.station_name_cn || '').includes(mName) || (st.name || '').includes(mName));
+        }
+        if (!fallbackSt && typeof findClosestMtrStation === 'function') {
+          const res = findClosestMtrStation(pLat, pLng);
+          if (res && res.station) fallbackSt = res.station;
+        }
+      }
+      if (fallbackSt) {
+        targetLat = Number(fallbackSt.lat);
+        targetLng = Number(fallbackSt.lng);
+      }
+    }
+    if (!Number.isFinite(pLat) || !Number.isFinite(pLng) || !Number.isFinite(targetLat) || !Number.isFinite(targetLng)) {
+      if (typeof showToast === 'function') showToast('⚠️ 暂缺该站点坐标，无法绘制导航线');
+      return false;
+    }
+    coords = [[pLat, pLng], [targetLat, targetLng]];
   }
 
   currentRouteLine = L.polyline(coords, {
@@ -4714,6 +4736,7 @@ function drawMtrRouteLine(pLat, pLng, mLat, mLng, pName, mName) {
 
   currentRouteProjName = pName;
   map.fitBounds(currentRouteLine.getBounds(), { padding: [80, 80] });
+  return true;
 }
 
 function toggleMtrRoute(pName) {
@@ -4724,8 +4747,8 @@ function toggleMtrRoute(pName) {
     const proj = projectsData.find(p => p.name === pName);
     if (!proj || !proj.nearest_mtr) return;
     const mtr = proj.nearest_mtr;
-    drawMtrRouteLine(proj.lat, proj.lng, mtr.nearest_mtr_lat, mtr.nearest_mtr_lng, proj.name, mtr.nearest_mtr_cn);
-    updateCornerRouteBtnState(pName, true);
+    const ok = drawMtrRouteLine(proj.lat, proj.lng, mtr.nearest_mtr_lat, mtr.nearest_mtr_lng, proj.name, mtr.nearest_mtr_cn);
+    if (ok) updateCornerRouteBtnState(pName, true);
   }
 }
 
