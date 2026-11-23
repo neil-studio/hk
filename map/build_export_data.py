@@ -641,6 +641,8 @@ def main():
             return {
                 "nearest_mtr_cn": closest["station_name_zh"],
                 "nearest_mtr_lines": closest["lines"],
+                "nearest_mtr_lat": closest["lat"],
+                "nearest_mtr_lng": closest["lng"],
                 "dist_straight_m": s_d,
                 "dist_walk_m": w_d,
                 "walk_time_min": round(w_d / 75.0, 1)
@@ -694,6 +696,17 @@ def main():
                         p["lat"], p["lng"] = db_pair
                         p["nearest_mtr"] = get_nearest_mtr_info(db_pair[0], db_pair[1])
                         print(f"📍 已将兜底坐标项目 [{p.get('name')}] 校准为数据库精确坐标: {db_pair[0]}, {db_pair[1]} (最近地铁: {p['nearest_mtr']['nearest_mtr_cn']}站 步行约{p['nearest_mtr']['walk_time_min']}分钟)")
+                nm = p.get("nearest_mtr")
+                if isinstance(nm, dict) and (nm.get("nearest_mtr_lat") is None or nm.get("nearest_mtr_lng") is None):
+                    st_name = (nm.get("nearest_mtr_cn") or "").strip()
+                    matched_st = next((s for s in SUBWAY_STATIONS if s["station_name_zh"] == st_name), None)
+                    if matched_st:
+                        nm["nearest_mtr_lat"] = matched_st["lat"]
+                        nm["nearest_mtr_lng"] = matched_st["lng"]
+                    else:
+                        filled = get_nearest_mtr_info(float(p["lat"]), float(p["lng"]))
+                        nm["nearest_mtr_lat"] = filled["nearest_mtr_lat"]
+                        nm["nearest_mtr_lng"] = filled["nearest_mtr_lng"]
 
         for dj_name, dj_proj in data_json_map.items():
             if dj_name not in existing_pnames:

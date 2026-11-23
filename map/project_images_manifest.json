@@ -229,6 +229,16 @@
     "hd_height": 787,
     "aspect_ratio": 0.666
   },
+  "Oasis Kai Tak": {
+    "original": "images/projects/original/Oasis Kai Tak/OASIS KAI TAK.png",
+    "hd": "images/projects/hd/Oasis Kai Tak.webp",
+    "thumb": "images/projects/thumb/Oasis Kai Tak.webp",
+    "width": 1516,
+    "height": 852,
+    "hd_width": 1516,
+    "hd_height": 852,
+    "aspect_ratio": 1.779
+  },
   "One Eighty": {
     "original": "images/projects/original/One Eight/One Eight.jpg",
     "hd": "images/projects/hd/One Eighty.webp",
@@ -308,16 +318,6 @@
     "hd_width": 978,
     "hd_height": 1600,
     "aspect_ratio": 0.611
-  },
-  "Upper Prince": {
-    "original": "images/projects/original/Upper Prince/Upper Prince.jpg",
-    "hd": "images/projects/hd/Upper Prince.webp",
-    "thumb": "images/projects/thumb/Upper Prince.webp",
-    "width": 1920,
-    "height": 1440,
-    "hd_width": 1600,
-    "hd_height": 1200,
-    "aspect_ratio": 1.333
   },
   "VAU Residence": {
     "original": "images/projects/original/VAU Residence/VAU Residence.jpg",
@@ -519,6 +519,16 @@
     "hd_height": 1194,
     "aspect_ratio": 0.75
   },
+  "倚南": {
+    "original": "images/projects/original/倚南/倚南.png",
+    "hd": "images/projects/hd/倚南.webp",
+    "thumb": "images/projects/thumb/倚南.webp",
+    "width": 1280,
+    "height": 1920,
+    "hd_width": 1067,
+    "hd_height": 1600,
+    "aspect_ratio": 0.667
+  },
   "傲华": {
     "original": "images/projects/original/傲华/傲华.tiff",
     "hd": "images/projects/hd/傲华.webp",
@@ -668,6 +678,16 @@
     "hd_width": 949,
     "hd_height": 1600,
     "aspect_ratio": 0.593
+  },
+  "君柏": {
+    "original": "images/projects/original/君柏/君柏.png",
+    "hd": "images/projects/hd/君柏.webp",
+    "thumb": "images/projects/thumb/君柏.webp",
+    "width": 434,
+    "height": 600,
+    "hd_width": 434,
+    "hd_height": 600,
+    "aspect_ratio": 0.723
   },
   "君誉峰": {
     "original": "images/projects/original/君誉峰/君誉峰.png",
@@ -858,6 +878,16 @@
     "hd_width": 1600,
     "hd_height": 866,
     "aspect_ratio": 1.848
+  },
+  "太子壹号": {
+    "original": "images/projects/original/太子壹号/Upper Prince.jpg",
+    "hd": "images/projects/hd/太子壹号.webp",
+    "thumb": "images/projects/thumb/太子壹号.webp",
+    "width": 1920,
+    "height": 1440,
+    "hd_width": 1600,
+    "hd_height": 1200,
+    "aspect_ratio": 1.333
   },
   "太子道西233号": {
     "original": "images/projects/original/太子道西233号/太子道西233号.jpg",
@@ -1189,6 +1219,16 @@
     "hd_height": 1200,
     "aspect_ratio": 1.333
   },
+  "津汇": {
+    "original": "images/projects/original/津汇/津汇.png",
+    "hd": "images/projects/hd/津汇.webp",
+    "thumb": "images/projects/thumb/津汇.webp",
+    "width": 1024,
+    "height": 778,
+    "hd_width": 1024,
+    "hd_height": 778,
+    "aspect_ratio": 1.316
+  },
   "浅水湾108": {
     "original": "images/projects/original/浅水湾108/浅水湾108.jpg",
     "hd": "images/projects/hd/浅水湾108.webp",
@@ -1428,6 +1468,16 @@
     "hd_width": 908,
     "hd_height": 1600,
     "aspect_ratio": 0.567
+  },
+  "皓畋": {
+    "original": "images/projects/original/皓畋/皓畋.jpg",
+    "hd": "images/projects/hd/皓畋.webp",
+    "thumb": "images/projects/thumb/皓畋.webp",
+    "width": 1181,
+    "height": 787,
+    "hd_width": 1181,
+    "hd_height": 787,
+    "aspect_ratio": 1.501
   },
   "红山半岛 - B区": {
     "original": "images/projects/original/红山半岛/红山半岛.png",
