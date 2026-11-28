@@ -72866,9 +72866,9 @@
     "min_price_wan": null,
     "sqft_price_desc": "",
     "main_layout": "",
-    "reason": "",
-    "mainland_selling_points": "",
-    "developer": "香港品牌发展商",
+    "reason": "1、佳明集团港岛北角稀缺纯两房精品：由佳明集团匠心打造，坐落北角建华街 57 号（堡垒街 66 号），全盘仅 46 伙，全数规划 383 至 388 平方呎实用 2 房（含 2 伙顶层连天台特色户），精准填补港岛核心区优质细中型两房供应缺口。\n2、一梯两伙高私隐与 3.5 米舒阔层高：采用罕见「一梯两伙」低密私隐布局，层与层之间高度最高达 3.5 米，无玄关长形大厅配开放式厨房，空间实用率与采光通风表现突出，首推即获大手买家全层扫货。\n3、双线地铁枢纽与 14 名校网成熟商圈：步行约 3-4 分钟即达港铁北角站（港岛线及将军澳线双线交汇），快速通达铜锣湾、金钟及东九龙；尽享北角汇及英皇道醇熟配套，隶属港岛 14 小学校网。",
+    "mainland_selling_points": "1、佳明集团港岛北角稀缺纯两房精品：由佳明集团匠心打造，坐落北角建华街 57 号（堡垒街 66 号），全盘仅 46 伙，全数规划 383 至 388 平方呎实用 2 房（含 2 伙顶层连天台特色户），精准填补港岛核心区优质细中型两房供应缺口。\n2、一梯两伙高私隐与 3.5 米舒阔层高：采用罕见「一梯两伙」低密私隐布局，层与层之间高度最高达 3.5 米，无玄关长形大厅配开放式厨房，空间实用率与采光通风表现突出，首推即获大手买家全层扫货。\n3、双线地铁枢纽与 14 名校网成熟商圈：步行约 3-4 分钟即达港铁北角站（港岛线及将军澳线双线交汇），快速通达铜锣湾、金钟及东九龙；尽享北角汇及英皇道醇熟配套，隶属港岛 14 小学校网。",
+    "developer": "佳明集团",
     "completion_date": "预计2027年入伙",
     "sales_control_summary": [
       {
@@ -72880,21 +72880,21 @@
       }
     ],
     "recent_transactions": [],
-    "address": "",
+    "address": "建华街57号",
     "main_area": "",
     "micro_district": "",
     "micro_district_en": "",
-    "primary_school_net": "",
-    "secondary_school_net": "",
-    "school_net": "",
+    "primary_school_net": "14校网",
+    "secondary_school_net": "东区校网",
+    "school_net": "14校网",
     "max_price_wan": null,
     "has_price_data": false,
     "tower_count": 1,
-    "selling_points": "",
+    "selling_points": "1、佳明集团港岛北角稀缺纯两房精品：由佳明集团匠心打造，坐落北角建华街 57 号（堡垒街 66 号），全盘仅 46 伙，全数规划 383 至 388 平方呎实用 2 房（含 2 伙顶层连天台特色户），精准填补港岛核心区优质细中型两房供应缺口。\n2、一梯两伙高私隐与 3.5 米舒阔层高：采用罕见「一梯两伙」低密私隐布局，层与层之间高度最高达 3.5 米，无玄关长形大厅配开放式厨房，空间实用率与采光通风表现突出，首推即获大手买家全层扫货。\n3、双线地铁枢纽与 14 名校网成熟商圈：步行约 3-4 分钟即达港铁北角站（港岛线及将军澳线双线交汇），快速通达铜锣湾、金钟及东九龙；尽享北角汇及英皇道醇熟配套，隶属港岛 14 小学校网。",
     "property_positioning": "🏡 自住型产品",
-    "core_pros": "",
-    "quantified_cons": "",
-    "commute_guidance": "",
+    "core_pros": "★ 北角建华街一梯两伙稀缺纯两房精品\n🚇【轨交】步行约 3-4 分钟即达港铁北角站（港岛线及将军澳线双线枢纽）\n🛍️【商业】邻近/周边 1.5km 聚合北角汇等大型地标商圈与英皇道成熟配套",
+    "quantified_cons": "🏢【社区】属单幢精致物业（共46伙），不设住客会所及住宅车位\n🎓【校网】非传统四大名校网（所属14校网，升学建议搭配优质私立或国际学校）\n⏳【交付】属预售楼花阶段（预计2027年交付，需等待工程竣工）",
+    "commute_guidance": "步行约 265米 (4分) 到北角站\n港铁 5站达金钟 | 🚅 高铁 6站\n✈️ 机场约 36分 | 🚘 皇岗口岸 35分*",
     "is_coming_soon": false,
     "marketing_url": "https://drive.google.com/drive/search?q=type%3Afolder%20parent%3A15tRwSlG1VTOKuEyj-H131zpNK6v6MY04%20%22%E6%B8%AF%E5%B2%9B-%E5%8C%97%E8%A7%92-%E6%98%8E%E7%BF%98%E5%B3%B0%22",
     "has_marketing_materials": false,
@@ -72903,7 +72903,12 @@
     "tower_names": [
       "明翘峰"
     ],
-    "is_tender_project": true
+    "is_tender_project": true,
+    "comparison_commute": {
+      "line1": "步行约 265米 (4分) 到北角站",
+      "line2": "港铁 5站达金钟 | 🚅 高铁 6站",
+      "line3": "✈️ 机场约 36分 | 🚘 皇岗口岸 35分*"
+    }
   },
   {
     "name": "瀚澄",
@@ -72945,9 +72950,9 @@
     "min_price_wan": null,
     "sqft_price_desc": "",
     "main_layout": "",
-    "reason": "",
-    "mainland_selling_points": "",
-    "developer": "香港品牌发展商",
+    "reason": "1、新加坡基金打造南区临海精品：由新加坡房地产投资基金 SC Capital Partners 主导发展，坐落鸭脷洲平澜街 2 号，全盘 1 座共 82 伙，实用面积 186 至 503 平方呎，涵盖开放式至 3 房多元户型，全数单位可享香港仔海峡与海滨长廊景致。\n2、步行约 5 分钟直达利东站枢纽：距离港铁南港岛线利东站仅约 386 米（步行约 5 分钟），3 站极速直达金钟核心金融区、5 站连通高铁西九龙站，高效接驳港岛与大湾区。\n3、成熟滨海生活圈与南区国际学府：坐享鸭脷洲大街成熟民生配套，数分钟车程即达黄竹坑 51 万呎地标商场 THE SOUTHSIDE，邻近新加坡国际学校、加拿大国际学校等南区顶尖名校，兼具高租金回报与自住便利。",
+    "mainland_selling_points": "1、新加坡基金打造南区临海精品：由新加坡房地产投资基金 SC Capital Partners 主导发展，坐落鸭脷洲平澜街 2 号，全盘 1 座共 82 伙，实用面积 186 至 503 平方呎，涵盖开放式至 3 房多元户型，全数单位可享香港仔海峡与海滨长廊景致。\n2、步行约 5 分钟直达利东站枢纽：距离港铁南港岛线利东站仅约 386 米（步行约 5 分钟），3 站极速直达金钟核心金融区、5 站连通高铁西九龙站，高效接驳港岛与大湾区。\n3、成熟滨海生活圈与南区国际学府：坐享鸭脷洲大街成熟民生配套，数分钟车程即达黄竹坑 51 万呎地标商场 THE SOUTHSIDE，邻近新加坡国际学校、加拿大国际学校等南区顶尖名校，兼具高租金回报与自住便利。",
+    "developer": "SC Capital Partners",
     "completion_date": "预计2027年入伙",
     "sales_control_summary": [
       {
@@ -72980,21 +72985,21 @@
       }
     ],
     "recent_transactions": [],
-    "address": "",
+    "address": "平澜街2号",
     "main_area": "",
     "micro_district": "",
     "micro_district_en": "",
-    "primary_school_net": "",
-    "secondary_school_net": "",
-    "school_net": "",
+    "primary_school_net": "18校网",
+    "secondary_school_net": "南区校网",
+    "school_net": "18校网",
     "max_price_wan": null,
     "has_price_data": false,
     "tower_count": 1,
-    "selling_points": "",
-    "property_positioning": "🏡 自住型产品",
-    "core_pros": "",
-    "quantified_cons": "",
-    "commute_guidance": "",
+    "selling_points": "1、新加坡基金打造南区临海精品：由新加坡房地产投资基金 SC Capital Partners 主导发展，坐落鸭脷洲平澜街 2 号，全盘 1 座共 82 伙，实用面积 186 至 503 平方呎，涵盖开放式至 3 房多元户型，全数单位可享香港仔海峡与海滨长廊景致。\n2、步行约 5 分钟直达利东站枢纽：距离港铁南港岛线利东站仅约 386 米（步行约 5 分钟），3 站极速直达金钟核心金融区、5 站连通高铁西九龙站，高效接驳港岛与大湾区。\n3、成熟滨海生活圈与南区国际学府：坐享鸭脷洲大街成熟民生配套，数分钟车程即达黄竹坑 51 万呎地标商场 THE SOUTHSIDE，邻近新加坡国际学校、加拿大国际学校等南区顶尖名校，兼具高租金回报与自住便利。",
+    "property_positioning": "⚖️ 投资自住兼顾",
+    "core_pros": "★ 港岛南区鸭脷洲平澜街全海景精品新盘\n🚇【轨交】步行约 5 分钟即达港铁利东站（3站直达金钟金融腹地）\n🛍️【商业】邻近鸭脷洲大街成熟商圈，周边 1.5km 聚合 The Southside 大型地标商场",
+    "quantified_cons": "🏢【社区】属单幢精致物业（共82伙），公用绿化及大型会所相对小巧\n🎓【校网】非传统四大名校网（所属18校网，升学建议搭配优质私立或国际学校）\n⏳【交付】属预售楼花阶段（预计2027年交付，需等待工程竣工）",
+    "commute_guidance": "步行约 386米 (5分) 到利东站\n港铁 3站达金钟 | 🚅 高铁 5站\n✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*",
     "is_coming_soon": false,
     "marketing_url": "https://drive.google.com/drive/search?q=type%3Afolder%20parent%3A15tRwSlG1VTOKuEyj-H131zpNK6v6MY04%20%22%E6%B8%AF%E5%B2%9B-%E9%A6%99%E6%B8%AF%E4%BB%94%E5%8F%8A%E9%B8%AD%E8%84%B7%E6%B4%B2-%E7%80%9A%E6%BE%84%22",
     "has_marketing_materials": false,
@@ -73003,6 +73008,11 @@
     "tower_names": [
       "瀚澄"
     ],
-    "is_tender_project": true
+    "is_tender_project": true,
+    "comparison_commute": {
+      "line1": "步行约 386米 (5分) 到利东站",
+      "line2": "港铁 3站达金钟 | 🚅 高铁 5站",
+      "line3": "✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*"
+    }
   }
 ]
