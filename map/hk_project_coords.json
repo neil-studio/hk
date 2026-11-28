@@ -67668,7 +67668,7 @@
         ]
       }
     },
-    "developer": "恒基兆业",
+    "developer": "恒基兆業",
     "completion_date": "预计2027年入伙",
     "sales_control_summary": [
       {
@@ -68201,7 +68201,7 @@
         ]
       }
     },
-    "developer": "新鸿基",
+    "developer": "新鴻基",
     "is_coming_soon": false,
     "coord_status": "verified",
     "is_suspended": false,
@@ -68459,7 +68459,7 @@
         ]
       }
     },
-    "developer": "新鸿基",
+    "developer": "新鴻基",
     "is_coming_soon": false,
     "coord_status": "verified",
     "is_suspended": false,
@@ -68741,7 +68741,7 @@
         ]
       }
     },
-    "developer": "恒基兆业",
+    "developer": "恒基兆業",
     "is_coming_soon": false,
     "coord_status": "verified",
     "is_suspended": false,
@@ -69759,7 +69759,7 @@
         ]
       }
     },
-    "developer": "恒基兆业",
+    "developer": "恒基兆業",
     "is_coming_soon": false,
     "coord_status": "verified",
     "is_suspended": false,
@@ -70340,7 +70340,7 @@
         ]
       }
     },
-    "developer": "恒基兆业",
+    "developer": "恒基兆業",
     "is_coming_soon": false,
     "coord_status": "verified",
     "is_suspended": false,
@@ -70715,7 +70715,7 @@
         ]
       }
     },
-    "developer": "新鸿基 / 嘉里 / 百利保",
+    "developer": "新鴻基 / 嘉里 / 百利保",
     "is_coming_soon": false,
     "coord_status": "verified",
     "is_suspended": false,
@@ -71734,7 +71734,7 @@
     "main_layout": "",
     "reason": "",
     "mainland_selling_points": "1、会德丰启德城中心低密度河畔标杆：由会德丰地产打造，坐落启德城中心沐宁街10号，8座共648伙，包含高座及低座住宅，主打都会绿洲与启德河畔景观。\n2、步行约3.9分钟直达港铁启德站：紧邻屯马线启德站（直线约223米），快速串联九龙东、尖沙咀及红磡金钟核心商务区。\n3、坐享34名校网与启德千亿级商圈红利：纳入34小学及九龙城中学名校网，步行即达AIRSIDE、双子汇（The Twins）及启德体育园等旗舰商业文体地标。",
-    "developer": "会德丰",
+    "developer": "會德豐",
     "completion_date": "现楼发售 (已入伙)",
     "sales_control_summary": [
       {
@@ -71963,7 +71963,7 @@
     "main_layout": "",
     "reason": "",
     "mainland_selling_points": "1、长实亚皆老街传统豪宅地段大宅：由长江实业开发，位于九龙城区核心干道亚皆老街204号，6座仅规划228伙，整体社区圈层纯粹低密。\n2、34名校网核心腹地护城河：位处34小学名校网及九龙城中学校网核心区域，周边名校林立，长期受高净值家庭客户青睐。\n3、现楼发售兼邻近宋皇台站：已属成熟现楼（2016年落成），步行约7.5分钟可达屯马线宋皇台站，兼享九龙城与旺角东双商圈生活便利。",
-    "developer": "长江实业",
+    "developer": "長江實業",
     "completion_date": "现楼发售 (已入伙)",
     "sales_control_summary": [
       {
@@ -72174,7 +72174,7 @@
     "main_layout": "",
     "reason": "",
     "mainland_selling_points": "1、市建局联合打造土瓜湾市区重建精品：由宝声集团、其士集团及市建局合作发展，单幢式175伙精巧设计，坐落九龙城道与浙江街交界成熟生活区。\n2、步行约3分钟超近距离接驳土瓜湾站：直线距港铁土瓜湾站仅约175米（步行约3.0分钟），屯马线通勤极度便捷，4站即可换乘直抵港岛核心区。\n3、34名校网低门槛入场之选：同享九龙城34小学及九龙城中学优质校网资源，兼具市区成熟民生配套与高租务需求支撑。",
-    "developer": "宝声集团 / 其士集团 / 市区重建局",
+    "developer": "寶聲集團 / 其士集團 / 市區重建局",
     "completion_date": "现楼发售 (即买即住)",
     "sales_control_summary": [
       {
@@ -72336,7 +72336,7 @@
     "main_layout": "",
     "reason": "",
     "mainland_selling_points": "1、恒基兆业南港岛精品临海住宅：由恒基兆业开发，坐落鸭脷洲大街68号，单幢仅106伙高私密度设计，中高层可享香港仔避风塘及鸭脷洲海景。\n2、步行约4.1分钟直达港铁利东站：直线距南港岛线利东站仅约239米（步行约4.1分钟），约3-4站即达金钟核心换乘枢纽，通勤港岛中环极其高效。\n3、现楼发售兼享鸭脷洲成熟海滨生活圈：2017年落成现楼，尊家管业管理，楼下即拥鸭脷洲大街餐饮美食、风之塔海滨公园及邻近The Southside商圈。",
-    "developer": "恒基兆业",
+    "developer": "恒基兆業",
     "completion_date": "现楼发售 (已入伙)",
     "sales_control_summary": [
       {
@@ -72838,8 +72838,81 @@
       "nearest_mtr_lat": 22.2912,
       "nearest_mtr_lng": 114.2001,
       "dist_straight_m": 204,
-      "dist_walk_m": 265,
-      "walk_time_min": 3.5
+      "dist_walk_m": 270,
+      "walk_time_min": 3.6,
+      "route_geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.198584,
+            22.290064
+          ],
+          [
+            114.198636,
+            22.290075
+          ],
+          [
+            114.19866,
+            22.290076
+          ],
+          [
+            114.198639,
+            22.290159
+          ],
+          [
+            114.198613,
+            22.290262
+          ],
+          [
+            114.198799,
+            22.290297
+          ],
+          [
+            114.19885,
+            22.290312
+          ],
+          [
+            114.198754,
+            22.290696
+          ],
+          [
+            114.198732,
+            22.290784
+          ],
+          [
+            114.198949,
+            22.290827
+          ],
+          [
+            114.199018,
+            22.290842
+          ],
+          [
+            114.199122,
+            22.290864
+          ],
+          [
+            114.199102,
+            22.290943
+          ],
+          [
+            114.199096,
+            22.290968
+          ],
+          [
+            114.19909,
+            22.290995
+          ],
+          [
+            114.199875,
+            22.291158
+          ],
+          [
+            114.200099,
+            22.291204
+          ]
+        ]
+      }
     },
     "sell_status": "on_sale",
     "sell_status_cn": "出售中",
@@ -72894,7 +72967,7 @@
     "property_positioning": "🏡 自住型产品",
     "core_pros": "★ 北角建华街一梯两伙稀缺纯两房精品\n🚇【轨交】步行约 3-4 分钟即达港铁北角站（港岛线及将军澳线双线枢纽）\n🛍️【商业】邻近/周边 1.5km 聚合北角汇等大型地标商圈与英皇道成熟配套",
     "quantified_cons": "🏢【社区】属单幢精致物业（共46伙），不设住客会所及住宅车位\n🎓【校网】非传统四大名校网（所属14校网，升学建议搭配优质私立或国际学校）\n⏳【交付】属预售楼花阶段（预计2027年交付，需等待工程竣工）",
-    "commute_guidance": "步行约 265米 (4分) 到北角站\n港铁 5站达金钟 | 🚅 高铁 6站\n✈️ 机场约 36分 | 🚘 皇岗口岸 35分*",
+    "commute_guidance": "步行约 270米 (4分) 到北角站\n港铁 5站达金钟 | 🚅 高铁 6站\n✈️ 机场约 36分 | 🚘 皇岗口岸 35分*",
     "is_coming_soon": false,
     "marketing_url": "https://drive.google.com/drive/search?q=type%3Afolder%20parent%3A15tRwSlG1VTOKuEyj-H131zpNK6v6MY04%20%22%E6%B8%AF%E5%B2%9B-%E5%8C%97%E8%A7%92-%E6%98%8E%E7%BF%98%E5%B3%B0%22",
     "has_marketing_materials": false,
@@ -72905,7 +72978,7 @@
     ],
     "is_tender_project": true,
     "comparison_commute": {
-      "line1": "步行约 265米 (4分) 到北角站",
+      "line1": "步行约 270米 (4分) 到北角站",
       "line2": "港铁 5站达金钟 | 🚅 高铁 6站",
       "line3": "✈️ 机场约 36分 | 🚘 皇岗口岸 35分*"
     }
@@ -72922,8 +72995,65 @@
       "nearest_mtr_lat": 22.2422,
       "nearest_mtr_lng": 114.1563,
       "dist_straight_m": 297,
-      "dist_walk_m": 386,
-      "walk_time_min": 5.1
+      "dist_walk_m": 449,
+      "walk_time_min": 6.0,
+      "route_geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.156637,
+            22.244908
+          ],
+          [
+            114.156542,
+            22.244875
+          ],
+          [
+            114.156612,
+            22.244686
+          ],
+          [
+            114.156442,
+            22.244629
+          ],
+          [
+            114.156406,
+            22.244617
+          ],
+          [
+            114.156512,
+            22.244347
+          ],
+          [
+            114.15606,
+            22.244187
+          ],
+          [
+            114.155303,
+            22.243926
+          ],
+          [
+            114.15532,
+            22.243888
+          ],
+          [
+            114.155241,
+            22.243861
+          ],
+          [
+            114.155333,
+            22.243651
+          ],
+          [
+            114.15537,
+            22.243572
+          ],
+          [
+            114.156177,
+            22.24214
+          ]
+        ]
+      }
     },
     "sell_status": "registration",
     "sell_status_cn": "意向登記",
@@ -72999,7 +73129,7 @@
     "property_positioning": "⚖️ 投资自住兼顾",
     "core_pros": "★ 港岛南区鸭脷洲平澜街全海景精品新盘\n🚇【轨交】步行约 5 分钟即达港铁利东站（3站直达金钟金融腹地）\n🛍️【商业】邻近鸭脷洲大街成熟商圈，周边 1.5km 聚合 The Southside 大型地标商场",
     "quantified_cons": "🏢【社区】属单幢精致物业（共82伙），公用绿化及大型会所相对小巧\n🎓【校网】非传统四大名校网（所属18校网，升学建议搭配优质私立或国际学校）\n⏳【交付】属预售楼花阶段（预计2027年交付，需等待工程竣工）",
-    "commute_guidance": "步行约 386米 (5分) 到利东站\n港铁 3站达金钟 | 🚅 高铁 5站\n✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*",
+    "commute_guidance": "步行约 449米 (6分) 到利东站\n港铁 3站达金钟 | 🚅 高铁 5站\n✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*",
     "is_coming_soon": false,
     "marketing_url": "https://drive.google.com/drive/search?q=type%3Afolder%20parent%3A15tRwSlG1VTOKuEyj-H131zpNK6v6MY04%20%22%E6%B8%AF%E5%B2%9B-%E9%A6%99%E6%B8%AF%E4%BB%94%E5%8F%8A%E9%B8%AD%E8%84%B7%E6%B4%B2-%E7%80%9A%E6%BE%84%22",
     "has_marketing_materials": false,
@@ -73010,7 +73140,7 @@
     ],
     "is_tender_project": true,
     "comparison_commute": {
-      "line1": "步行约 386米 (5分) 到利东站",
+      "line1": "步行约 449米 (6分) 到利东站",
       "line2": "港铁 3站达金钟 | 🚅 高铁 5站",
       "line3": "✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*"
     }

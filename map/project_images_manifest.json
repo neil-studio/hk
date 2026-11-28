@@ -1059,6 +1059,16 @@
     "hd_height": 1264,
     "aspect_ratio": 0.667
   },
+  "明翘峰": {
+    "original": "images/projects/original/明翘峰/明翘峰.png",
+    "hd": "images/projects/hd/明翘峰.webp",
+    "thumb": "images/projects/thumb/明翘峰.webp",
+    "width": 1536,
+    "height": 632,
+    "hd_width": 1536,
+    "hd_height": 632,
+    "aspect_ratio": 2.43
+  },
   "映居": {
     "original": "images/projects/original/映居/映居.png",
     "hd": "images/projects/hd/映居.webp",
@@ -1388,6 +1398,16 @@
     "hd_width": 1586,
     "hd_height": 1300,
     "aspect_ratio": 1.22
+  },
+  "瀚澄": {
+    "original": "images/projects/original/瀚澄/瀚澄.png",
+    "hd": "images/projects/hd/瀚澄.webp",
+    "thumb": "images/projects/thumb/瀚澄.webp",
+    "width": 1244,
+    "height": 864,
+    "hd_width": 1244,
+    "hd_height": 864,
+    "aspect_ratio": 1.44
   },
   "环角道7号、9号及11号": {
     "original": "images/projects/original/环角道7号、9号及11号/环角道7号、9号及11号.png",

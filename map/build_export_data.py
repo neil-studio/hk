@@ -184,19 +184,85 @@ def fmt_uprice(u):
     except:
         return str(u)
 
-def extract_developer(pname="", text="", dev_map=None):
+def _decode_valhalla_polyline(encoded):
+    """Decode Valhalla 6-precision encoded polyline into GeoJSON [lng, lat] coordinates."""
+    coords = []
+    idx, lat, lng = 0, 0, 0
+    while idx < len(encoded):
+        for is_lng in (False, True):
+            shift, result = 0, 0
+            while True:
+                b = ord(encoded[idx]) - 63
+                idx += 1
+                result |= (b & 0x1F) << shift
+                shift += 5
+                if b < 0x20:
+                    break
+            delta = ~(result >> 1) if (result & 1) else (result >> 1)
+            if is_lng:
+                lng += delta
+            else:
+                lat += delta
+        coords.append([round(lng / 1e6, 6), round(lat / 1e6, 6)])
+    return coords
+
+def fetch_osrm_walk(from_lat, from_lng, to_lat, to_lng):
+    """Fetch real pedestrian walking route: prefer Valhalla pedestrian router, fallback to OSRM."""
+    try:
+        import requests
+        v_payload = {
+            'locations': [{'lat': from_lat, 'lon': from_lng}, {'lat': to_lat, 'lon': to_lng}],
+            'costing': 'pedestrian',
+            'directions_options': {'units': 'kilometers'}
+        }
+        rv = requests.post('https://valhalla1.openstreetmap.de/route', json=v_payload, timeout=12)
+        if rv.status_code == 200:
+            data = rv.json()
+            legs = (data.get('trip') or {}).get('legs') or []
+            if legs:
+                dist_m = round(legs[0]['summary']['length'] * 1000)
+                walk_min = round(dist_m / 75.0, 1)
+                coords = _decode_valhalla_polyline(legs[0]['shape'])
+                return {
+                    'dist_walk_m': dist_m,
+                    'walk_time_min': walk_min,
+                    'route_geometry': {'type': 'LineString', 'coordinates': coords}
+                }
+        url = f'https://router.project-osrm.org/route/v1/foot/{from_lng},{from_lat};{to_lng},{to_lat}?overview=full&geometries=geojson'
+        r2 = requests.get(url, headers={'User-Agent': 'HKPropertyMap/1.0'}, timeout=12)
+        if r2.status_code == 200:
+            data = r2.json()
+            if data.get('routes'):
+                route = data['routes'][0]
+                dist_m = round(route['distance'])
+                walk_min = round(dist_m / 75.0, 1)
+                return {
+                    'dist_walk_m': dist_m,
+                    'walk_time_min': walk_min,
+                    'route_geometry': route['geometry']
+                }
+    except Exception as e:
+        print(f"⚠️ 步行路线拉取异常: {e}")
+    return None
+
+def extract_developer(pname="", text="", dev_map=None, existing_dev=""):
+    t_chars = '號峯滙敍灣瓏鑽鑄賢譽啟璽維奧滶蘊匯悅寶應羅壽淺徑賓園華遠藍語區築緹瀧澐雙鑽閣揚晉凱島輝臺連東紅臺豐環學區萬濱嶺軒廣場頭門閣薈'
+    s_chars = '号峰汇叙湾珑钻铸贤誉启玺维奥滶蕴汇悦宝应罗寿浅径宾园华远蓝语区筑缇泷沄双钻阁扬晋凯岛辉台连东红台丰环学区万滨岭轩广场头门阁荟'
+    trans = str.maketrans(t_chars, s_chars)
+    def _norm(s):
+        return str(s or '').translate(trans).replace(' ', '').replace('　', '').replace('．', '.').replace('·', '.').lower()
+
     if dev_map:
         if pname and pname in dev_map:
             return dev_map[pname]
-        t_chars = '號峯滙敍灣瓏鑽鑄賢譽啟璽維奧滶蘊匯悅寶應羅壽淺徑賓園華遠藍語區築緹瀧澐雙鑽閣揚晉凱島輝臺連東紅臺豐環學區萬濱嶺軒廣場頭門閣薈'
-        s_chars = '号峰汇叙湾珑钻铸贤誉启玺维奥滶蕴汇悦宝应罗寿浅径宾园华远蓝语区筑缇泷沄双钻阁扬晋凯岛辉台连东红台丰环学区万滨岭轩广场头门阁荟'
-        trans = str.maketrans(t_chars, s_chars)
-        norm_pn = pname.translate(trans).replace(' ', '').replace('　', '').replace('．', '.').replace('·', '.').lower()
+        norm_pn = _norm(pname)
         if norm_pn in dev_map:
             return dev_map[norm_pn]
         for k, v in dev_map.items():
-            if k and (k == norm_pn or k in norm_pn or norm_pn in k):
+            if k and _norm(k) == norm_pn:
                 return v
+    if existing_dev and existing_dev != "香港品牌发展商":
+        return existing_dev
     if not text:
         return "香港品牌发展商"
     for canonical, aliases in KNOWN_DEVELOPERS:
@@ -1084,8 +1150,27 @@ def main():
             '海瑅湾 I': '信和置业 / 嘉里建设 / 嘉华国际 / 招商置地 / 港铁',
             '海瑅湾 II': '信和置业 / 嘉里建设 / 嘉华国际 / 招商置地 / 港铁',
             '瑅海': '信和置业 / 招商局置地 / 市建局',
+            '明翘峰': '佳明集团',
+            '瀚澄': 'SC Capital Partners',
         }
         res = dict(verified_devs)
+        db_path = os.path.join(PROD_DIR, "楼盘基础信息数据库.db")
+        if os.path.exists(db_path):
+            try:
+                conn = sqlite3.connect(db_path)
+                cur = conn.cursor()
+                cur.execute("SELECT project_name, clean_project_name, developer FROM project_details WHERE developer IS NOT NULL AND developer != ''")
+                for pn, cpn, dev in cur.fetchall():
+                    dev_s = str(dev).strip()
+                    if not dev_s:
+                        continue
+                    for nm in (pn, cpn):
+                        nm_s = str(nm or "").strip()
+                        if nm_s and nm_s not in res:
+                            res[nm_s] = dev_s
+                conn.close()
+            except Exception as e:
+                print("读取楼盘基础信息数据库.db开发商异常:", e)
         excel_path = "/Users/nb/google/Antigravity/工作/运营/楼盘字典/项目列表.xlsx"
         if os.path.exists(excel_path):
             try:
@@ -1232,7 +1317,20 @@ def main():
             dj_p.get("reason", "")
         ]))
 
-        p["developer"] = extract_developer(pname, full_text, project_developer_map)
+        p["developer"] = extract_developer(pname, full_text, project_developer_map, existing_dev=p.get("developer", ""))
+
+        # 🚶 自动补齐缺失的真实步行路网折线 (OSRM)
+        nmtr = p.get("nearest_mtr")
+        if isinstance(nmtr, dict) and not (nmtr.get("route_geometry") or {}).get("coordinates"):
+            p_lat, p_lng = p.get("lat"), p.get("lng")
+            m_lat, m_lng = nmtr.get("nearest_mtr_lat"), nmtr.get("nearest_mtr_lng")
+            if p_lat and p_lng and m_lat and m_lng:
+                walk_res = fetch_osrm_walk(p_lat, p_lng, m_lat, m_lng)
+                if walk_res:
+                    nmtr["dist_walk_m"] = walk_res["dist_walk_m"]
+                    nmtr["walk_time_min"] = walk_res["walk_time_min"]
+                    nmtr["route_geometry"] = walk_res["route_geometry"]
+                    print(f"🚶 已自动补齐 {pname} -> {nmtr.get('nearest_mtr_cn', '')}站真实步行路线: {walk_res['dist_walk_m']}m ({walk_res['walk_time_min']}分)")
 
         # 🏠/⏳ 精确项目生命周期与物业类型（现房 vs 期房）动态时间判定
         norm_pn = pname.translate(trans).replace(" ", "").replace("　", "").replace("．", ".").replace("·", ".").lower()
