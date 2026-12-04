@@ -1332,8 +1332,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 46,
-    "sale_units": 10,
-    "sold_units": 3,
+    "sale_units": 9,
+    "sold_units": 4,
     "priced_units": 0,
     "pending_units": 46,
     "basic_price_desc": "",
@@ -1696,8 +1696,8 @@
       },
       {
         "layout": "4 房",
-        "unsold_count": 22,
-        "on_sale_count": 5,
+        "unsold_count": 21,
+        "on_sale_count": 4,
         "sqft_range": "1322 - 2623 呎",
         "price_range": "招标"
       }
@@ -1712,20 +1712,20 @@
         "date": "2026-11-13"
       },
       {
+        "unit_name": "住宅大楼 - 西翼座 15楼 A室",
+        "layout": "4 房",
+        "sqft": "2217 呎",
+        "price": "1.11 亿",
+        "unit_price": "$50,280/呎",
+        "date": "2026-12-01"
+      },
+      {
         "unit_name": "住宅大楼 - 东翼座 3楼 A室",
         "layout": "4 房",
         "sqft": "1322 呎",
         "price": "4194 万",
         "unit_price": "$31,725/呎",
         "date": "2026-11-07"
-      },
-      {
-        "unit_name": "住宅大楼 - 东翼座 9楼 A室",
-        "layout": "4 房",
-        "sqft": "1322 呎",
-        "price": "4883.1 万",
-        "unit_price": "$36,937/呎",
-        "date": "2026-10-29"
       }
     ],
     "address": "義德道1號",
@@ -1736,7 +1736,7 @@
     "primary_school_net": "41校网",
     "secondary_school_net": "九龍城校网",
     "school_net": "41校网 / 九龍城校网",
-    "max_price_wan": 4883.1,
+    "max_price_wan": 11147.08,
     "has_price_data": true,
     "building_count": 3,
     "selling_points": "1、九龙塘广播道半山珍稀向南大宅：位于九龙塘半山广播道71-75号高地，全盘共46伙，全数单位坐北向南，涵盖大三房、四房及仅2幢独立洋房，采光通透，私隐度极高。\n2、丽新发展匠心打造并获批入伙纸：丽新发展精心打磨的高质感豪宅作品，已获批入伙纸以现楼发售，部分大户配设私人升降机大堂，车位配比超过1:1，完美契合豪宅业主刚需。\n3、顶尖41校网赋能家族教育传承：坐拥九龙顶尖41小学名校网与九龙城中学网，周边传统名校林立，文化底蕴深厚，兼具城市半山清幽景致与核心区名校代际资产价值。",
@@ -1769,12 +1769,12 @@
     "is_suspended": false,
     "stats": {
       "total": 46,
-      "sold": 3,
-      "sale": 10,
+      "sold": 4,
+      "sale": 9,
       "priced": 0,
       "stopped": 0,
       "pending": 33,
-      "sold_rate": 6.5
+      "sold_rate": 8.7
     },
     "stopped_units": 0,
     "is_tender_project": true
@@ -3290,7 +3290,7 @@
     "price_tier": "",
     "total_units": 110,
     "sale_units": 6,
-    "sold_units": 100,
+    "sold_units": 101,
     "priced_units": 1,
     "pending_units": 4,
     "basic_price_desc": "",
@@ -3521,7 +3521,7 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 3,
+        "unsold_count": 2,
         "on_sale_count": 2,
         "sqft_range": "534 - 579 呎",
         "price_range": "1658.2 万 (含招标)"
@@ -3566,20 +3566,20 @@
         "date": "2025-08-26"
       },
       {
+        "unit_name": "128 Waterloo座 11楼 G室",
+        "layout": "2 房",
+        "sqft": "534 呎",
+        "price": "1894.3 万",
+        "unit_price": "$35,474/呎",
+        "date": "2026-11-26"
+      },
+      {
         "unit_name": "128 Waterloo座 20楼 F室",
         "layout": "2 房",
         "sqft": "551 呎",
         "price": "1480 万",
         "unit_price": "$26,860/呎",
         "date": "2026-06-04"
-      },
-      {
-        "unit_name": "128 Waterloo座 18楼 F室",
-        "layout": "2 房",
-        "sqft": "551 呎",
-        "price": "1480 万",
-        "unit_price": "$26,860/呎",
-        "date": "2026-06-03"
       },
       {
         "unit_name": "128 Waterloo座 18楼 D室",
@@ -3669,14 +3669,14 @@
     "is_suspended": false,
     "stats": {
       "total": 110,
-      "sold": 100,
+      "sold": 101,
       "sale": 5,
       "priced": 1,
-      "stopped": 2,
+      "stopped": 1,
       "pending": 2,
-      "sold_rate": 90.9
+      "sold_rate": 91.8
     },
-    "stopped_units": 2,
+    "stopped_units": 1,
     "is_tender_project": false
   },
   {
@@ -4577,8 +4577,8 @@
     "priced_units": 0,
     "pending_units": 47,
     "basic_price_desc": "2房1800万左右、3房2500万起",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$2700万+)",
-    "min_price_wan": 2783.47,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$3200万+)",
+    "min_price_wan": 3245.68,
     "sqft_price_desc": "2万起",
     "main_layout": "800多呎2房、1100-1400呎3房",
     "reason": "1、何文田性价比最高的新房单价22,000起，全大户型设计，圈子纯粹，700~1400尺，两到三房。稀缺私家电梯厅入户，何文田片区唯一3000W内能买到的千尺豪宅2、34小学校网，中学九龙城校网顶级名校资源。",
@@ -4879,20 +4879,20 @@
         "date": "2026-09-23"
       },
       {
-        "unit_name": "1座 15楼 C室",
-        "layout": "3 房",
-        "sqft": "1251 呎",
-        "price": "2871.1 万",
-        "unit_price": "$22,950/呎",
-        "date": "2026-11-26"
-      },
-      {
-        "unit_name": "5座 7楼 B室",
+        "unit_name": "5座 6楼 B室",
         "layout": "3 房",
         "sqft": "1398 呎",
-        "price": "3639.7 万",
-        "unit_price": "$26,035/呎",
-        "date": "2026-11-23"
+        "price": "3271.3 万",
+        "unit_price": "$23,400/呎",
+        "date": "2026-12-01"
+      },
+      {
+        "unit_name": "5座 6楼 A室",
+        "layout": "3 房",
+        "sqft": "1399 呎",
+        "price": "3245.7 万",
+        "unit_price": "$23,200/呎",
+        "date": "2026-12-01"
       },
       {
         "unit_name": "5座 19&20楼 A室",
@@ -4919,7 +4919,7 @@
     "primary_school_net": "34校网",
     "secondary_school_net": "九龍城校网",
     "school_net": "34校网 / 九龍城校网",
-    "max_price_wan": 3639.71,
+    "max_price_wan": 3642.05,
     "has_price_data": true,
     "building_count": 6,
     "selling_points": "1、何文田核心传统豪宅区现楼大宅：坐落九龙传统老牌豪宅常盛街17号，背靠何文田半山清幽环境，现楼发售，实景大宅所见即所得，出入皆为低调富豪与专业精英。\n2、全盘纯大户型设计与极高实用率：主打近900至逾2,500平方呎中大户型及复式大宅，全户型开间阔绰实用，楼底高旷，配设豪华住客双会所及室内恒温泳池，居住舒适度极高。\n3、34名校网加持与区域极高性价比：位处九龙34名校网核心圈，名校资源丰富；相较同区其他铁路上盖项目，单价具极强竞争力，是家庭自住与名校配置的优质选择。",
@@ -6834,8 +6834,8 @@
     "is_coming_soon": false,
     "price_tier": "5000-10000",
     "total_units": 447,
-    "sale_units": 39,
-    "sold_units": 392,
+    "sale_units": 38,
+    "sold_units": 393,
     "priced_units": 2,
     "pending_units": 25,
     "basic_price_desc": "7000万左右",
@@ -6934,8 +6934,8 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 44,
-        "on_sale_count": 28,
+        "unsold_count": 43,
+        "on_sale_count": 27,
         "sqft_range": "925 - 1116 呎",
         "price_range": "招标"
       },
@@ -6965,6 +6965,14 @@
         "date": "2025-05-30"
       },
       {
+        "unit_name": "2A座 23楼 C室",
+        "layout": "2 房",
+        "sqft": "593 呎",
+        "price": "2069.6 万",
+        "unit_price": "$34,901/呎",
+        "date": "2026-11-30"
+      },
+      {
         "unit_name": "2A座 25楼 C室",
         "layout": "2 房",
         "sqft": "593 呎",
@@ -6973,28 +6981,20 @@
         "date": "2026-11-18"
       },
       {
-        "unit_name": "2A座 9楼 B室",
-        "layout": "2 房",
-        "sqft": "597 呎",
-        "price": "1880.6 万",
-        "unit_price": "$31,501/呎",
-        "date": "2026-11-16"
-      },
-      {
-        "unit_name": "2A座 19楼 A室",
+        "unit_name": "2A座 21楼 A室",
         "layout": "3 房",
         "sqft": "997 呎",
-        "price": "3369.9 万",
-        "unit_price": "$33,800/呎",
-        "date": "2026-11-24"
+        "price": "3469.6 万",
+        "unit_price": "$34,800/呎",
+        "date": "2026-12-01"
       },
       {
-        "unit_name": "2A座 18楼 A室",
+        "unit_name": "2A座 20楼 A室",
         "layout": "3 房",
         "sqft": "997 呎",
-        "price": "3320.1 万",
-        "unit_price": "$33,301/呎",
-        "date": "2026-11-18"
+        "price": "3525.6 万",
+        "unit_price": "$35,362/呎",
+        "date": "2026-11-27"
       },
       {
         "unit_name": "1A座 28楼 B室",
@@ -7046,12 +7046,12 @@
     "is_suspended": false,
     "stats": {
       "total": 447,
-      "sold": 392,
-      "sale": 39,
+      "sold": 393,
+      "sale": 38,
       "priced": 0,
       "stopped": 0,
       "pending": 16,
-      "sold_rate": 87.7
+      "sold_rate": 87.9
     },
     "stopped_units": 0,
     "is_tender_project": true
@@ -8838,7 +8838,7 @@
         "sqft": "477 呎",
         "price": "1039.5 万",
         "unit_price": "$21,792/呎",
-        "date": "2026-11-14"
+        "date": "2026-12-02"
       },
       {
         "unit_name": "3座 35楼 D室",
@@ -8942,8 +8942,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 525,
-    "sale_units": 95,
-    "sold_units": 259,
+    "sale_units": 92,
+    "sold_units": 262,
     "priced_units": 5,
     "pending_units": 299,
     "basic_price_desc": "",
@@ -9346,15 +9346,15 @@
       },
       {
         "layout": "1 房",
-        "unsold_count": 77,
-        "on_sale_count": 67,
+        "unsold_count": 75,
+        "on_sale_count": 65,
         "sqft_range": "292 - 340 呎",
         "price_range": "592.9 万 - 732.7 万"
       },
       {
         "layout": "2 房",
-        "unsold_count": 162,
-        "on_sale_count": 22,
+        "unsold_count": 161,
+        "on_sale_count": 21,
         "sqft_range": "414 - 518 呎",
         "price_range": "招标"
       },
@@ -9384,36 +9384,36 @@
         "date": "2026-10-28"
       },
       {
-        "unit_name": "1B座 27楼 H室",
+        "unit_name": "1B座 22楼 H室",
         "layout": "1 房",
         "sqft": "322 呎",
-        "price": "668.8 万",
-        "unit_price": "$20,770/呎",
-        "date": "2026-11-24"
+        "price": "662.2 万",
+        "unit_price": "$20,565/呎",
+        "date": "2026-11-30"
       },
       {
-        "unit_name": "1B座 20楼 H室",
+        "unit_name": "1B座 26楼 H室",
         "layout": "1 房",
         "sqft": "322 呎",
-        "price": "658.9 万",
-        "unit_price": "$20,463/呎",
-        "date": "2026-11-13"
+        "price": "667.2 万",
+        "unit_price": "$20,720/呎",
+        "date": "2026-11-28"
       },
       {
-        "unit_name": "1A座 3楼 E室",
+        "unit_name": "1A座 37楼 F室",
+        "layout": "2 房",
+        "sqft": "430 呎",
+        "price": "883.6 万",
+        "unit_price": "$20,549/呎",
+        "date": "2026-11-30"
+      },
+      {
+        "unit_name": "1A座 36楼 E室",
         "layout": "2 房",
         "sqft": "429 呎",
-        "price": "813.4 万",
-        "unit_price": "$18,960/呎",
-        "date": "2026-11-18"
-      },
-      {
-        "unit_name": "1B座 32楼 B室",
-        "layout": "2 房",
-        "sqft": "455 呎",
-        "price": "1078.6 万",
-        "unit_price": "$23,705/呎",
-        "date": "2026-11-16"
+        "price": "896.4 万",
+        "unit_price": "$20,895/呎",
+        "date": "2026-11-29"
       },
       {
         "unit_name": "1A座 5楼 A室",
@@ -9480,12 +9480,12 @@
     "is_suspended": false,
     "stats": {
       "total": 525,
-      "sold": 259,
-      "sale": 45,
+      "sold": 262,
+      "sale": 42,
       "priced": 50,
       "stopped": 10,
       "pending": 161,
-      "sold_rate": 49.3
+      "sold_rate": 49.9
     },
     "stopped_units": 10,
     "is_tender_project": false
@@ -9796,8 +9796,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000万",
     "total_units": 648,
-    "sale_units": 92,
-    "sold_units": 464,
+    "sale_units": 90,
+    "sold_units": 466,
     "priced_units": 46,
     "pending_units": 99,
     "basic_price_desc": "1000万左右",
@@ -10214,8 +10214,8 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 6,
-        "on_sale_count": 6,
+        "unsold_count": 4,
+        "on_sale_count": 4,
         "sqft_range": "620 呎",
         "price_range": "招标"
       }
@@ -10238,20 +10238,20 @@
         "date": "2026-09-17"
       },
       {
+        "unit_name": "3座 2楼 K室",
+        "layout": "1 房",
+        "sqft": "329 呎",
+        "price": "787.5 万",
+        "unit_price": "$23,936/呎",
+        "date": "2026-12-03"
+      },
+      {
         "unit_name": "2座 25楼 F室",
         "layout": "1 房",
         "sqft": "323 呎",
         "price": "771 万",
         "unit_price": "$23,870/呎",
         "date": "2026-11-20"
-      },
-      {
-        "unit_name": "3座 29楼 K室",
-        "layout": "1 房",
-        "sqft": "329 呎",
-        "price": "851.3 万",
-        "unit_price": "$25,875/呎",
-        "date": "2026-11-18"
       },
       {
         "unit_name": "2座 3楼 A室",
@@ -10270,20 +10270,20 @@
         "date": "2026-11-11"
       },
       {
-        "unit_name": "3座 3楼 A室",
+        "unit_name": "3座 26楼 A室",
         "layout": "3 房",
         "sqft": "620 呎",
-        "price": "1457.9 万",
-        "unit_price": "$23,515/呎",
-        "date": "2026-10-26"
+        "price": "1567.7 万",
+        "unit_price": "$25,285/呎",
+        "date": "2026-12-01"
       },
       {
-        "unit_name": "3座 5楼 A室",
+        "unit_name": "3座 29楼 A室",
         "layout": "3 房",
         "sqft": "620 呎",
-        "price": "1462.3 万",
-        "unit_price": "$23,585/呎",
-        "date": "2026-10-20"
+        "price": "1586.6 万",
+        "unit_price": "$25,590/呎",
+        "date": "2026-11-30"
       },
       {
         "unit_name": "1座 30楼 A室",
@@ -10335,12 +10335,12 @@
     "is_suspended": false,
     "stats": {
       "total": 648,
-      "sold": 464,
-      "sale": 65,
+      "sold": 466,
+      "sale": 63,
       "priced": 27,
       "stopped": 1,
       "pending": 91,
-      "sold_rate": 71.6
+      "sold_rate": 71.9
     },
     "stopped_units": 1,
     "is_tender_project": false
@@ -10356,8 +10356,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000",
     "total_units": 571,
-    "sale_units": 88,
-    "sold_units": 122,
+    "sale_units": 87,
+    "sold_units": 123,
     "priced_units": 0,
     "pending_units": 443,
     "basic_price_desc": "1000万左右",
@@ -10768,8 +10768,8 @@
       },
       {
         "layout": "1 房",
-        "unsold_count": 197,
-        "on_sale_count": 65,
+        "unsold_count": 196,
+        "on_sale_count": 64,
         "sqft_range": "307 - 334 呎",
         "price_range": "691.9 万 - 841.7 万 (含招标)"
       },
@@ -10806,20 +10806,20 @@
         "date": "2026-05-13"
       },
       {
-        "unit_name": "8座 5楼 C室",
-        "layout": "1 房",
-        "sqft": "307 呎",
-        "price": "792.9 万",
-        "unit_price": "$25,827/呎",
-        "date": "2026-11-13"
-      },
-      {
-        "unit_name": "6座 2楼 F室",
+        "unit_name": "6座 12楼 F室",
         "layout": "1 房",
         "sqft": "334 呎",
         "price": "716.4 万",
         "unit_price": "$21,449/呎",
-        "date": "2026-11-10"
+        "date": "2026-12-01"
+      },
+      {
+        "unit_name": "5座 29楼 H室",
+        "layout": "1 房",
+        "sqft": "315 呎",
+        "price": "742.7 万",
+        "unit_price": "$23,578/呎",
+        "date": "2026-11-27"
       },
       {
         "unit_name": "6座 8楼 A室",
@@ -10903,12 +10903,12 @@
     "is_suspended": false,
     "stats": {
       "total": 571,
-      "sold": 122,
-      "sale": 37,
+      "sold": 123,
+      "sale": 36,
       "priced": 51,
       "stopped": 0,
       "pending": 361,
-      "sold_rate": 21.4
+      "sold_rate": 21.5
     },
     "stopped_units": 0,
     "is_tender_project": false
@@ -10929,8 +10929,8 @@
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
-    "excel_min_price_desc": "$871.58万 - $874.16万",
-    "min_price_wan": 871.58,
+    "excel_min_price_desc": "$891.16万 - $893.8万",
+    "min_price_wan": 891.16,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -11056,7 +11056,7 @@
         "unsold_count": 2,
         "on_sale_count": 2,
         "sqft_range": "328 - 337 呎",
-        "price_range": "871.6 万 - 874.2 万"
+        "price_range": "891.2 万 - 893.8 万"
       }
     ],
     "recent_transactions": [
@@ -11133,7 +11133,7 @@
     "primary_school_net": "34校网",
     "secondary_school_net": "九龍城校网",
     "school_net": "34校网 / 九龍城校网",
-    "max_price_wan": 874.16,
+    "max_price_wan": 893.8,
     "has_price_data": true,
     "building_count": 6,
     "selling_points": "1、启德城中心前排紧邻启德河与港铁站：会德丰地产倾力打造的地标系列，位处启德沐泰街核心，步行数分钟即达港铁启德站与地下商业街，通勤便利。\n2、地中海摩纳哥帆船主题奢华度假住区：以蔚蓝海岸及F1方程式赛车为灵感打造双会所，配备户外园林泳池及游艇风情社交空间，精装用料考究。\n3、启德CBD2千亿配套与极高资产流动性：直通启德体育园、AIRSIDE及双子汇SOGO商圈，户型从开放式至大三房涵盖全面，深受年轻新贵及高薪租客追捧。",
@@ -11195,8 +11195,8 @@
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
-    "excel_min_price_desc": "$901.08万起",
-    "min_price_wan": 901.08,
+    "excel_min_price_desc": "$926.11万起",
+    "min_price_wan": 926.11,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -11326,7 +11326,7 @@
         "unsold_count": 1,
         "on_sale_count": 1,
         "sqft_range": "329 呎",
-        "price_range": "901.1 万"
+        "price_range": "926.1 万"
       }
     ],
     "recent_transactions": [
@@ -11395,7 +11395,7 @@
     "primary_school_net": "34校网",
     "secondary_school_net": "九龍城校网",
     "school_net": "34校网 / 九龍城校网",
-    "max_price_wan": 901.08,
+    "max_price_wan": 926.11,
     "has_price_data": true,
     "building_count": 2,
     "selling_points": "1、启德城中心前排紧邻启德河与港铁站：会德丰地产倾力打造的地标系列，位处启德沐泰街核心，步行数分钟即达港铁启德站与地下商业街，通勤便利。\n2、地中海摩纳哥帆船主题奢华度假住区：以蔚蓝海岸及F1方程式赛车为灵感打造双会所，配备户外园林泳池及游艇风情社交空间，精装用料考究。\n3、启德CBD2千亿配套与极高资产流动性：直通启德体育园、AIRSIDE及双子汇SOGO商圈，户型从开放式至大三房涵盖全面，深受年轻新贵及高薪租客追捧。",
@@ -11452,8 +11452,8 @@
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
-    "excel_min_price_desc": "$953.16万起",
-    "min_price_wan": 953.16,
+    "excel_min_price_desc": "$975.72万起",
+    "min_price_wan": 975.72,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -11579,7 +11579,7 @@
         "unsold_count": 1,
         "on_sale_count": 1,
         "sqft_range": "347 呎",
-        "price_range": "953.2 万"
+        "price_range": "975.7 万"
       }
     ],
     "recent_transactions": [
@@ -11664,7 +11664,7 @@
     "primary_school_net": "34校网",
     "secondary_school_net": "九龍城校网",
     "school_net": "34校网 / 九龍城校网",
-    "max_price_wan": 953.16,
+    "max_price_wan": 975.72,
     "has_price_data": true,
     "building_count": 2,
     "selling_points": "1、启德城中心前排紧邻启德河与港铁站：会德丰地产倾力打造的地标系列，位处启德沐泰街核心，步行数分钟即达港铁启德站与地下商业街，通勤便利。\n2、地中海摩纳哥帆船主题奢华度假住区：以蔚蓝海岸及F1方程式赛车为灵感打造双会所，配备户外园林泳池及游艇风情社交空间，精装用料考究。\n3、启德CBD2千亿配套与极高资产流动性：直通启德体育园、AIRSIDE及双子汇SOGO商圈，户型从开放式至大三房涵盖全面，深受年轻新贵及高薪租客追捧。",
@@ -12549,8 +12549,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000万",
     "total_units": 1017,
-    "sale_units": 130,
-    "sold_units": 852,
+    "sale_units": 126,
+    "sold_units": 856,
     "priced_units": 67,
     "pending_units": 9,
     "basic_price_desc": "1200万",
@@ -12893,8 +12893,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 92,
-        "on_sale_count": 62,
+        "unsold_count": 88,
+        "on_sale_count": 58,
         "sqft_range": "427 - 553 呎",
         "price_range": "989.8 万 - 1306.5 万 (含招标)"
       },
@@ -12924,20 +12924,20 @@
         "date": "2026-08-26"
       },
       {
-        "unit_name": "2B座 7楼 D室",
+        "unit_name": "2C座 29楼 B室",
         "layout": "2 房",
-        "sqft": "477 呎",
-        "price": "992.8 万",
-        "unit_price": "$20,813/呎",
-        "date": "2026-10-02"
+        "sqft": "482 呎",
+        "price": "1155.5 万",
+        "unit_price": "$23,973/呎",
+        "date": "2026-11-29"
       },
       {
-        "unit_name": "2C座 21楼 C室",
+        "unit_name": "2C座 29楼 L室",
         "layout": "2 房",
-        "sqft": "551 呎",
-        "price": "1308 万",
-        "unit_price": "$23,739/呎",
-        "date": "2026-08-12"
+        "sqft": "430 呎",
+        "price": "955 万",
+        "unit_price": "$22,209/呎",
+        "date": "2026-11-27"
       },
       {
         "unit_name": "2A座 32楼 A室",
@@ -12997,12 +12997,12 @@
     "is_suspended": false,
     "stats": {
       "total": 1017,
-      "sold": 852,
-      "sale": 68,
+      "sold": 856,
+      "sale": 64,
       "priced": 62,
       "stopped": 26,
       "pending": 9,
-      "sold_rate": 83.8
+      "sold_rate": 84.2
     },
     "stopped_units": 26,
     "is_tender_project": false
@@ -13018,8 +13018,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000",
     "total_units": 1121,
-    "sale_units": 150,
-    "sold_units": 500,
+    "sale_units": 149,
+    "sold_units": 501,
     "priced_units": 0,
     "pending_units": 715,
     "basic_price_desc": "1200万",
@@ -13377,8 +13377,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 352,
-        "on_sale_count": 87,
+        "unsold_count": 351,
+        "on_sale_count": 86,
         "sqft_range": "416 - 613 呎",
         "price_range": "862.2 万 - 1218.5 万 (含招标)"
       },
@@ -13392,36 +13392,36 @@
     ],
     "recent_transactions": [
       {
-        "unit_name": "1A座 32楼 G室",
-        "layout": "1 房",
-        "sqft": "306 呎",
-        "price": "683.3 万",
-        "unit_price": "$22,330/呎",
-        "date": "2026-11-26"
-      },
-      {
-        "unit_name": "1A座 29楼 J室",
+        "unit_name": "1A座 30楼 H室",
         "layout": "1 房",
         "sqft": "305 呎",
-        "price": "661.2 万",
-        "unit_price": "$21,679/呎",
-        "date": "2026-11-24"
+        "price": "663.2 万",
+        "unit_price": "$21,744/呎",
+        "date": "2026-12-03"
       },
       {
-        "unit_name": "1A座 11楼 L室",
-        "layout": "2 房",
-        "sqft": "430 呎",
-        "price": "920.9 万",
-        "unit_price": "$21,416/呎",
-        "date": "2026-11-26"
+        "unit_name": "1A座 22楼 K室",
+        "layout": "1 房",
+        "sqft": "308 呎",
+        "price": "638.2 万",
+        "unit_price": "$20,721/呎",
+        "date": "2026-12-01"
       },
       {
-        "unit_name": "1A座 10楼 B室",
+        "unit_name": "1A座 6楼 D室",
         "layout": "2 房",
-        "sqft": "536 呎",
-        "price": "1222.8 万",
-        "unit_price": "$22,813/呎",
-        "date": "2026-11-23"
+        "sqft": "534 呎",
+        "price": "1165 万",
+        "unit_price": "$21,816/呎",
+        "date": "2026-12-03"
+      },
+      {
+        "unit_name": "1A座 12楼 D室",
+        "layout": "2 房",
+        "sqft": "534 呎",
+        "price": "1214.8 万",
+        "unit_price": "$22,749/呎",
+        "date": "2026-12-01"
       },
       {
         "unit_name": "1A座 8楼 A室",
@@ -13480,12 +13480,12 @@
     "is_suspended": false,
     "stats": {
       "total": 1121,
-      "sold": 500,
-      "sale": 104,
+      "sold": 501,
+      "sale": 103,
       "priced": 46,
       "stopped": 69,
       "pending": 402,
-      "sold_rate": 44.6
+      "sold_rate": 44.7
     },
     "stopped_units": 69,
     "is_tender_project": false
@@ -14331,7 +14331,7 @@
     "price_tier": "10000+",
     "total_units": 584,
     "sale_units": 66,
-    "sold_units": 285,
+    "sold_units": 287,
     "priced_units": 44,
     "pending_units": 232,
     "basic_price_desc": "1亿左右",
@@ -14458,7 +14458,7 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 104,
+        "unsold_count": 102,
         "on_sale_count": 14,
         "sqft_range": "443 - 612 呎",
         "price_range": "1275.4 万 (含招标)"
@@ -14496,20 +14496,20 @@
         "date": "2025-12-23"
       },
       {
-        "unit_name": "1座 26楼 B10室",
-        "layout": "2 房",
-        "sqft": "482 呎",
-        "price": "1499.5 万",
-        "unit_price": "$31,110/呎",
-        "date": "2026-11-26"
-      },
-      {
-        "unit_name": "1座 22楼 A5室",
+        "unit_name": "1座 12楼 A5室",
         "layout": "2 房",
         "sqft": "612 呎",
-        "price": "2316 万",
-        "unit_price": "$37,843/呎",
-        "date": "2026-11-24"
+        "price": "2129.8 万",
+        "unit_price": "$34,801/呎",
+        "date": "2026-11-30"
+      },
+      {
+        "unit_name": "2座 16楼 B1室",
+        "layout": "2 房",
+        "sqft": "478 呎",
+        "price": "1420.6 万",
+        "unit_price": "$29,719/呎",
+        "date": "2026-11-30"
       },
       {
         "unit_name": "1座 5楼 B8室",
@@ -14583,14 +14583,14 @@
     "is_suspended": false,
     "stats": {
       "total": 584,
-      "sold": 288,
+      "sold": 290,
       "sale": 26,
       "priced": 40,
-      "stopped": 23,
+      "stopped": 21,
       "pending": 210,
-      "sold_rate": 49.3
+      "sold_rate": 49.7
     },
-    "stopped_units": 23,
+    "stopped_units": 21,
     "is_tender_project": false
   },
   {
@@ -16688,8 +16688,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 750,
-    "sale_units": 158,
-    "sold_units": 469,
+    "sale_units": 155,
+    "sold_units": 472,
     "priced_units": 74,
     "pending_units": 120,
     "basic_price_desc": "",
@@ -17104,8 +17104,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 253,
-        "on_sale_count": 131,
+        "unsold_count": 250,
+        "on_sale_count": 128,
         "sqft_range": "381 - 451 呎",
         "price_range": "832.4 万 - 1115.8 万 (含招标)"
       }
@@ -17128,20 +17128,20 @@
         "date": "2026-09-23"
       },
       {
-        "unit_name": "2座 18楼 L室",
+        "unit_name": "2座 19楼 P室",
         "layout": "2 房",
-        "sqft": "381 呎",
-        "price": "869.3 万",
-        "unit_price": "$22,816/呎",
-        "date": "2026-11-25"
+        "sqft": "399 呎",
+        "price": "971.2 万",
+        "unit_price": "$24,341/呎",
+        "date": "2026-11-30"
       },
       {
-        "unit_name": "2座 18楼 K室",
+        "unit_name": "2座 18楼 A室",
         "layout": "2 房",
-        "sqft": "386 呎",
-        "price": "880.8 万",
-        "unit_price": "$22,819/呎",
-        "date": "2026-11-17"
+        "sqft": "448 呎",
+        "price": "987.7 万",
+        "unit_price": "$22,047/呎",
+        "date": "2026-11-28"
       }
     ],
     "address": "承景街2號",
@@ -17183,12 +17183,12 @@
     "is_suspended": false,
     "stats": {
       "total": 750,
-      "sold": 543,
-      "sale": 84,
+      "sold": 546,
+      "sale": 81,
       "priced": 74,
       "stopped": 3,
       "pending": 120,
-      "sold_rate": 72.4
+      "sold_rate": 72.8
     },
     "stopped_units": 3,
     "is_tender_project": false
@@ -18061,20 +18061,20 @@
         "date": "2026-06-30"
       },
       {
+        "unit_name": "2座 18楼 B室",
+        "layout": "4 房",
+        "sqft": "1870 呎",
+        "price": "7910.1 万",
+        "unit_price": "$42,300/呎",
+        "date": "2026-11-27"
+      },
+      {
         "unit_name": "2座 20楼 B室",
         "layout": "4 房",
         "sqft": "1870 呎",
         "price": "8041 万",
         "unit_price": "$43,000/呎",
         "date": "2026-11-16"
-      },
-      {
-        "unit_name": "2座 18楼 B室",
-        "layout": "4 房",
-        "sqft": "1870 呎",
-        "price": "7910.1 万",
-        "unit_price": "$42,300/呎",
-        "date": "2026-11-11"
       }
     ],
     "address": "承豐道18號",
@@ -19039,20 +19039,20 @@
         "date": "2026-11-18"
       },
       {
+        "unit_name": "2A座 6楼 F室",
+        "layout": "1 房",
+        "sqft": "305 呎",
+        "price": "617.1 万",
+        "unit_price": "$20,233/呎",
+        "date": "2026-12-02"
+      },
+      {
         "unit_name": "2A座 19楼 F室",
         "layout": "1 房",
         "sqft": "305 呎",
         "price": "672.8 万",
         "unit_price": "$22,059/呎",
-        "date": "2026-11-10"
-      },
-      {
-        "unit_name": "2A座 18楼 F室",
-        "layout": "1 房",
-        "sqft": "305 呎",
-        "price": "669.4 万",
-        "unit_price": "$21,948/呎",
-        "date": "2026-11-10"
+        "date": "2026-12-01"
       },
       {
         "unit_name": "2A座 22楼 G室",
@@ -19452,20 +19452,20 @@
         "date": "2026-07-16"
       },
       {
-        "unit_name": "1C座 11楼 B室",
+        "unit_name": "1C座 16楼 A室",
         "layout": "2 房",
-        "sqft": "489 呎",
-        "price": "1438.3 万",
-        "unit_price": "$29,413/呎",
-        "date": "2026-11-23"
+        "sqft": "451 呎",
+        "price": "1300.8 万",
+        "unit_price": "$28,843/呎",
+        "date": "2026-12-01"
       },
       {
-        "unit_name": "1C座 16楼 B室",
+        "unit_name": "1C座 2楼 B室",
         "layout": "2 房",
         "sqft": "489 呎",
-        "price": "1460.1 万",
-        "unit_price": "$29,859/呎",
-        "date": "2026-11-20"
+        "price": "1327.1 万",
+        "unit_price": "$27,139/呎",
+        "date": "2026-11-30"
       },
       {
         "unit_name": "1A座 23楼 B室",
@@ -20304,20 +20304,20 @@
     ],
     "recent_transactions": [
       {
+        "unit_name": "5A座 12楼 J室",
+        "layout": "2 房",
+        "sqft": "555 呎",
+        "price": "1798.9 万",
+        "unit_price": "$32,413/呎",
+        "date": "2026-12-01"
+      },
+      {
         "unit_name": "5A座 19楼 J室",
         "layout": "2 房",
         "sqft": "555 呎",
         "price": "1853.9 万",
         "unit_price": "$33,404/呎",
         "date": "2026-11-24"
-      },
-      {
-        "unit_name": "5A座 10楼 J室",
-        "layout": "2 房",
-        "sqft": "555 呎",
-        "price": "1741.3 万",
-        "unit_price": "$31,375/呎",
-        "date": "2026-11-04"
       },
       {
         "unit_name": "5B座 16楼 D室",
@@ -20648,8 +20648,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 58,
-    "sale_units": 16,
-    "sold_units": 42,
+    "sale_units": 15,
+    "sold_units": 43,
     "priced_units": 0,
     "pending_units": 58,
     "basic_price_desc": "",
@@ -20948,8 +20948,8 @@
       },
       {
         "layout": "1 房",
-        "unsold_count": 7,
-        "on_sale_count": 7,
+        "unsold_count": 6,
+        "on_sale_count": 6,
         "sqft_range": "260 - 261 呎",
         "price_range": "招标"
       }
@@ -20972,20 +20972,20 @@
         "date": "2026-11-19"
       },
       {
+        "unit_name": "The Boundary座 15楼 B室",
+        "layout": "1 房",
+        "sqft": "260 呎",
+        "price": "489 万",
+        "unit_price": "$18,808/呎",
+        "date": "2026-11-30"
+      },
+      {
         "unit_name": "The Boundary座 12楼 B室",
         "layout": "1 房",
         "sqft": "260 呎",
         "price": "477 万",
         "unit_price": "$18,346/呎",
         "date": "2026-11-24"
-      },
-      {
-        "unit_name": "The Boundary座 17楼 B室",
-        "layout": "1 房",
-        "sqft": "260 呎",
-        "price": "502 万",
-        "unit_price": "$19,308/呎",
-        "date": "2026-11-19"
       }
     ],
     "address": "界限街2C號",
@@ -21026,12 +21026,12 @@
     "is_suspended": false,
     "stats": {
       "total": 58,
-      "sold": 42,
-      "sale": 16,
+      "sold": 43,
+      "sale": 15,
       "priced": 0,
       "stopped": 0,
       "pending": 0,
-      "sold_rate": 72.4
+      "sold_rate": 74.1
     },
     "stopped_units": 0,
     "is_tender_project": true
@@ -23235,8 +23235,8 @@
     "is_coming_soon": false,
     "price_tier": "10000+",
     "total_units": 109,
-    "sale_units": 41,
-    "sold_units": 68,
+    "sale_units": 40,
+    "sold_units": 69,
     "priced_units": 8,
     "pending_units": 0,
     "basic_price_desc": "1亿左右",
@@ -23515,8 +23515,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 17,
-        "on_sale_count": 17,
+        "unsold_count": 16,
+        "on_sale_count": 16,
         "sqft_range": "397 - 584 呎",
         "price_range": "1514.5 万 - 2181.3 万"
       },
@@ -23553,20 +23553,20 @@
         "date": "2026-07-08"
       },
       {
+        "unit_name": "滶蕴座 6楼 E1室",
+        "layout": "2 房",
+        "sqft": "561 呎",
+        "price": "1943.2 万",
+        "unit_price": "$34,638/呎",
+        "date": "2026-11-28"
+      },
+      {
         "unit_name": "滶蕴座 2楼 E7室",
         "layout": "2 房",
         "sqft": "477 呎",
         "price": "1796.6 万",
         "unit_price": "$37,665/呎",
         "date": "2026-08-19"
-      },
-      {
-        "unit_name": "滶蕴座 7楼 E1室",
-        "layout": "2 房",
-        "sqft": "561 呎",
-        "price": "1982.1 万",
-        "unit_price": "$35,332/呎",
-        "date": "2026-08-17"
       },
       {
         "unit_name": "滶蕴座 2楼 G2室",
@@ -23639,12 +23639,12 @@
     "is_suspended": false,
     "stats": {
       "total": 109,
-      "sold": 68,
-      "sale": 36,
+      "sold": 69,
+      "sale": 35,
       "priced": 5,
       "stopped": 0,
       "pending": 0,
-      "sold_rate": 62.4
+      "sold_rate": 63.3
     },
     "stopped_units": 0,
     "is_tender_project": false
@@ -24685,13 +24685,13 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 83,
-    "sale_units": 11,
+    "sale_units": 15,
     "sold_units": 68,
     "priced_units": 0,
     "pending_units": 2,
     "basic_price_desc": "",
-    "excel_min_price_desc": "$656.03万 - $661.01万",
-    "min_price_wan": 656.03,
+    "excel_min_price_desc": "$436.45万 - $962.22万",
+    "min_price_wan": 436.45,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -24859,16 +24859,16 @@
       {
         "layout": "开放式",
         "unsold_count": 4,
-        "on_sale_count": 0,
+        "on_sale_count": 4,
         "sqft_range": "189 - 203 呎",
-        "price_range": "暂停销售"
+        "price_range": "436.4 万 - 504.4 万"
       },
       {
         "layout": "1 房",
         "unsold_count": 11,
         "on_sale_count": 11,
         "sqft_range": "245 - 304 呎",
-        "price_range": "656 万 - 661 万 (含招标)"
+        "price_range": "656 万 - 962.2 万"
       }
     ],
     "recent_transactions": [
@@ -24913,7 +24913,7 @@
     "primary_school_net": "35校网",
     "secondary_school_net": "九龍城校网",
     "school_net": "35校网 / 九龍城校网",
-    "max_price_wan": 661.01,
+    "max_price_wan": 962.22,
     "has_price_data": true,
     "building_count": 1,
     "selling_points": "1、九龙土瓜湾高山道公园旁清幽地段：坐落高山道26号，紧邻高山剧场及高山道公园城市绿洲，步行约6分钟直达港铁土瓜湾站，闹中取静。\n2、现代精品人居设计与高品质生活空间：采用现代简约建筑美学，户型方正通透，实用率高，全屋配备优质精装厨卫，打造舒适都会私属领地。\n3、35优质校网加持与启德辐射红利：划入九龙城35优质小学校网，升中统配九龙城名校网，紧扣启德及东维港千亿规划红利，租金回报与升值潜力双优。",
@@ -24944,13 +24944,13 @@
     "stats": {
       "total": 83,
       "sold": 68,
-      "sale": 11,
-      "priced": 0,
-      "stopped": 2,
-      "pending": 2,
+      "sale": 0,
+      "priced": 15,
+      "stopped": 0,
+      "pending": 0,
       "sold_rate": 81.9
     },
-    "stopped_units": 2,
+    "stopped_units": 0,
     "is_tender_project": false
   },
   {
@@ -25201,20 +25201,20 @@
     ],
     "recent_transactions": [
       {
-        "unit_name": "2座 3楼 E室",
-        "layout": "2 房",
-        "sqft": "355 呎",
-        "price": "850 万",
-        "unit_price": "$23,944/呎",
-        "date": "2026-11-23"
-      },
-      {
         "unit_name": "2座 3楼 D室",
         "layout": "2 房",
         "sqft": "352 呎",
         "price": "836.3 万",
         "unit_price": "$23,758/呎",
-        "date": "2026-11-10"
+        "date": "2026-11-30"
+      },
+      {
+        "unit_name": "2座 3楼 B室",
+        "layout": "2 房",
+        "sqft": "352 呎",
+        "price": "850 万",
+        "unit_price": "$24,148/呎",
+        "date": "2026-11-30"
       },
       {
         "unit_name": "2座 30楼 A室",
@@ -25293,8 +25293,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 384,
-    "sale_units": 84,
-    "sold_units": 76,
+    "sale_units": 83,
+    "sold_units": 77,
     "priced_units": 0,
     "pending_units": 384,
     "basic_price_desc": "",
@@ -25529,36 +25529,36 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 42,
-        "on_sale_count": 8,
+        "unsold_count": 41,
+        "on_sale_count": 7,
         "sqft_range": "622 - 661 呎",
         "price_range": "1402.7 万 - 1559.1 万"
       }
     ],
     "recent_transactions": [
       {
-        "unit_name": "3座 5楼 Q室",
+        "unit_name": "3座 6楼 R室",
         "layout": "2 房",
-        "sqft": "389 呎",
-        "price": "759.7 万",
-        "unit_price": "$19,529/呎",
-        "date": "2026-11-26"
+        "sqft": "381 呎",
+        "price": "797.4 万",
+        "unit_price": "$20,930/呎",
+        "date": "2026-12-03"
       },
       {
-        "unit_name": "3座 16楼 J室",
+        "unit_name": "3座 16楼 P室",
         "layout": "2 房",
-        "sqft": "339 呎",
-        "price": "721.8 万",
-        "unit_price": "$21,292/呎",
-        "date": "2026-11-25"
+        "sqft": "400 呎",
+        "price": "820.8 万",
+        "unit_price": "$20,520/呎",
+        "date": "2026-12-02"
       },
       {
-        "unit_name": "3座 7楼 A室",
+        "unit_name": "3座 16楼 A室",
         "layout": "3 房",
         "sqft": "660 呎",
-        "price": "1416.1 万",
-        "unit_price": "$21,457/呎",
-        "date": "2026-11-17"
+        "price": "1472.4 万",
+        "unit_price": "$22,309/呎",
+        "date": "2026-12-01"
       },
       {
         "unit_name": "3座 6楼 A室",
@@ -25566,7 +25566,7 @@
         "sqft": "660 呎",
         "price": "1410 万",
         "unit_price": "$21,363/呎",
-        "date": "2026-11-11"
+        "date": "2026-11-27"
       }
     ],
     "address": "庇利街1號",
@@ -25608,12 +25608,12 @@
     "is_suspended": false,
     "stats": {
       "total": 384,
-      "sold": 76,
-      "sale": 84,
+      "sold": 77,
+      "sale": 83,
       "priced": 0,
       "stopped": 0,
       "pending": 224,
-      "sold_rate": 19.8
+      "sold_rate": 20.1
     },
     "stopped_units": 0,
     "is_tender_project": false
@@ -27047,8 +27047,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 1172,
-    "sale_units": 35,
-    "sold_units": 1127,
+    "sale_units": 34,
+    "sold_units": 1128,
     "priced_units": 17,
     "pending_units": 5,
     "basic_price_desc": "",
@@ -27177,9 +27177,9 @@
       },
       {
         "layout": "4 房",
-        "unsold_count": 3,
-        "on_sale_count": 3,
-        "sqft_range": "1214 - 2171 呎",
+        "unsold_count": 2,
+        "on_sale_count": 2,
+        "sqft_range": "1214 - 1513 呎",
         "price_range": "招标"
       }
     ],
@@ -27249,20 +27249,20 @@
         "date": "2025-09-29"
       },
       {
+        "unit_name": "皇钻汇座 9楼 A室",
+        "layout": "4 房",
+        "sqft": "2171 呎",
+        "price": "6078.8 万",
+        "unit_price": "$28,000/呎",
+        "date": "2026-11-27"
+      },
+      {
         "unit_name": "皇钻汇座 11楼 A室",
         "layout": "4 房",
         "sqft": "2171 呎",
         "price": "6143.9 万",
         "unit_price": "$28,300/呎",
         "date": "2026-06-04"
-      },
-      {
-        "unit_name": "皇钻汇座 10楼 A室",
-        "layout": "4 房",
-        "sqft": "2171 呎",
-        "price": "5427.5 万",
-        "unit_price": "$25,000/呎",
-        "date": "2025-07-03"
       }
     ],
     "address": "深旺道28號",
@@ -27308,8 +27308,8 @@
     "is_suspended": false,
     "stats": {
       "total": 1172,
-      "sold": 1127,
-      "sale": 18,
+      "sold": 1128,
+      "sale": 17,
       "priced": 17,
       "stopped": 6,
       "pending": 4,
@@ -34001,13 +34001,13 @@
     "is_coming_soon": false,
     "price_tier": "10000+",
     "total_units": 106,
-    "sale_units": 23,
-    "sold_units": 27,
+    "sale_units": 20,
+    "sold_units": 30,
     "priced_units": 0,
     "pending_units": 94,
     "basic_price_desc": "2.7亿以上",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$4000万+)",
-    "min_price_wan": 4000.09,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$3800万+)",
+    "min_price_wan": 3880.9,
     "sqft_price_desc": "5.8万起",
     "main_layout": "4710呎",
     "reason": "1、稀缺性是豪宅的第一价值！绝版地段：中上方环，西半山核心\n2、尊享11校网名校圈。\n3、大师手笔： ACPV Architects全程设计，意式美学巅峰。\n4、最高达空间：全港数百尺复式户型，3.5-4米超高层高。\n5、圈层纯粹：仅172户，专为全球1%的家族定制。全形式入市，顶级资产配置首选！",
@@ -34303,15 +34303,15 @@
     "sales_control_summary": [
       {
         "layout": "2 房",
-        "unsold_count": 32,
-        "on_sale_count": 10,
+        "unsold_count": 30,
+        "on_sale_count": 8,
         "sqft_range": "834 - 856 呎",
         "price_range": "招标"
       },
       {
         "layout": "3 房",
-        "unsold_count": 39,
-        "on_sale_count": 13,
+        "unsold_count": 38,
+        "on_sale_count": 12,
         "sqft_range": "1376 - 4710 呎",
         "price_range": "招标"
       },
@@ -34325,20 +34325,28 @@
     ],
     "recent_transactions": [
       {
-        "unit_name": "2座 27楼 C室",
+        "unit_name": "2座 20楼 C室",
         "layout": "2 房",
         "sqft": "856 呎",
-        "price": "4164.4 万",
-        "unit_price": "$48,650/呎",
-        "date": "2026-11-23"
+        "price": "3880.9 万",
+        "unit_price": "$45,338/呎",
+        "date": "2026-11-30"
       },
       {
-        "unit_name": "2座 27楼 B室",
+        "unit_name": "2座 25楼 B室",
         "layout": "2 房",
         "sqft": "856 呎",
-        "price": "4207.2 万",
-        "unit_price": "$49,150/呎",
-        "date": "2026-11-23"
+        "price": "4103.5 万",
+        "unit_price": "$47,938/呎",
+        "date": "2026-11-27"
+      },
+      {
+        "unit_name": "2座 20楼 D室",
+        "layout": "3 房",
+        "sqft": "1404 呎",
+        "price": "6066.7 万",
+        "unit_price": "$43,210/呎",
+        "date": "2026-11-30"
       },
       {
         "unit_name": "2座 25楼 A室",
@@ -34347,14 +34355,6 @@
         "price": "6472.1 万",
         "unit_price": "$45,450/呎",
         "date": "2026-11-24"
-      },
-      {
-        "unit_name": "2座 27楼 D室",
-        "layout": "3 房",
-        "sqft": "1404 呎",
-        "price": "6552.5 万",
-        "unit_price": "$46,670/呎",
-        "date": "2026-11-23"
       },
       {
         "unit_name": "2座 35楼 A室",
@@ -34412,12 +34412,12 @@
     "is_suspended": false,
     "stats": {
       "total": 106,
-      "sold": 27,
-      "sale": 23,
+      "sold": 30,
+      "sale": 20,
       "priced": 0,
       "stopped": 0,
       "pending": 56,
-      "sold_rate": 25.5
+      "sold_rate": 28.3
     },
     "stopped_units": 0,
     "is_tender_project": true
@@ -37216,7 +37216,7 @@
         "sqft": "328 呎",
         "price": "1205.5 万",
         "unit_price": "$36,753/呎",
-        "date": "2026-11-19"
+        "date": "2026-12-02"
       },
       {
         "unit_name": "海嵎座 27楼 C室",
@@ -37224,7 +37224,7 @@
         "sqft": "284 呎",
         "price": "1076.4 万",
         "unit_price": "$37,901/呎",
-        "date": "2026-11-19"
+        "date": "2026-12-02"
       },
       {
         "unit_name": "海嵎座 27楼 A室",
@@ -46834,7 +46834,7 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 98,
-    "sale_units": 6,
+    "sale_units": 7,
     "sold_units": 75,
     "priced_units": 0,
     "pending_units": 0,
@@ -47109,9 +47109,9 @@
       {
         "layout": "2 房",
         "unsold_count": 16,
-        "on_sale_count": 6,
+        "on_sale_count": 7,
         "sqft_range": "527 呎",
-        "price_range": "969.5 万 - 1070.9 万"
+        "price_range": "969.5 万 - 1070.9 万 (含招标)"
       },
       {
         "layout": "3 房",
@@ -47139,20 +47139,20 @@
         "date": "2014-12-09"
       },
       {
-        "unit_name": "远晴座 28楼 D室",
+        "unit_name": "远晴座 11楼 D室",
         "layout": "2 房",
         "sqft": "527 呎",
-        "price": "1092.4 万",
-        "unit_price": "$20,729/呎",
-        "date": "2026-11-23"
+        "price": "950.4 万",
+        "unit_price": "$18,034/呎",
+        "date": "2026-12-01"
       },
       {
-        "unit_name": "远晴座 29楼 D室",
+        "unit_name": "远晴座 6楼 D室",
         "layout": "2 房",
         "sqft": "527 呎",
-        "price": "1103.3 万",
-        "unit_price": "$20,935/呎",
-        "date": "2026-11-17"
+        "price": "903.8 万",
+        "unit_price": "$17,150/呎",
+        "date": "2026-11-29"
       }
     ],
     "address": "筲箕灣東大街23號",
@@ -47195,12 +47195,12 @@
       "total": 98,
       "sold": 75,
       "sale": 6,
-      "priced": 0,
-      "stopped": 16,
+      "priced": 1,
+      "stopped": 15,
       "pending": 1,
       "sold_rate": 76.5
     },
-    "stopped_units": 16,
+    "stopped_units": 15,
     "is_tender_project": false
   },
   {
@@ -57171,7 +57171,7 @@
         "sqft": "384 呎",
         "price": "1058.7 万",
         "unit_price": "$27,570/呎",
-        "date": "2026-11-12"
+        "date": "2026-12-01"
       },
       {
         "unit_name": "PORTO座 17楼 F室",
@@ -57179,7 +57179,7 @@
         "sqft": "384 呎",
         "price": "1010.9 万",
         "unit_price": "$26,326/呎",
-        "date": "2026-11-06"
+        "date": "2026-11-27"
       }
     ],
     "address": "平瀾街9號",
@@ -58180,7 +58180,7 @@
         "sqft": "853 呎",
         "price": "3294.8 万",
         "unit_price": "$38,626/呎",
-        "date": "2026-11-04"
+        "date": "2026-11-27"
       },
       {
         "unit_name": "2A座 38楼 A室",
@@ -58252,8 +58252,8 @@
     "is_coming_soon": false,
     "price_tier": "5000-10000",
     "total_units": 368,
-    "sale_units": 38,
-    "sold_units": 115,
+    "sale_units": 37,
+    "sold_units": 116,
     "priced_units": 0,
     "pending_units": 231,
     "basic_price_desc": "1204呎5000万左右，1515呎6000万以上",
@@ -58363,8 +58363,8 @@
       },
       {
         "layout": "4 房",
-        "unsold_count": 41,
-        "on_sale_count": 12,
+        "unsold_count": 40,
+        "on_sale_count": 11,
         "sqft_range": "1148 - 2291 呎",
         "price_range": "招标"
       }
@@ -58403,20 +58403,20 @@
         "date": "2026-11-18"
       },
       {
+        "unit_name": "1A座 17楼 A室",
+        "layout": "4 房",
+        "sqft": "1515 呎",
+        "price": "6428.6 万",
+        "unit_price": "$42,433/呎",
+        "date": "2026-12-02"
+      },
+      {
         "unit_name": "1A座 35楼 B室",
         "layout": "4 房",
         "sqft": "1204 呎",
         "price": "6187 万",
         "unit_price": "$51,387/呎",
         "date": "2026-10-07"
-      },
-      {
-        "unit_name": "1A座 12楼 B室",
-        "layout": "4 房",
-        "sqft": "1204 呎",
-        "price": "4811.8 万",
-        "unit_price": "$39,965/呎",
-        "date": "2026-10-02"
       }
     ],
     "address": "香葉道11號",
@@ -58459,12 +58459,12 @@
     "is_suspended": false,
     "stats": {
       "total": 368,
-      "sold": 115,
-      "sale": 38,
+      "sold": 116,
+      "sale": 37,
       "priced": 0,
       "stopped": 0,
       "pending": 215,
-      "sold_rate": 31.2
+      "sold_rate": 31.5
     },
     "stopped_units": 0,
     "is_tender_project": false
@@ -59392,8 +59392,8 @@
     "is_coming_soon": false,
     "price_tier": "10000+",
     "total_units": 295,
-    "sale_units": 8,
-    "sold_units": 113,
+    "sale_units": 11,
+    "sold_units": 114,
     "priced_units": 0,
     "pending_units": 143,
     "basic_price_desc": "1.2亿起",
@@ -59528,8 +59528,8 @@
       },
       {
         "layout": "4 房",
-        "unsold_count": 127,
-        "on_sale_count": 2,
+        "unsold_count": 126,
+        "on_sale_count": 5,
         "sqft_range": "1689 - 9663 呎",
         "price_range": "招标"
       }
@@ -59557,15 +59557,15 @@
         "sqft": "2310 呎",
         "price": "7669.5 万",
         "unit_price": "$33,201/呎",
-        "date": "2026-11-17"
+        "date": "2026-12-02"
       },
       {
-        "unit_name": "5座 6楼 B室",
+        "unit_name": "5座 3楼 A室",
         "layout": "4 房",
-        "sqft": "1944 呎",
-        "price": "6318 万",
-        "unit_price": "$32,500/呎",
-        "date": "2026-08-11"
+        "sqft": "2310 呎",
+        "price": "7660 万",
+        "unit_price": "$33,160/呎",
+        "date": "2026-12-02"
       }
     ],
     "address": "利南道66號",
@@ -59612,14 +59612,14 @@
     "is_suspended": false,
     "stats": {
       "total": 295,
-      "sold": 113,
-      "sale": 8,
+      "sold": 114,
+      "sale": 11,
       "priced": 0,
-      "stopped": 33,
-      "pending": 141,
-      "sold_rate": 38.3
+      "stopped": 31,
+      "pending": 139,
+      "sold_rate": 38.6
     },
-    "stopped_units": 33,
+    "stopped_units": 31,
     "is_tender_project": true
   },
   {
@@ -60510,17 +60510,17 @@
     "lat": 22.246486,
     "lng": 114.167428,
     "sell_status": "on_sale",
-    "sell_status_cn": "暂停销售",
+    "sell_status_cn": "出售中",
     "is_coming_soon": false,
     "price_tier": "10000+",
     "total_units": 447,
-    "sale_units": 0,
+    "sale_units": 14,
     "sold_units": 430,
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "1亿起",
-    "excel_min_price_desc": "暂停销售 (停售前参考: $1551.61万起)",
-    "min_price_wan": 1551.61,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$1500万+)",
+    "min_price_wan": 1532.3,
     "sqft_price_desc": "6.3万起",
     "main_layout": "1706呎、2871呎、3120呎各剩1套",
     "reason": "1.\t新世界财团与港铁打造，港岛南岸第5期低密精品质感社区，享南区高阶圈层与60万呎THE SOUTHSIDE商场配套。\n2.\t毗邻顶级国际学校圈，数分钟步行可达THE SOUTHSIDE及黄竹坑站，2站即达金钟、15分钟直达中环CBD。\n3.\t主打高实用率舒适户型，拥有扎实的高薪人士租赁需求，兼顾自住舒适度与长线稳健资产配置。",
@@ -60635,28 +60635,28 @@
       }
     },
     "developer": "新世界 / 帝国集团 / 资本策略 / 丽新发展 / 港铁",
-    "completion_date": "预计2026年入伙",
+    "completion_date": "现楼发售 (已入伙)",
     "sales_control_summary": [
       {
         "layout": "2 房",
         "unsold_count": 1,
-        "on_sale_count": 0,
+        "on_sale_count": 1,
         "sqft_range": "476 呎",
-        "price_range": "暂停销售"
+        "price_range": "招标"
       },
       {
         "layout": "3 房",
         "unsold_count": 5,
-        "on_sale_count": 0,
+        "on_sale_count": 4,
         "sqft_range": "1016 - 1083 呎",
-        "price_range": "暂停销售"
+        "price_range": "招标"
       },
       {
         "layout": "4 房",
         "unsold_count": 11,
-        "on_sale_count": 0,
+        "on_sale_count": 9,
         "sqft_range": "1417 - 3120 呎",
-        "price_range": "暂停销售"
+        "price_range": "招标"
       }
     ],
     "recent_transactions": [
@@ -60717,7 +60717,7 @@
     "primary_school_net": "18校网",
     "secondary_school_net": "南區校网",
     "school_net": "18校网 / 南區校网",
-    "max_price_wan": 1551.61,
+    "max_price_wan": 10774.8,
     "has_price_data": true,
     "building_count": 2,
     "selling_points": "1、港铁黄竹坑站上盖港岛南岸第5期：由新世界发展、帝国集团、资本策略及丽新发展四强联袂打造，位于香叶道11号，纯正港铁上盖，2站直达金钟核心金融区。\n2、港岛南岸唯一尊享奢华双会所配套：全盘分5A与5B期规划，提供一房至五房多元户型，是整个黄竹坑站大型综合体中唯一规划双会所的项目，配备极其丰富的顶奢休闲设施。\n3、直通THE SOUTHSIDE商场与国际名校：楼下即享近51万呎地标购物中心，毗邻新加坡国际学校、加拿大国际学校等多所顶尖学府，兼具铁路上盖高效通勤与南区精英教育护城河。",
@@ -60726,14 +60726,14 @@
       "1A座",
       "1B座"
     ],
-    "property_type": "forward",
-    "property_type_desc": "期房 (预计2026年入伙)",
+    "property_type": "ready",
+    "property_type_desc": "现房 (现楼发售)",
     "intro_url": "https://mp.weixin.qq.com/s/pAjQ2cUrjulCAtypfsdfJA",
     "marketing_url": "https://drive.google.com/drive/folders/1u4TMWsOcApc7vZfwZONBS8Io_Ix4jW3n",
     "has_marketing_materials": true,
     "property_positioning": "⚖️ 投资自住兼顾",
-    "core_pros": "★ 港铁黄竹坑站上盖港岛南岸第5期\n🏡【社区】大型地标综合体分期，尊享全期中央园林与旗舰会所群\n🚇【轨交】港铁黄竹坑站正上盖 / 直通（基座无缝直通黄竹坑站大堂）\n🛍️【商业】基座直达 51 万呎 THE SOUTHSIDE 地标级商场",
-    "quantified_cons": "🎓【校网】非传统四大名校网（所属18校网，升学建议搭配优质私立或国际学校）\n⏳【交付】属预售楼花阶段（预计2026年交付，需等待工程竣工）",
+    "core_pros": "★ 港铁黄竹坑站上盖港岛南岸第5期\n🏡【社区】大型地标综合体分期，尊享全期中央园林与旗舰会所群\n🚇【轨交】港铁黄竹坑站正上盖 / 直通（基座无缝直通黄竹坑站大堂）\n🛍️【商业】基座直达 51 万呎 THE SOUTHSIDE 地标级商场\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
+    "quantified_cons": "🎓【校网】非传统四大名校网（所属18校网，升学建议搭配优质私立或国际学校）",
     "commute_guidance": "港铁【黃竹坑站正上盖 (商场THE SOUTHSIDE直连)】\n港铁 2站达金钟 | 🚅 高铁 4站\n✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*",
     "is_sold_out": false,
     "comparison_commute": {
@@ -60746,18 +60746,18 @@
     "is_community": true,
     "parent_community": "滶晨",
     "volume_format": "phase",
-    "is_suspended": true,
+    "is_suspended": false,
     "stats": {
       "total": 447,
       "sold": 430,
-      "sale": 0,
+      "sale": 14,
       "priced": 0,
-      "stopped": 17,
+      "stopped": 3,
       "pending": 0,
       "sold_rate": 96.2
     },
-    "stopped_units": 17,
-    "is_tender_project": false
+    "stopped_units": 3,
+    "is_tender_project": true
   },
   {
     "name": "花语海第1期",
@@ -65574,8 +65574,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 263,
-    "sale_units": 46,
-    "sold_units": 204,
+    "sale_units": 58,
+    "sold_units": 205,
     "priced_units": 111,
     "pending_units": 152,
     "basic_price_desc": "公开价单 / 详见正式版",
@@ -65769,14 +65769,14 @@
       {
         "layout": "1 房",
         "unsold_count": 10,
-        "on_sale_count": 5,
+        "on_sale_count": 10,
         "sqft_range": "226 - 317 呎",
         "price_range": "710.4 万 - 777.1 万 (含招标)"
       },
       {
         "layout": "2 房",
-        "unsold_count": 40,
-        "on_sale_count": 32,
+        "unsold_count": 39,
+        "on_sale_count": 39,
         "sqft_range": "306 - 363 呎",
         "price_range": "733.7 万 - 943.6 万 (含招标)"
       },
@@ -65806,36 +65806,36 @@
         "date": "2026-10-12"
       },
       {
-        "unit_name": "映汇座 28楼 B室",
-        "layout": "2 房",
-        "sqft": "363 呎",
-        "price": "948 万",
-        "unit_price": "$26,115/呎",
-        "date": "2026-11-26"
-      },
-      {
-        "unit_name": "映汇座 9楼 J室",
+        "unit_name": "映汇座 10楼 J室",
         "layout": "2 房",
         "sqft": "344 呎",
-        "price": "737.4 万",
-        "unit_price": "$21,435/呎",
-        "date": "2026-11-24"
+        "price": "739.7 万",
+        "unit_price": "$21,503/呎",
+        "date": "2026-12-02"
       },
       {
-        "unit_name": "映汇座 8楼 M室",
-        "layout": "3 房",
-        "sqft": "386 呎",
-        "price": "840.7 万",
-        "unit_price": "$21,780/呎",
-        "date": "2026-11-25"
+        "unit_name": "映汇座 7楼 C室",
+        "layout": "2 房",
+        "sqft": "358 呎",
+        "price": "783.5 万",
+        "unit_price": "$21,884/呎",
+        "date": "2026-12-02"
       },
       {
-        "unit_name": "映汇座 29楼 F室",
+        "unit_name": "映汇座 26楼 A室",
         "layout": "3 房",
-        "sqft": "387 呎",
-        "price": "1246.1 万",
-        "unit_price": "$32,200/呎",
-        "date": "2026-11-23"
+        "sqft": "418 呎",
+        "price": "1096.7 万",
+        "unit_price": "$26,238/呎",
+        "date": "2026-12-01"
+      },
+      {
+        "unit_name": "映汇座 27楼 A室",
+        "layout": "3 房",
+        "sqft": "418 呎",
+        "price": "1105.9 万",
+        "unit_price": "$26,457/呎",
+        "date": "2026-11-30"
       }
     ],
     "selling_points": "1、九龙核心百万呎巨无霸都会重建：恒基兆业倾力打造的全港最大型私人市区重建项目之一，横跨多个街区，自设近百万平方呎立体商业步行街，生活、娱乐与社交配套完全熟透。\n2、红磡/黄埔/何文田三站环绕立体枢纽：地处九龙枢纽黄金三角，坐拥港铁红磡站（东铁线/屯马线）、黄埔站及何文田站，1站直达港岛会展/金钟，速通西九高铁站及深圳口岸。\n3、年轻新贵极度青睐的高流动性资产：打造活力轻奢时尚社区，全天候智能家居配备，户型以精品一房及两房为主，低总价入场，极其契合海外及内地高薪专才自住与高租金回报投资需求。",
@@ -65866,12 +65866,12 @@
     "is_suspended": false,
     "stats": {
       "total": 263,
-      "sold": 204,
-      "sale": 46,
+      "sold": 205,
+      "sale": 58,
       "priced": 0,
       "stopped": 0,
-      "pending": 13,
-      "sold_rate": 77.6
+      "pending": 0,
+      "sold_rate": 77.9
     },
     "stopped_units": 0,
     "is_tender_project": false
@@ -66329,8 +66329,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000",
     "total_units": 1266,
-    "sale_units": 260,
-    "sold_units": 891,
+    "sale_units": 257,
+    "sold_units": 894,
     "priced_units": 6,
     "pending_units": 114,
     "basic_price_desc": "约650万起",
@@ -66538,8 +66538,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 246,
-        "on_sale_count": 149,
+        "unsold_count": 243,
+        "on_sale_count": 146,
         "sqft_range": "416 - 615 呎",
         "price_range": "770.1 万 - 1154.5 万 (含招标)"
       },
@@ -66576,20 +66576,20 @@
         "date": "2026-07-22"
       },
       {
-        "unit_name": "1B座 11楼 A室",
+        "unit_name": "1B座 9楼 A室",
         "layout": "2 房",
         "sqft": "612 呎",
-        "price": "1145.9 万",
-        "unit_price": "$18,724/呎",
-        "date": "2026-11-20"
+        "price": "1152.7 万",
+        "unit_price": "$18,835/呎",
+        "date": "2026-11-30"
       },
       {
-        "unit_name": "1B座 10楼 A室",
+        "unit_name": "1B座 7楼 A室",
         "layout": "2 房",
         "sqft": "612 呎",
-        "price": "1143.6 万",
-        "unit_price": "$18,686/呎",
-        "date": "2026-11-20"
+        "price": "1148.2 万",
+        "unit_price": "$18,761/呎",
+        "date": "2026-11-30"
       },
       {
         "unit_name": "1A座 10楼 A室",
@@ -66647,12 +66647,12 @@
     "is_suspended": false,
     "stats": {
       "total": 1266,
-      "sold": 891,
-      "sale": 254,
+      "sold": 894,
+      "sale": 251,
       "priced": 6,
       "stopped": 1,
       "pending": 114,
-      "sold_rate": 70.4
+      "sold_rate": 70.6
     },
     "stopped_units": 1,
     "is_tender_project": false
@@ -66668,8 +66668,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000",
     "total_units": 1284,
-    "sale_units": 281,
-    "sold_units": 388,
+    "sale_units": 274,
+    "sold_units": 395,
     "priced_units": 40,
     "pending_units": 547,
     "basic_price_desc": "约680万起",
@@ -66865,15 +66865,15 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 609,
-        "on_sale_count": 212,
+        "unsold_count": 603,
+        "on_sale_count": 206,
         "sqft_range": "410 - 602 呎",
         "price_range": "716.7 万 - 940 万 (含招标)"
       },
       {
         "layout": "3 房",
-        "unsold_count": 195,
-        "on_sale_count": 52,
+        "unsold_count": 194,
+        "on_sale_count": 51,
         "sqft_range": "588 - 957 呎",
         "price_range": "招标"
       },
@@ -66892,7 +66892,7 @@
         "sqft": "347 呎",
         "price": "599.8 万",
         "unit_price": "$17,284/呎",
-        "date": "2026-11-08"
+        "date": "2026-12-03"
       },
       {
         "unit_name": "5B座 31楼 F室",
@@ -66903,20 +66903,28 @@
         "date": "2026-11-03"
       },
       {
-        "unit_name": "3B座 43楼 E室",
+        "unit_name": "5A座 60楼 E室",
         "layout": "2 房",
-        "sqft": "453 呎",
-        "price": "764.1 万",
-        "unit_price": "$16,867/呎",
-        "date": "2026-11-26"
+        "sqft": "461 呎",
+        "price": "763.5 万",
+        "unit_price": "$16,561/呎",
+        "date": "2026-12-03"
       },
       {
-        "unit_name": "3B座 31楼 F室",
+        "unit_name": "5A座 45楼 D室",
         "layout": "2 房",
-        "sqft": "453 呎",
-        "price": "756.2 万",
-        "unit_price": "$16,693/呎",
-        "date": "2026-11-24"
+        "sqft": "445 呎",
+        "price": "732.9 万",
+        "unit_price": "$16,469/呎",
+        "date": "2026-12-03"
+      },
+      {
+        "unit_name": "5B座 21楼 B室",
+        "layout": "3 房",
+        "sqft": "783 呎",
+        "price": "1498.8 万",
+        "unit_price": "$19,142/呎",
+        "date": "2026-11-30"
       },
       {
         "unit_name": "5B座 19楼 B室",
@@ -66925,14 +66933,6 @@
         "price": "1485.5 万",
         "unit_price": "$18,972/呎",
         "date": "2026-11-25"
-      },
-      {
-        "unit_name": "5B座 51楼 B室",
-        "layout": "3 房",
-        "sqft": "783 呎",
-        "price": "1543.2 万",
-        "unit_price": "$19,709/呎",
-        "date": "2026-11-23"
       }
     ],
     "selling_points": "1、港铁康城站临海前排一线开扬全海景：位于日出康城临海核心地段，部分中高层单位坐拥全无遮挡的蓝塘海峡壮阔海景及维港景致，尽享水岸度假生活。\n2、将蓝隧道与跨湾大桥极速直通港岛东：经将蓝隧道及跨湾连接路，驾车数分钟即达东区海底隧道及太古坊CBD，交通网络全面升级，通勤效率大增。\n3、大型成熟商场地标与高性价比品质宜居：楼下即享近50万呎大型购物中心「The LOHAS」，配备大型豪华住客会所，户型方正实用，为中产家庭优质海景大宅。",
@@ -66966,12 +66966,12 @@
     "is_suspended": false,
     "stats": {
       "total": 1284,
-      "sold": 388,
-      "sale": 252,
+      "sold": 395,
+      "sale": 245,
       "priced": 29,
       "stopped": 30,
       "pending": 585,
-      "sold_rate": 30.2
+      "sold_rate": 30.8
     },
     "stopped_units": 30,
     "is_tender_project": false
@@ -67268,7 +67268,7 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 126,
-    "sale_units": 52,
+    "sale_units": 41,
     "sold_units": 16,
     "priced_units": 0,
     "pending_units": 126,
@@ -67674,14 +67674,14 @@
       {
         "layout": "1 房",
         "unsold_count": 33,
-        "on_sale_count": 22,
+        "on_sale_count": 14,
         "sqft_range": "236 - 279 呎",
         "price_range": "501.9 万 - 591.6 万"
       },
       {
         "layout": "2 房",
         "unsold_count": 77,
-        "on_sale_count": 30,
+        "on_sale_count": 27,
         "sqft_range": "321 - 393 呎",
         "price_range": "679.9 万 - 935.6 万"
       }
@@ -67704,20 +67704,20 @@
         "date": "2026-11-24"
       },
       {
+        "unit_name": "逸里1号座 17楼 D室",
+        "layout": "2 房",
+        "sqft": "377 呎",
+        "price": "807.8 万",
+        "unit_price": "$21,428/呎",
+        "date": "2026-11-30"
+      },
+      {
         "unit_name": "逸里1号座 19楼 B室",
         "layout": "2 房",
         "sqft": "359 呎",
         "price": "809.5 万",
         "unit_price": "$22,549/呎",
         "date": "2026-11-24"
-      },
-      {
-        "unit_name": "逸里1号座 11楼 B室",
-        "layout": "2 房",
-        "sqft": "359 呎",
-        "price": "737.5 万",
-        "unit_price": "$20,544/呎",
-        "date": "2026-11-23"
       }
     ],
     "address": "萬安街18號",
@@ -67756,13 +67756,13 @@
     "stats": {
       "total": 126,
       "sold": 16,
-      "sale": 39,
+      "sale": 28,
       "priced": 13,
-      "stopped": 0,
+      "stopped": 11,
       "pending": 58,
       "sold_rate": 12.7
     },
-    "stopped_units": 0,
+    "stopped_units": 11,
     "intro_url": "https://docs.qq.com/doc/DT0NJcEZjTW9ad09O?createTs=1793243280477&templateId=31227",
     "tower_names": [
       "逸里1号"
@@ -67972,9 +67972,9 @@
     "sales_control_summary": [
       {
         "layout": "2 房",
-        "unsold_count": 66,
-        "on_sale_count": 62,
-        "sqft_range": "343 - 510 呎",
+        "unsold_count": 62,
+        "on_sale_count": 58,
+        "sqft_range": "346 - 510 呎",
         "price_range": "787.9 万 - 1270.7 万 (含招标)"
       },
       {
@@ -67995,52 +67995,52 @@
     "tower_count": 2,
     "recent_transactions": [
       {
-        "unit_name": "1座 17楼 C3室",
+        "unit_name": "1座 12楼 C3室",
         "layout": "1 房",
         "sqft": "339 呎",
-        "price": "653.7 万",
-        "unit_price": "$19,284/呎",
-        "date": "2026-11-26"
+        "price": "625.1 万",
+        "unit_price": "$18,439/呎",
+        "date": "2026-12-03"
       },
       {
-        "unit_name": "1座 17楼 C2室",
+        "unit_name": "1座 12楼 C2室",
         "layout": "1 房",
         "sqft": "339 呎",
-        "price": "641.1 万",
-        "unit_price": "$18,912/呎",
-        "date": "2026-11-26"
+        "price": "613.1 万",
+        "unit_price": "$18,086/呎",
+        "date": "2026-12-02"
       },
       {
-        "unit_name": "1座 21楼 B5室",
+        "unit_name": "1座 29楼 B5室",
         "layout": "2 房",
         "sqft": "385 呎",
-        "price": "810.9 万",
-        "unit_price": "$21,062/呎",
-        "date": "2026-11-26"
+        "price": "813.8 万",
+        "unit_price": "$21,137/呎",
+        "date": "2026-12-03"
       },
       {
-        "unit_name": "1座 17楼 B5室",
+        "unit_name": "1座 28楼 B5室",
         "layout": "2 房",
         "sqft": "385 呎",
-        "price": "785.5 万",
-        "unit_price": "$20,403/呎",
-        "date": "2026-11-26"
+        "price": "849.1 万",
+        "unit_price": "$22,056/呎",
+        "date": "2026-12-03"
       },
       {
-        "unit_name": "1座 22楼 A3室",
-        "layout": "3 房",
-        "sqft": "668 呎",
-        "price": "1962.2 万",
-        "unit_price": "$29,375/呎",
-        "date": "2026-11-15"
-      },
-      {
-        "unit_name": "1座 11楼 A1室",
+        "unit_name": "1座 21楼 A1室",
         "layout": "3 房",
         "sqft": "690 呎",
-        "price": "1742.2 万",
-        "unit_price": "$25,250/呎",
-        "date": "2026-11-15"
+        "price": "1904.4 万",
+        "unit_price": "$27,600/呎",
+        "date": "2026-12-03"
+      },
+      {
+        "unit_name": "1座 18楼 A1室",
+        "layout": "3 房",
+        "sqft": "690 呎",
+        "price": "1883.1 万",
+        "unit_price": "$27,292/呎",
+        "date": "2026-12-03"
       }
     ],
     "min_price_wan": 787.87,
@@ -68070,12 +68070,12 @@
     "is_suspended": false,
     "stats": {
       "total": 451,
-      "sold": 360,
-      "sale": 82,
+      "sold": 364,
+      "sale": 78,
       "priced": 6,
       "stopped": 4,
       "pending": 0,
-      "sold_rate": 79.8
+      "sold_rate": 80.7
     },
     "stopped_units": 4,
     "tower_names": [
@@ -68083,8 +68083,8 @@
       "第2座"
     ],
     "total_units": 451,
-    "sold_units": 359,
-    "sale_units": 88,
+    "sold_units": 363,
+    "sale_units": 84,
     "is_tender_project": false,
     "main_area": "九龙中（九龙城/何文田）",
     "micro_district": "红磡及黄埔",
@@ -71561,6 +71561,22 @@
     ],
     "recent_transactions": [
       {
+        "unit_name": "5座 6楼 B室",
+        "layout": "2 房",
+        "sqft": "698 呎",
+        "price": "1864.7 万",
+        "unit_price": "$26,715/呎",
+        "date": "2018-02-07"
+      },
+      {
+        "unit_name": "6座 23楼 A室",
+        "layout": "3 房",
+        "sqft": "901 呎",
+        "price": "2688.7 万",
+        "unit_price": "$29,842/呎",
+        "date": "2017-04-13"
+      },
+      {
         "unit_name": "6座 25楼 B室",
         "layout": "4 房",
         "sqft": "详见销控",
@@ -72676,24 +72692,24 @@
     "is_suspended": false,
     "stats": {
       "total": 139,
-      "sold": 72,
-      "sale": 42,
-      "priced": 0,
+      "sold": 83,
+      "sale": 37,
+      "priced": 4,
       "stopped": 0,
-      "pending": 25,
-      "sold_rate": 51.8
+      "pending": 15,
+      "sold_rate": 59.7
     },
     "stopped_units": 0,
     "is_sold_out": false,
     "price_tier": "",
     "total_units": 139,
-    "sale_units": 42,
-    "sold_units": 72,
+    "sale_units": 41,
+    "sold_units": 83,
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$421.21万+)",
-    "min_price_wan": 421.21,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$422.8万+)",
+    "min_price_wan": 422.8,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -72703,65 +72719,73 @@
     "sales_control_summary": [
       {
         "layout": "开放式",
-        "unsold_count": 13,
-        "on_sale_count": 9,
+        "unsold_count": 12,
+        "on_sale_count": 10,
         "sqft_range": "205 - 215 呎",
         "price_range": "招标"
       },
       {
         "layout": "1 房",
-        "unsold_count": 35,
-        "on_sale_count": 19,
-        "sqft_range": "228 - 357 呎",
+        "unsold_count": 25,
+        "on_sale_count": 15,
+        "sqft_range": "265 - 357 呎",
         "price_range": "招标"
       },
       {
         "layout": "2 房",
         "unsold_count": 7,
-        "on_sale_count": 5,
+        "on_sale_count": 6,
         "sqft_range": "357 呎",
         "price_range": "招标"
       },
       {
         "layout": "3 房",
         "unsold_count": 12,
-        "on_sale_count": 9,
+        "on_sale_count": 10,
         "sqft_range": "487 呎",
         "price_range": "招标"
       }
     ],
     "recent_transactions": [
       {
-        "unit_name": "太子壹号座 18楼 F室",
-        "layout": "开放式",
-        "sqft": "详见销控",
-        "price": "426.3 万",
-        "unit_price": "-",
-        "date": "2026-11-18"
-      },
-      {
         "unit_name": "太子壹号座 22楼 F室",
         "layout": "开放式",
         "sqft": "205 呎",
         "price": "440.5 万",
         "unit_price": "$21,488/呎",
-        "date": "2026-11-17"
+        "date": "2026-12-01"
       },
       {
-        "unit_name": "太子壹号座 6楼 D室",
+        "unit_name": "太子壹号座 7楼 G室",
+        "layout": "开放式",
+        "sqft": "215 呎",
+        "price": "422.8 万",
+        "unit_price": "$19,665/呎",
+        "date": "2026-11-30"
+      },
+      {
+        "unit_name": "太子壹号座 27楼 C室",
         "layout": "1 房",
-        "sqft": "271 呎",
-        "price": "529.3 万",
-        "unit_price": "$19,531/呎",
-        "date": "2026-11-25"
+        "sqft": "259 呎",
+        "price": "601 万",
+        "unit_price": "$23,205/呎",
+        "date": "2026-12-02"
       },
       {
-        "unit_name": "太子壹号座 26楼 B室",
+        "unit_name": "太子壹号座 27楼 B室",
         "layout": "1 房",
         "sqft": "248 呎",
-        "price": "559.3 万",
-        "unit_price": "$22,552/呎",
-        "date": "2026-11-22"
+        "price": "575.2 万",
+        "unit_price": "$23,194/呎",
+        "date": "2026-12-02"
+      },
+      {
+        "unit_name": "太子壹号座 20楼 E室",
+        "layout": "2 房",
+        "sqft": "357 呎",
+        "price": "770.3 万",
+        "unit_price": "$21,577/呎",
+        "date": "2026-11-29"
       },
       {
         "unit_name": "太子壹号座 23楼 E室",
@@ -72772,12 +72796,12 @@
         "date": "2026-11-22"
       },
       {
-        "unit_name": "太子壹号座 20楼 E室",
-        "layout": "2 房",
-        "sqft": "357 呎",
-        "price": "770.3 万",
-        "unit_price": "$21,577/呎",
-        "date": "2026-11-17"
+        "unit_name": "太子壹号座 18楼 D室",
+        "layout": "3 房",
+        "sqft": "详见销控",
+        "price": "1048 万",
+        "unit_price": "-",
+        "date": "2026-12-01"
       },
       {
         "unit_name": "太子壹号座 20楼 D室",
@@ -72785,15 +72809,7 @@
         "sqft": "487 呎",
         "price": "1060.3 万",
         "unit_price": "$21,772/呎",
-        "date": "2026-11-18"
-      },
-      {
-        "unit_name": "太子壹号座 18楼 D室",
-        "layout": "3 房",
-        "sqft": "详见销控",
-        "price": "1048 万",
-        "unit_price": "-",
-        "date": "2026-11-11"
+        "date": "2026-11-26"
       }
     ],
     "address": "",
@@ -72919,24 +72935,24 @@
     "is_suspended": false,
     "stats": {
       "total": 46,
-      "sold": 0,
-      "sale": 10,
+      "sold": 4,
+      "sale": 6,
       "priced": 0,
       "stopped": 0,
       "pending": 36,
-      "sold_rate": 0.0
+      "sold_rate": 8.7
     },
     "stopped_units": 0,
     "is_sold_out": false,
     "price_tier": "",
     "total_units": 46,
-    "sale_units": 10,
-    "sold_units": 0,
+    "sale_units": 6,
+    "sold_units": 4,
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 / 详见价单",
-    "min_price_wan": null,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$863.8万+)",
+    "min_price_wan": 863.8,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "1、佳明集团港岛北角稀缺纯两房精品：由佳明集团匠心打造，坐落北角建华街 57 号（堡垒街 66 号），全盘仅 46 伙，全数规划 383 至 388 平方呎实用 2 房（含 2 伙顶层连天台特色户），精准填补港岛核心区优质细中型两房供应缺口。\n2、一梯两伙高私隐与 3.5 米舒阔层高：采用罕见「一梯两伙」低密私隐布局，层与层之间高度最高达 3.5 米，无玄关长形大厅配开放式厨房，空间实用率与采光通风表现突出，首推即获大手买家全层扫货。\n3、双线地铁枢纽与 14 名校网成熟商圈：步行约 3-4 分钟即达港铁北角站（港岛线及将军澳线双线交汇），快速通达铜锣湾、金钟及东九龙；尽享北角汇及英皇道醇熟配套，隶属港岛 14 小学校网。",
@@ -72946,13 +72962,30 @@
     "sales_control_summary": [
       {
         "layout": "2 房",
-        "unsold_count": 46,
-        "on_sale_count": 10,
+        "unsold_count": 42,
+        "on_sale_count": 6,
         "sqft_range": "383 - 388 呎",
         "price_range": "招标"
       }
     ],
-    "recent_transactions": [],
+    "recent_transactions": [
+      {
+        "unit_name": "明翘峰座 10楼 B室",
+        "layout": "2 房",
+        "sqft": "383 呎",
+        "price": "910 万",
+        "unit_price": "$23,760/呎",
+        "date": "2026-11-27"
+      },
+      {
+        "unit_name": "明翘峰座 10楼 A室",
+        "layout": "2 房",
+        "sqft": "388 呎",
+        "price": "890 万",
+        "unit_price": "$22,938/呎",
+        "date": "2026-11-27"
+      }
+    ],
     "address": "建华街57号",
     "main_area": "",
     "micro_district": "",
@@ -72960,8 +72993,8 @@
     "primary_school_net": "14校网",
     "secondary_school_net": "东区校网",
     "school_net": "14校网",
-    "max_price_wan": null,
-    "has_price_data": false,
+    "max_price_wan": 910.0,
+    "has_price_data": true,
     "tower_count": 1,
     "selling_points": "1、佳明集团港岛北角稀缺纯两房精品：由佳明集团匠心打造，坐落北角建华街 57 号（堡垒街 66 号），全盘仅 46 伙，全数规划 383 至 388 平方呎实用 2 房（含 2 伙顶层连天台特色户），精准填补港岛核心区优质细中型两房供应缺口。\n2、一梯两伙高私隐与 3.5 米舒阔层高：采用罕见「一梯两伙」低密私隐布局，层与层之间高度最高达 3.5 米，无玄关长形大厅配开放式厨房，空间实用率与采光通风表现突出，首推即获大手买家全层扫货。\n3、双线地铁枢纽与 14 名校网成熟商圈：步行约 3-4 分钟即达港铁北角站（港岛线及将军澳线双线交汇），快速通达铜锣湾、金钟及东九龙；尽享北角汇及英皇道醇熟配套，隶属港岛 14 小学校网。",
     "property_positioning": "🏡 自住型产品",
@@ -73055,8 +73088,8 @@
         ]
       }
     },
-    "sell_status": "registration",
-    "sell_status_cn": "意向登記",
+    "sell_status": "on_sale",
+    "sell_status_cn": "出售中",
     "is_suspended": false,
     "stats": {
       "total": 82,
@@ -73144,5 +73177,206 @@
       "line2": "港铁 3站达金钟 | 🚅 高铁 5站",
       "line3": "✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*"
     }
+  },
+  {
+    "name": "瑧博",
+    "region": "九龙",
+    "district": "马头角",
+    "lat": 22.32816,
+    "lng": 114.18909,
+    "nearest_mtr": {
+      "nearest_mtr_cn": "宋皇臺",
+      "nearest_mtr_lines": "屯馬綫",
+      "nearest_mtr_lat": 22.3261,
+      "nearest_mtr_lng": 114.1894,
+      "dist_straight_m": 231,
+      "dist_walk_m": 442,
+      "walk_time_min": 5.9,
+      "route_geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.189203,
+            22.328157
+          ],
+          [
+            114.189189,
+            22.327754
+          ],
+          [
+            114.18927,
+            22.327792
+          ],
+          [
+            114.189311,
+            22.327811
+          ],
+          [
+            114.189323,
+            22.327803
+          ],
+          [
+            114.189338,
+            22.327799
+          ],
+          [
+            114.189351,
+            22.3278
+          ],
+          [
+            114.1897,
+            22.327862
+          ],
+          [
+            114.189716,
+            22.327868
+          ],
+          [
+            114.18973,
+            22.327877
+          ],
+          [
+            114.189742,
+            22.327888
+          ],
+          [
+            114.189765,
+            22.327872
+          ],
+          [
+            114.1898,
+            22.327846
+          ],
+          [
+            114.189836,
+            22.327852
+          ],
+          [
+            114.189837,
+            22.327908
+          ],
+          [
+            114.189842,
+            22.328018
+          ],
+          [
+            114.189847,
+            22.328154
+          ],
+          [
+            114.189853,
+            22.328303
+          ],
+          [
+            114.189813,
+            22.32827
+          ],
+          [
+            114.189762,
+            22.327328
+          ],
+          [
+            114.189811,
+            22.327198
+          ],
+          [
+            114.189828,
+            22.327122
+          ],
+          [
+            114.18983,
+            22.327113
+          ],
+          [
+            114.189606,
+            22.327029
+          ],
+          [
+            114.189581,
+            22.32702
+          ],
+          [
+            114.189604,
+            22.326961
+          ],
+          [
+            114.189545,
+            22.326794
+          ],
+          [
+            114.189548,
+            22.326769
+          ],
+          [
+            114.189609,
+            22.326681
+          ],
+          [
+            114.189614,
+            22.326678
+          ],
+          [
+            114.189616,
+            22.326635
+          ],
+          [
+            114.189355,
+            22.326119
+          ]
+        ]
+      }
+    },
+    "sell_status": "on_sale",
+    "sell_status_cn": "出售中",
+    "is_suspended": false,
+    "stats": {
+      "total": 120,
+      "sold": 119,
+      "sale": 1,
+      "priced": 1,
+      "stopped": 0,
+      "pending": 0,
+      "sold_rate": 99.2
+    },
+    "stopped_units": 0,
+    "is_sold_out": false,
+    "price_tier": "",
+    "total_units": 0,
+    "sale_units": 0,
+    "sold_units": 0,
+    "priced_units": 0,
+    "pending_units": 0,
+    "basic_price_desc": "售價待定",
+    "excel_min_price_desc": "招标发售 / 详见价单",
+    "min_price_wan": null,
+    "sqft_price_desc": "呎價待定",
+    "main_layout": "",
+    "reason": "全新即將發售新盤",
+    "mainland_selling_points": "1、九龙城衙前塱道3号宋皇台站步行约4分钟：新世界发展打造的九龙城核心更新标杆项目，步行约4分钟直达港铁宋皇台站，极速接驳屯马线与启德新城。\n2、新世界「瑧」系高端人文美学与智慧人居：融汇新世界一贯的人文艺术建筑底蕴与高规格智能家居系统，空间通透，开间高利用率，格调优雅别致。\n3、金字塔尖41名校网黄金教育护城河：坐拥九龙顶尖41名校网（喇沙小学、拔萃小学等），紧邻启德地下街辐射圈，名校学区与城市更新红利双轮驱动。",
+    "developer": "新世界",
+    "completion_date": "预计2027年入伙",
+    "sales_control_summary": [],
+    "recent_transactions": [],
+    "address": "",
+    "main_area": "",
+    "micro_district": "",
+    "micro_district_en": "",
+    "primary_school_net": "41校网",
+    "secondary_school_net": "九龍城校网",
+    "school_net": "41校网 / 九龍城校网",
+    "max_price_wan": null,
+    "has_price_data": false,
+    "tower_count": 1,
+    "selling_points": "1、九龙城衙前塱道3号宋皇台站步行约4分钟：新世界发展打造的九龙城核心更新标杆项目，步行约4分钟直达港铁宋皇台站，极速接驳屯马线与启德新城。\n2、新世界「瑧」系高端人文美学与智慧人居：融汇新世界一贯的人文艺术建筑底蕴与高规格智能家居系统，空间通透，开间高利用率，格调优雅别致。\n3、金字塔尖41名校网黄金教育护城河：坐拥九龙顶尖41名校网（喇沙小学、拔萃小学等），紧邻启德地下街辐射圈，名校学区与城市更新红利双轮驱动。",
+    "property_positioning": "🏡 自住型产品",
+    "core_pros": "",
+    "quantified_cons": "",
+    "commute_guidance": "",
+    "is_coming_soon": false,
+    "marketing_url": "https://drive.google.com/drive/folders/1M2dxcsAuYDCV2bLeBxrmFk5zDreOR4xC",
+    "has_marketing_materials": false,
+    "property_type": "forward",
+    "property_type_desc": "期房 (预计2027年入伙)",
+    "is_tender_project": false
   }
 ]
