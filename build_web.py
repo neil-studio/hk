@@ -671,6 +671,81 @@ def build_leaderboard_data(valid_new_project_names=None):
         print(f"构建动态排行榜失败: {e}")
         return {}
 
+def build_community_groups(real_history):
+    """基于 map/community_classification.json 与历史补全规则构建社区全期数映射表"""
+    rh_keys = list((real_history or {}).keys())
+    if not rh_keys:
+        return {}
+
+    parent_map = {}
+    cc_path = os.path.join(BASE_DIR, "map", "community_classification.json")
+    if os.path.exists(cc_path):
+        try:
+            with open(cc_path, "r", encoding="utf-8") as f:
+                cc_data = json.load(f)
+            for pname, meta in cc_data.items():
+                if isinstance(meta, dict) and meta.get("parent_community"):
+                    parent_map[pname.strip()] = str(meta["parent_community"]).strip()
+        except Exception as e:
+            print(f"提示: 读取 community_classification.json 异常: {e}")
+
+    # 补充已售罄或仅存在于历史库中的分期归属（不改变 map/community_classification.json 范围）
+    history_aliases = {
+        "Grande Monaco": "Monaco",
+        "利奥坊．首隅": "利奥坊",
+        "Baker Circle．Greenwich": "必嘉坊",
+        "维港汇 II": "维港汇",
+        "瑜一第IB期": "瑜一",
+    }
+    for k, v in history_aliases.items():
+        parent_map.setdefault(k, v)
+
+    # 排除由历史聚合生成的虚拟汇总键（避免与具体分期重复累加）
+    rh_set = set(rh_keys)
+    synthetic_exclude = set()
+    if "21 Borrett Road" in rh_set and ("21 Borrett Road 第1期" in rh_set or "应天" in rh_set):
+        synthetic_exclude.add("21 Borrett Road")
+
+    def norm_str(s):
+        return re.sub(r"[\s\.\．\・\-\_\(\)\（\）]", "", str(s or "")).lower()
+
+    def fallback_core_title(name):
+        s = str(name or "").strip()
+        s = re.sub(
+            r"(第?\s*[0-9A-Za-z一二三四五六七八九十\-]+期|(?<![A-Za-z0-9])[IVXLCDM]+(?![A-Za-z0-9])|(?<![A-Za-z0-9])\d+(?![A-Za-z0-9]))",
+            "",
+            s,
+            flags=re.IGNORECASE,
+        ).strip()
+        s = norm_str(s)
+        if not s:
+            s = norm_str(name)
+        return s
+
+    from collections import defaultdict
+    groups_by_id = defaultdict(list)
+
+    for k in rh_keys:
+        if k in synthetic_exclude:
+            continue
+        if k in parent_map:
+            gid = f"parent:{norm_str(parent_map[k])}"
+        else:
+            core = fallback_core_title(k)
+            if len(core) < 2:
+                continue
+            gid = f"core:{core}"
+        groups_by_id[gid].append(k)
+
+    community_groups = {}
+    for gid, members in groups_by_id.items():
+        unique_members = sorted(set(members))
+        if len(unique_members) > 1:
+            for m in unique_members:
+                community_groups[m] = unique_members
+    return community_groups
+
+
 def main():
     print("开始扫描价单目录并构建网页数据库...")
     ensure_dirs()
@@ -699,6 +774,7 @@ def main():
         except: pass
 
     real_history = load_real_history_analytics(custom_districts, valid_new_project_names)
+    community_groups = build_community_groups(real_history)
     leaderboards = build_leaderboard_data(valid_new_project_names)
     
     projects_list = []
@@ -1420,7 +1496,8 @@ def main():
     analytics_data = {
         'version_hash': version_hash,
         'real_history_analytics': real_history,
-        'leaderboards': leaderboards
+        'leaderboards': leaderboards,
+        'community_groups': community_groups
     }
 
     # 3. 生成对外折实价同步 API (units_lm999.json)
@@ -1546,7 +1623,11 @@ def main():
 
         as_path = os.path.join(target_dir, "analytics_data.js")
         with open(as_path, 'w', encoding='utf-8') as f:
-            f.write("window.data_real_history=" + json.dumps(real_history, ensure_ascii=False, separators=(',', ':')) + ";\nwindow.data_leaderboards=" + json.dumps(leaderboards, ensure_ascii=False, separators=(',', ':')) + ";")
+            f.write(
+                "window.data_real_history=" + json.dumps(real_history, ensure_ascii=False, separators=(',', ':')) +
+                ";\nwindow.data_leaderboards=" + json.dumps(leaderboards, ensure_ascii=False, separators=(',', ':')) +
+                ";\nwindow.data_community_groups=" + json.dumps(community_groups, ensure_ascii=False, separators=(',', ':')) + ";"
+            )
         
     # 检查是否有新增项目需要建 Google Drive 文件夹提醒
     known_folders_cache_file = os.path.join(BASE_DIR, "known_folders.json")
@@ -1571,6 +1652,20 @@ def main():
     # 保存最新已知文件夹缓存
     with open(known_folders_cache_file, 'w', encoding='utf-8') as f:
         json.dump(sorted(list(current_folders)), f, ensure_ascii=False, indent=2)
+
+    # 自动将根目录核心静态网页与脚本镜像同步至 web/，防止双份代码漂移
+    mirror_assets = [
+        "index.html", "sales.html", "featured.html", "analytics.html",
+        "secondhand.html", "admin.html", "app.js", "auth.js", "style.css"
+    ]
+    mirrored_count = 0
+    for asset_name in mirror_assets:
+        src_asset = os.path.join(BASE_DIR, asset_name)
+        dst_asset = os.path.join(WEB_DIR, asset_name)
+        if os.path.exists(src_asset):
+            shutil.copy2(src_asset, dst_asset)
+            mirrored_count += 1
+    print(f"已自动镜像同步 {mirrored_count} 个静态网页/脚本至 web/ 目录。")
 
     print(f"\n构建成功! 共处理 {global_stats['total_projects']} 个项目，包含 {len(real_history)} 个项目的真实成交历史统计。")
     print(f"数据索引已同步写入根目录及 web 目录: data.json 及 data.js")

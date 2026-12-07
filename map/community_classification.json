@@ -121,7 +121,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "天铸 (第2期)",
+    "parent_community": "天铸",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },
@@ -265,7 +265,7 @@
     "category": "B",
     "category_name": "分期大盘分期",
     "is_community": true,
-    "parent_community": "Monaco",
+    "parent_community": "Monaco One",
     "community_tag": "🏡【社区】大型地标综合体分期，尊享全期中央园林与旗舰会所群",
     "volume_format": "phase"
   },
@@ -274,7 +274,7 @@
     "category": "B",
     "category_name": "分期大盘分期",
     "is_community": true,
-    "parent_community": "Monaco",
+    "parent_community": "Monaco One",
     "community_tag": "🏡【社区】大型地标综合体分期，尊享全期中央园林与旗舰会所群",
     "volume_format": "phase"
   },
@@ -634,7 +634,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "叡璟I",
+    "parent_community": "叡璟",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },
@@ -643,7 +643,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "汇玺III",
+    "parent_community": "汇玺",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },
@@ -742,7 +742,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "海璇 II",
+    "parent_community": "海璇",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },
@@ -787,7 +787,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "21 Borrett Road 第1期",
+    "parent_community": "21 Borrett Road",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },
@@ -859,7 +859,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "应天",
+    "parent_community": "21 Borrett Road",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },
@@ -1138,7 +1138,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "Blue Coast II",
+    "parent_community": "Blue Coast",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },
@@ -1363,7 +1363,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "叡璟II",
+    "parent_community": "叡璟",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },
@@ -1462,7 +1462,7 @@
     "category": "A",
     "category_name": "多座组团地标大盘",
     "is_community": true,
-    "parent_community": "汇玺II",
+    "parent_community": "汇玺",
     "community_tag": "🏡【社区】多座组团地标大盘，配备大型度假式综合会所与园林",
     "volume_format": "estate"
   },

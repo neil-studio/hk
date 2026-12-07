@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 4. 离线成交历史与排行榜数据懒加载 (2.1MB 独立 JSON，按需背景加载)
   window.loadAnalyticsData = async function() {
-    if (window.data_real_history && window.data_leaderboards) return;
+    if (window.data_real_history && window.data_leaderboards && window.data_community_groups) return;
     try {
       const vKey = Math.floor(Date.now() / (1000 * 60 * 15));
       const resp = await fetch('analytics_data.json?v=' + vKey);
@@ -102,6 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const adata = await resp.json();
         window.data_real_history = adata.real_history_analytics || {};
         window.data_leaderboards = adata.leaderboards || {};
+        window.data_community_groups = adata.community_groups || {};
       }
     } catch(e) {
       console.warn('读取 analytics_data.json 失败:', e);
@@ -739,7 +740,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const getProjectCoreTitle = (name) => {
       let s = String(name || '').trim();
-      s = s.replace(/(第?\s*[0-9A-Za-z一二三四五六七八九十]+期|\b[IVXLCDM]+\b|\b\d+\b)/gi, '').trim();
+      s = s.replace(/(第?\s*[0-9A-Za-z一二三四五六七八九十\-]+期|\b[IVXLCDM]+\b|\b\d+\b)/gi, '').trim();
       s = normalize(s);
       if (!s) s = normalize(name);
       return s;
@@ -751,12 +752,28 @@ document.addEventListener('DOMContentLoaded', () => {
     // 1. 精确期数匹配 (默认模式：绝对防止不同期数成交混淆)
     const exactKey = Object.keys(rh).find(k => k === projectName || normalize(k) === targetNorm);
     
-    // 2. 社区全期数列表 (查阅宏观全社区走势)
-    const communityKeys = Object.keys(rh).filter(k => {
-      const kNorm = normalize(k);
-      const kCore = getProjectCoreTitle(k);
-      return k === projectName || kNorm === targetNorm || (targetCore.length >= 3 && kCore === targetCore);
-    });
+    // 2. 社区全期数列表 (优先读取后端固化的社区归属映射，其次以修复后的核心名兜底)
+    const cg = (window.data_community_groups && typeof window.data_community_groups === 'object')
+      ? window.data_community_groups
+      : {};
+    const mappedGroup = cg[exactKey] || cg[projectName] || (Object.entries(cg).find(([k]) => normalize(k) === targetNorm) || [])[1];
+    let communityKeys = Array.isArray(mappedGroup)
+      ? mappedGroup.filter(k => Boolean(rh[k]))
+      : [];
+
+    if (communityKeys.length === 0) {
+      if (exactKey === '21 Borrett Road') {
+        communityKeys = ['21 Borrett Road'];
+      } else {
+        const hasBorrettPhase = Boolean(rh['21 Borrett Road 第1期'] || rh['应天']);
+        communityKeys = Object.keys(rh).filter(k => {
+          if (hasBorrettPhase && k === '21 Borrett Road') return false;
+          const kNorm = normalize(k);
+          const kCore = getProjectCoreTitle(k);
+          return k === projectName || kNorm === targetNorm || (targetCore.length >= 2 && kCore === targetCore);
+        });
+      }
+    }
 
     // 确定当前视图要处理的数据 Keys
     let activeKeys = [];
@@ -3120,58 +3137,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
-  // 🔒 专属访问密码保护门 (Password Gate: lm8888)
-  function initSiteAuth() {
-    const AUTH_KEY = 'hk_site_auth_token';
-    const TARGET_PWD = 'lm8888';
-
-    const isUnlocked = sessionStorage.getItem(AUTH_KEY) === 'unlocked_lm8888' || localStorage.getItem(AUTH_KEY) === 'unlocked_lm8888';
-
-    const overlay = document.getElementById('siteAuthOverlay');
-    if (!isUnlocked) {
-      document.documentElement.classList.add('site-locked');
-      document.documentElement.classList.remove('unlocked-auth');
-    } else {
-      document.documentElement.classList.add('unlocked-auth');
-      document.documentElement.classList.remove('site-locked');
-      if (overlay) overlay.classList.add('unlocked');
-      return;
-    }
-
-    if (!overlay) return;
-
-    const pwdInput = document.getElementById('siteAuthPassword');
-    const authBtn = document.getElementById('siteAuthBtn');
-    const errorMsg = document.getElementById('siteAuthError');
-
-    const verify = () => {
-      const inputVal = (pwdInput?.value || '').trim();
-      if (inputVal === TARGET_PWD) {
-        sessionStorage.setItem(AUTH_KEY, 'unlocked_lm8888');
-        localStorage.setItem(AUTH_KEY, 'unlocked_lm8888');
-        document.documentElement.classList.add('unlocked-auth');
-        document.documentElement.classList.remove('site-locked');
-        overlay.classList.add('unlocked');
-        if (errorMsg) errorMsg.textContent = '';
-      } else {
-        if (errorMsg) errorMsg.textContent = '❌ 密码错误，请重新输入';
-        if (pwdInput) {
-          pwdInput.style.borderColor = '#ef4444';
-          pwdInput.focus();
-          pwdInput.select();
-        }
-      }
-    };
-
-    if (authBtn) authBtn.onclick = verify;
-    if (pwdInput) {
-      pwdInput.onkeydown = (e) => {
-        if (e.key === 'Enter') verify();
-      };
-    }
+  // 鉴权已由全局 auth.js (window.HKAuth) 统一接管
+  if (window.HKAuth) {
+    window.HKAuth.ready().then(() => window.HKAuth.applyPermissions());
   }
-
-  initSiteAuth();
 
   // 启动主逻辑
   loadData();
