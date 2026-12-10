@@ -1304,9 +1304,55 @@ def main():
     print("补充抓取完成！")
 
 
+GLOBAL_EXCEL_HEADERS = [
+    "序号", "项目ID", "项目名称", "区域", "商圈", "开发商", "楼栋名称", "楼层", "房号", "户型",
+    "实用面积 (平方呎)", "销控状态", "成交日期", "单位总价 (港币)", "实用呎价 (港币/呎)",
+    "最高折扣", "折实总价 (港币)", "折实呎价 (港币/呎)", "付款办法", "是否招标"
+]
+
+
+def _build_global_row(seq, u):
+    """构建与 HKP 主表严格对齐的 20 列全局汇总行。"""
+    return [
+        seq,
+        u.get('项目ID', '-'),
+        u['项目名称'],
+        u['区域'],
+        u['商圈'],
+        u['开发商'],
+        u['楼栋名称'],
+        u['楼层'],
+        u['房号'],
+        u['户型'],
+        u['实用面积'],
+        u['销控状态'],
+        u['成交日期'],
+        u['总价'],
+        u['呎价'],
+        u.get('最高折扣', '-'),
+        u.get('折实总价', '暂无'),
+        u.get('折实呎价', '暂无'),
+        u.get('付款办法', '-'),
+        u['是否招标'],
+    ]
+
+
+def _write_global_row_cells(ws, row_idx, row_vals, font_data, align_ctr, border_thin):
+    """写入全局汇总表行单元格并应用统一样式与数字格式。"""
+    for col_idx, val in enumerate(row_vals, 1):
+        c = ws.cell(row=row_idx, column=col_idx, value=val)
+        c.font = font_data
+        c.alignment = align_ctr
+        c.border = border_thin
+        if col_idx in (14, 15, 17, 18) and isinstance(val, (int, float)) and not isinstance(val, bool):
+            c.number_format = '$#,##0'
+        elif col_idx == 11 and isinstance(val, (int, float)) and not isinstance(val, bool):
+            c.number_format = '#,##0'
+
+
 def _append_to_global_excel(global_path, new_units):
     """
-    将新抓取的数据追加到全局汇总表。
+    将新抓取的数据追加到全局汇总表（20 列与 HKP 主表严格对齐）。
     若文件存在，则在末尾追加行；若不存在，则新建。
     """
     if not os.path.exists(global_path):
@@ -1329,32 +1375,47 @@ def _append_to_global_excel(global_path, new_units):
         top=Side(style='thin', color='BFBFBF'), bottom=Side(style='thin', color='BFBFBF')
     )
 
-    # 找到第一个空行
     last_row = ws.max_row
-    # 检查是否已有这些项目，避免重复
+    max_seq = 0
     existing_keys = set()
     for row in ws.iter_rows(min_row=3, values_only=True):
-        if row and row[1]:  # 项目名称在第2列
-            existing_keys.add((str(row[1]), str(row[7] or ''), str(row[8] or '')))  # (pname, floor, flat)
+        if not row or not any(row):
+            continue
+        if isinstance(row[0], (int, float)) and not isinstance(row[0], bool):
+            max_seq = max(max_seq, int(row[0]))
+        if len(row) >= 14 and row[13] in ('是', '否') and (len(row) < 15 or row[14] is None):
+            # 兼容历史可能残留的 14 列错位行
+            if row[1]:
+                existing_keys.add((
+                    str(row[1]).strip(),
+                    str(row[4] or '').strip(),
+                    str(row[5] or '').strip(),
+                    str(row[6] or '').strip(),
+                ))
+        elif len(row) >= 9 and row[2]:
+            existing_keys.add((
+                str(row[2]).strip(),
+                str(row[6] or '').strip(),
+                str(row[7] or '').strip(),
+                str(row[8] or '').strip(),
+            ))
 
     added = 0
+    next_seq = max_seq
     for u in new_units:
-        key = (str(u['项目名称']), str(u['楼层'] or ''), str(u['房号'] or ''))
+        key = (
+            str(u['项目名称']).strip(),
+            str(u['楼栋名称'] or '').strip(),
+            str(u['楼层'] or '').strip(),
+            str(u['房号'] or '').strip(),
+        )
         if key in existing_keys:
-            continue  # 已存在，跳过
+            continue
 
         last_row += 1
-        row_vals = [
-            u['区域'], u['项目名称'], u['商圈'], u['开发商'],
-            u['楼栋名称'], u['楼层'], u['房号'], u['户型'],
-            u['实用面积'], u['销控状态'], u['成交日期'],
-            u['总价'], u['呎价'], u['是否招标']
-        ]
-        for col_idx, val in enumerate(row_vals, 1):
-            c = ws.cell(row=last_row, column=col_idx, value=val)
-            c.font = font_data
-            c.alignment = align_ctr
-            c.border = border_thin
+        next_seq += 1
+        row_vals = _build_global_row(next_seq, u)
+        _write_global_row_cells(ws, last_row, row_vals, font_data, align_ctr, border_thin)
 
         existing_keys.add(key)
         added += 1
@@ -1364,20 +1425,43 @@ def _append_to_global_excel(global_path, new_units):
 
 
 def _write_global_excel_new(global_path, units):
-    """新建全局汇总表"""
+    """新建全局汇总表（20 列结构与 HKP 主表完全一致）。"""
     wb = openpyxl.Workbook()
     ws = wb.active
-    ws.title = "全局销控汇总"
-    headers = ["区域", "项目名称", "商圈", "开发商", "楼栋名称", "楼层", "房号", "户型",
-               "实用面积 (平方呎)", "销控状态", "成交日期", "总价 (港币)", "实用呎价 (港币/呎)", "是否招标"]
-    for c, h in enumerate(headers, 1):
-        ws.cell(row=1, column=c, value=h)
-    for row_idx, u in enumerate(units, 2):
-        vals = [u['区域'], u['项目名称'], u['商圈'], u['开发商'], u['楼栋名称'],
-                u['楼层'], u['房号'], u['户型'], u['实用面积'], u['销控状态'],
-                u['成交日期'], u['总价'], u['呎价'], u['是否招标']]
-        for c, v in enumerate(vals, 1):
-            ws.cell(row=row_idx, column=c, value=v)
+    ws.title = "一手新盘销控汇总"
+
+    font_title  = Font(name='Microsoft YaHei', size=14, bold=True)
+    font_header = Font(name='Microsoft YaHei', size=10, bold=True)
+    font_data   = Font(name='Microsoft YaHei', size=9)
+    align_ctr   = Alignment(horizontal='center', vertical='center', wrap_text=True)
+    border_thin = Border(
+        left=Side(style='thin', color='BFBFBF'), right=Side(style='thin', color='BFBFBF'),
+        top=Side(style='thin', color='BFBFBF'), bottom=Side(style='thin', color='BFBFBF')
+    )
+    fill_header = PatternFill(start_color='F2F2F2', end_color='F2F2F2', fill_type='solid')
+
+    ws.merge_cells("A1:T1")
+    ws['A1'] = "香港港岛、九龙一手新盘单位销控明细汇总表"
+    ws['A1'].font = font_title
+    ws['A1'].alignment = align_ctr
+    ws.row_dimensions[1].height = 40
+
+    ws.row_dimensions[2].height = 25
+    for col_idx, h in enumerate(GLOBAL_EXCEL_HEADERS, 1):
+        c = ws.cell(row=2, column=col_idx, value=h)
+        c.font = font_header
+        c.alignment = align_ctr
+        c.fill = fill_header
+        c.border = border_thin
+
+    for seq, u in enumerate(units, 1):
+        row_vals = _build_global_row(seq, u)
+        _write_global_row_cells(ws, seq + 2, row_vals, font_data, align_ctr, border_thin)
+
+    widths = [6, 12, 18, 8, 12, 12, 10, 8, 8, 8, 14, 10, 12, 14, 14, 10, 14, 14, 16, 8]
+    for c_idx, w in enumerate(widths, 1):
+        ws.column_dimensions[get_column_letter(c_idx)].width = w
+
     wb.save(global_path)
 
 

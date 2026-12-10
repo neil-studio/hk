@@ -41,6 +41,33 @@ confirm_on_error() {
 }
 
 # ==========================================
+# [0/6] 自动创建更新前备份 Tag 并保存单位快照
+# ==========================================
+TAG_BASE="backup-before-update-$(date +'%Y%m%d')"
+TAG_NAME="${TAG_BASE}"
+TAG_SEQ=2
+while git rev-parse -q --verify "refs/tags/${TAG_NAME}" >/dev/null 2>&1 || \
+      git ls-remote --exit-code --tags origin "refs/tags/${TAG_NAME}" >/dev/null 2>&1; do
+    TAG_NAME="${TAG_BASE}-${TAG_SEQ}"
+    TAG_SEQ=$((TAG_SEQ + 1))
+done
+
+echo "[0/6] 正在自动创建并推送更新前备份 Tag: ${TAG_NAME}..."
+git tag -a "${TAG_NAME}" -m "自动备份(更新前): $(date +'%Y-%m-%d %H:%M:%S')" && git push origin "${TAG_NAME}"
+if [ $? -ne 0 ]; then
+    confirm_on_error "0/6 自动创建/推送备份 Tag (${TAG_NAME})"
+else
+    echo "✅ 备份 Tag 已安全推送至远端: ${TAG_NAME}"
+fi
+
+echo "📸 正在保存更新前全量单位状态快照..."
+python3 audit_price_changes.py snapshot
+if [ $? -ne 0 ]; then
+    confirm_on_error "0/6 更新前单位快照保存"
+fi
+echo ""
+
+# ==========================================
 # [1/6] 更新楼盘基础信息数据库
 # ==========================================
 echo "[1/6] 正在更新楼盘基础信息数据库 (开发商/校网/GPS/关键日期等)..."
@@ -154,6 +181,16 @@ if [ $? -ne 0 ]; then
     echo "❌ 错误: 地图导出数据提取失败，已安全中止推送。"
     read -p "按回车键退出..."
     exit 1
+fi
+
+# ==========================================
+# [审计] 自动生成在售价格与状态变动报告 (规范第七条)
+# ==========================================
+echo ""
+echo "[审计] 正在对比新旧销控数据，生成价格与状态变动明细..."
+python3 audit_price_changes.py diff
+if [ $? -ne 0 ]; then
+    confirm_on_error "价格与状态变动审计"
 fi
 
 # ==========================================
