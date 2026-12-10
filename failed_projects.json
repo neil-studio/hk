@@ -24,6 +24,14 @@
     "sell_status": "sales_suspended"
   },
   {
+    "id": "E000019791",
+    "name": "奕馆",
+    "region": "九龙",
+    "district": "尖沙咀",
+    "developer": "新世界",
+    "sell_status": "coming_soon"
+  },
+  {
     "id": "P000001242",
     "name": "花语海第1期",
     "region": "九龙",
