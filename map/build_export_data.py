@@ -1528,6 +1528,33 @@ def main():
             else:
                 p["excel_min_price_desc"] = "招标发售 / 详见价单"
 
+    # 统一按 data.json 的 HKP 主榜排序对齐（美联独有及非HKP项目排在最后，按在售状态与在售套数次级排序）
+    def _norm_rank_key(s):
+        return re.sub(r'[\s\.\-．·\(\)\（\）]', '', (s or '').lower())
+
+    data_json_norm_map = {_norm_rank_key(k): v for k, v in data_json_map.items()}
+    for p in projects:
+        pname_clean = (p.get("name") or "").strip()
+        dj_match = data_json_map.get(pname_clean) or data_json_norm_map.get(_norm_rank_key(pname_clean))
+        if dj_match and "hkp_rank" in dj_match:
+            p["hkp_rank"] = dj_match["hkp_rank"]
+        else:
+            p["hkp_rank"] = 999999
+
+    def _map_sort_key(p):
+        rank = p.get("hkp_rank", 999999)
+        if rank < 999999:
+            return (0, rank, 0, 0, p.get("name", ""))
+        is_sold_out = p.get("sell_status") == "sold_out" or p.get("is_sold_out") is True
+        is_paused = p.get("is_suspended") is True or p.get("sell_status") in ("sales_suspended", "coming_soon")
+        st_priority = 2 if is_sold_out else (1 if is_paused else 0)
+        sale_u = p.get("sale_units") or 0
+        if not sale_u and isinstance(p.get("stats"), dict):
+            sale_u = (p["stats"].get("sale", 0) or 0) + (p["stats"].get("priced", 0) or 0)
+        return (1, rank, st_priority, -sale_u, p.get("name", ""))
+
+    projects.sort(key=_map_sort_key)
+
     print(f"4️⃣ 保存更新至 {COORDS_FILE} (共 {len(projects)} 个楼盘，挂载楼盘卖点 {sp_attached} 个，挂载最近成交数据 {tx_attached} 个)...")
     with open(COORDS_FILE, "w", encoding="utf-8") as f:
         json.dump(projects, f, ensure_ascii=False, indent=2)

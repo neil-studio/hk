@@ -105,7 +105,7 @@ def fetch_hkp_status_map():
         headers = {'Authorization': f'Bearer {token}'}
         r = requests.get('https://data.hkp.com.hk/search/v2/new-properties?limit=1000', headers=headers, verify=False, timeout=10)
         if r.status_code == 200:
-            for p in r.json().get('result', []):
+            for hkp_idx, p in enumerate(r.json().get('result', [])):
                 pname_raw = p.get('name', '')
                 pname = scraper.t2s(pname_raw) if pname_raw else ''
                 st = p.get('sell_status', 'on_sale')
@@ -121,6 +121,7 @@ def fetch_hkp_status_map():
 
                 item_info = {
                     'name': pname,
+                    'hkp_rank': hkp_idx,
                     'sell_status': st,
                     'sell_status_cn': st_cn,
                     'region': reg_cn,
@@ -1454,16 +1455,37 @@ def main():
         st['sold_rate'] = new_rate
         proj['stats'] = st
 
-    # 按照用户指定优先显示规则置顶特定项目在前几位
-    PINNED_PROJECT_PREFIXES = ['叡璟', '海瑅湾', '海德园', '首岸', '壹沐', '必嘉坊', 'the haddon', '首汇']
-    def get_pinned_index(p):
-        name_lower = (p.get('name') or '').lower()
-        for idx, prefix in enumerate(PINNED_PROJECT_PREFIXES):
-            if prefix.lower() in name_lower:
-                return idx
-        return 999
+    # 统一按 HKP 一手新盘主榜顺序排列；美联独有/非HKP项目排在最后，并按在售状态及在售套数次级排序
+    def norm_rank_name(s):
+        return re.sub(r'[\s\.\-．·\(\)\（\）]', '', (s or '').lower())
 
-    projects_list.sort(key=lambda p: get_pinned_index(p))
+    hkp_rank_by_norm = {
+        norm_rank_name(k): v['hkp_rank']
+        for k, v in hkp_status_map.items()
+        if 'hkp_rank' in v
+    }
+
+    for proj in projects_list:
+        pname = proj.get('name', '')
+        rank = hkp_status_map.get(pname, {}).get('hkp_rank')
+        if rank is None:
+            rank = hkp_rank_by_norm.get(norm_rank_name(pname), 999999)
+        proj['hkp_rank'] = rank
+
+    def get_hkp_sort_key(p):
+        rank = p.get('hkp_rank', 999999)
+        if rank < 999999:
+            return (0, rank, 0, 0, p.get('name', ''))
+        st = p.get('stats', {})
+        total_u = st.get('total', 0) or 0
+        sold_u = st.get('sold', 0) or 0
+        is_sold_out = (p.get('sell_status') == 'sold_out') or (total_u > 0 and sold_u >= total_u)
+        is_paused = p.get('is_suspended', False) or p.get('sell_status') in ('sales_suspended', 'coming_soon')
+        st_priority = 2 if is_sold_out else (1 if is_paused else 0)
+        avail_u = (st.get('sale', 0) or 0) + (st.get('priced', 0) or 0)
+        return (1, rank, st_priority, -avail_u, p.get('name', ''))
+
+    projects_list.sort(key=get_hkp_sort_key)
 
     # 重新汇总全站全局统计看板
     global_stats['total_projects'] = len(projects_list)
