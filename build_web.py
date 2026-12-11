@@ -1074,34 +1074,36 @@ def main():
     else:
         print(f"楼盘资料.xlsx 文件不存在: {project_info_excel}")
 
-    # 遍历 BASE_DIR 下的子文件夹
+    # 预扫描 BASE_DIR 下的项目子文件夹并按规范项目名去重（仅保留 mtime 最新的目录，防商圈改名遗留旧目录造成双卡片）
+    EXCLUDE_DISTRICTS = {"将军澳", "茶果岭、油塘及鲤鱼门", "长沙湾", "牛头角及九龙湾", "慈云山、钻石山及新蒲岗", "牛池湾"}
+    INCLUDE_PROJECT_WHITELIST = {"海瑅湾 I", "海瑅湾 II", "海瑅湾 1", "海瑅湾 2", "海瑅湾I", "海瑅湾II"}
+    EXCLUDE_PROJECTS = {"33清水湾第1期", "33清水湾", "皇第", "利奥坊．壹隅", "利奥坊壹隅"}
+
+    def _norm_folder_proj_key(name_str):
+        return re.sub(r'[\s\.\-．·\(\)\（\）]', '', (name_str or '').lower())
+
+    candidates_by_key = {}
     for d in sorted(os.listdir(BASE_DIR)):
         dir_path = os.path.join(BASE_DIR, d)
         if not os.path.isdir(dir_path):
             continue
-            
         if d.startswith('.') or d in ['web', 'scratch', 'map', 'api']:
             continue
-            
         parts = d.split('-')
         if len(parts) < 3:
             continue
-            
+
         region = parts[0].strip()
         district = parts[1].strip()
         project_name = "-".join(parts[2:]).strip()
-        
-        EXCLUDE_DISTRICTS = {"将军澳", "茶果岭、油塘及鲤鱼门", "长沙湾", "牛头角及九龙湾", "慈云山、钻石山及新蒲岗", "牛池湾"}
-        INCLUDE_PROJECT_WHITELIST = {"海瑅湾 I", "海瑅湾 II", "海瑅湾 1", "海瑅湾 2", "海瑅湾I", "海瑅湾II"}
-        EXCLUDE_PROJECTS = {"33清水湾第1期", "33清水湾", "皇第", "利奥坊．壹隅", "利奥坊壹隅"}
+
         if project_name in EXCLUDE_PROJECTS:
             continue
         if region == "九龙" and district in EXCLUDE_DISTRICTS and project_name not in INCLUDE_PROJECT_WHITELIST:
             continue
-        
+
         excel_filename = f"{project_name}_销控明细表.xlsx"
         src_excel_path = os.path.join(dir_path, excel_filename)
-        
         if not os.path.exists(src_excel_path):
             found = False
             for file in os.listdir(dir_path):
@@ -1112,6 +1114,37 @@ def main():
                     break
             if not found:
                 continue
+
+        mtime = os.path.getmtime(src_excel_path)
+        dedup_key = _norm_folder_proj_key(project_name)
+        candidates_by_key.setdefault(dedup_key, []).append({
+            'dir': d,
+            'dir_path': dir_path,
+            'region': region,
+            'district': district,
+            'project_name': project_name,
+            'src_excel_path': src_excel_path,
+            'mtime': mtime,
+        })
+
+    deduped_entries = []
+    for dedup_key, group in candidates_by_key.items():
+        if len(group) > 1:
+            chosen = max(group, key=lambda x: (x['mtime'], x['dir']))
+            ignored = [x['dir'] for x in group if x is not chosen]
+            print(f"⚠️ [同名项目去重告警] [{chosen['project_name']}] 存在多个目录 {[x['dir'] for x in group]}，已仅保留最新目录 [{chosen['dir']}]，忽略旧目录 {ignored}")
+            deduped_entries.append(chosen)
+        else:
+            deduped_entries.append(group[0])
+
+    for entry in sorted(deduped_entries, key=lambda x: x['dir']):
+        d = entry['dir']
+        dir_path = entry['dir_path']
+        region = entry['region']
+        district = entry['district']
+        project_name = entry['project_name']
+        src_excel_path = entry['src_excel_path']
+        mtime = entry['mtime']
         
         stats = parse_project_stats(src_excel_path)
         
@@ -1122,13 +1155,12 @@ def main():
         dest_excel_path = os.path.join(FILES_DIR, dest_filename)
         
         try:
-            for d in [FILES_DIR, ROOT_FILES_DIR]:
-                shutil.copy2(src_excel_path, os.path.join(d, dest_filename))
+            for out_dir in [FILES_DIR, ROOT_FILES_DIR]:
+                shutil.copy2(src_excel_path, os.path.join(out_dir, dest_filename))
             file_size_kb = round(os.path.getsize(dest_excel_path) / 1024, 1)
         except Exception as e:
             continue
             
-        mtime = os.path.getmtime(src_excel_path)
         last_updated_date = datetime.fromtimestamp(mtime).strftime('%Y-%m-%d')
         
         hkp_st_info = hkp_status_map.get(project_name, {})

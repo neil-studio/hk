@@ -63173,13 +63173,13 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 825,
-    "sale_units": 9,
+    "sale_units": 21,
     "sold_units": 779,
     "priced_units": 0,
     "pending_units": 37,
     "basic_price_desc": "",
-    "excel_min_price_desc": "$4863.41万 - $9100.61万",
-    "min_price_wan": 4863.41,
+    "excel_min_price_desc": "$5526.6万 - $1.03亿",
+    "min_price_wan": 5526.6,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -63300,9 +63300,9 @@
       {
         "layout": "2 房",
         "unsold_count": 19,
-        "on_sale_count": 3,
+        "on_sale_count": 15,
         "sqft_range": "676 - 693 呎",
-        "price_range": "4863.4 万 (含招标)"
+        "price_range": "5526.6 万 (含招标)"
       },
       {
         "layout": "3 房",
@@ -63316,7 +63316,7 @@
         "unsold_count": 21,
         "on_sale_count": 6,
         "sqft_range": "1101 - 3174 呎",
-        "price_range": "9100.6 万 (含招标)"
+        "price_range": "1.03 亿 (含招标)"
       }
     ],
     "recent_transactions": [
@@ -63326,7 +63326,7 @@
         "sqft": "435 呎",
         "price": "1296 万",
         "unit_price": "$29,793/呎",
-        "date": "2016-08-08"
+        "date": "2016-08-07"
       },
       {
         "unit_name": "星钻玺座 51楼 K室",
@@ -63334,15 +63334,7 @@
         "sqft": "435 呎",
         "price": "1517.5 万",
         "unit_price": "$34,886/呎",
-        "date": "2013-11-28"
-      },
-      {
-        "unit_name": "彗钻玺座 37楼 E室",
-        "layout": "2 房",
-        "sqft": "676 呎",
-        "price": "2300 万",
-        "unit_price": "$34,024/呎",
-        "date": "2021-10-05"
+        "date": "2013-11-27"
       },
       {
         "unit_name": "天钻玺座 85楼 B室",
@@ -63350,7 +63342,15 @@
         "sqft": "693 呎",
         "price": "5178.4 万",
         "unit_price": "$74,724/呎",
-        "date": "2021-08-03"
+        "date": "2021-08-02"
+      },
+      {
+        "unit_name": "天钻玺座 77楼 B室",
+        "layout": "2 房",
+        "sqft": "693 呎",
+        "price": "5100 万",
+        "unit_price": "$73,593/呎",
+        "date": "2018-10-18"
       },
       {
         "unit_name": "皇钻玺座 79楼 C室",
@@ -63358,7 +63358,7 @@
         "sqft": "1608 呎",
         "price": "1.31 亿",
         "unit_price": "$81,300/呎",
-        "date": "2021-10-04"
+        "date": "2021-10-03"
       },
       {
         "unit_name": "皇钻玺座 80楼 E室",
@@ -63366,7 +63366,7 @@
         "sqft": "933 呎",
         "price": "3950.1 万",
         "unit_price": "$42,338/呎",
-        "date": "2013-12-24"
+        "date": "2013-12-23"
       },
       {
         "unit_name": "天钻玺座 91楼 C室",
@@ -63374,7 +63374,7 @@
         "sqft": "1798 呎",
         "price": "2.32 亿",
         "unit_price": "$129,014/呎",
-        "date": "2025-08-26"
+        "date": "2025-08-25"
       },
       {
         "unit_name": "天钻玺座 89楼 A室",
@@ -63382,7 +63382,7 @@
         "sqft": "1574 呎",
         "price": "1.50 亿",
         "unit_price": "$95,009/呎",
-        "date": "2025-04-23"
+        "date": "2025-04-22"
       }
     ],
     "address": "柯士甸道西1號",
@@ -63393,7 +63393,7 @@
     "primary_school_net": "31校网",
     "secondary_school_net": "油尖旺区校网",
     "school_net": "31校网 / 油尖旺区校网",
-    "max_price_wan": 9100.61,
+    "max_price_wan": 10341.6,
     "has_price_data": true,
     "building_count": 7,
     "selling_points": "1、九龙站上盖香港地标级顶奢天际豪宅：新鸿基地产在港铁九龙站倾力打造的全港最高纯住宅地标建筑之一，直面全无遮挡的维多利亚港一线璀璨海景及中环天际线，全球闻名。\n2、机场快线/高铁/西九文化区三合一枢纽：楼下即达港铁九龙站、机场快线及圆方Elements商场，地下通道直连西九龙高铁站及M+、故宫文化博物馆，极速穿梭全球与大湾区。\n3、新鸿基巅峰装标与极强全球硬通货属性：配备逾10万呎六星级超豪华会所「d'Oro」，高层单位更配设专属天际私家泳池，在香港二手豪宅市场享有极高的抗跌与全球变现流通能力。",
@@ -63431,10 +63431,10 @@
     "stats": {
       "total": 825,
       "sold": 779,
-      "sale": 9,
+      "sale": 21,
       "priced": 0,
       "stopped": 0,
-      "pending": 37,
+      "pending": 25,
       "sold_rate": 94.4
     },
     "stopped_units": 0,
