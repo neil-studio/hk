@@ -49,29 +49,29 @@
     "price_list": "3K"
   },
   "2_12_D": {
-    "original_price": 1837500018651000,
-    "discount_price": 1697827048483200,
-    "discount_percent_str": "7.60%",
+    "original_price": 18651000,
+    "discount_price": 17323200,
+    "discount_percent_str": "7.12%",
     "payment_method": "現金付款計劃 (減3.5%) + 代繳從價印花稅",
     "price_list": "3K"
   },
   "2_8_D": {
-    "original_price": 1803600018307000,
-    "discount_price": 1666503871915300,
-    "discount_percent_str": "7.60%",
+    "original_price": 18307000,
+    "discount_price": 17003700,
+    "discount_percent_str": "7.12%",
     "payment_method": "現金付款計劃 (減3.5%) + 代繳從價印花稅",
     "price_list": "3K"
   },
   "2_7_D": {
-    "original_price": 1797900018249000,
-    "discount_price": 1661237143111700,
-    "discount_percent_str": "7.60%",
+    "original_price": 18249000,
+    "discount_price": 16949800,
+    "discount_percent_str": "7.12%",
     "payment_method": "現金付款計劃 (減3.5%) + 代繳從價印花稅",
     "price_list": "3K"
   },
   "2_26_E": {
-    "original_price": 1960000016170000,
-    "discount_price": 1891400015604000,
+    "original_price": 16170000,
+    "discount_price": 15604000,
     "discount_percent_str": "3.50%",
     "payment_method": "現金付款計劃 (減3.5%)",
     "price_list": "3K"
@@ -134,9 +134,9 @@
   },
   "2_12_E": {
     "original_price": 19024000,
-    "discount_price": 17669600,
-    "discount_percent_str": "7.12%",
-    "payment_method": "現金付款計劃 (減3.5%) + 代繳從價印花稅",
+    "discount_price": 18358100,
+    "discount_percent_str": "3.50%",
+    "payment_method": "現金付款計劃 (減3.5%)",
     "price_list": "3K"
   },
   "2_10_E": {
@@ -154,17 +154,17 @@
     "price_list": "3K"
   },
   "2_8_E": {
-    "original_price": 1879400015505000,
-    "discount_price": 1736542121826400,
-    "discount_percent_str": "7.60%",
-    "payment_method": "現金付款計劃 (減3.5%) + 代繳從價印花稅",
+    "original_price": 15505000,
+    "discount_price": 14962300,
+    "discount_percent_str": "3.50%",
+    "payment_method": "現金付款計劃 (減3.5%)",
     "price_list": "3K"
   },
   "2_7_E": {
     "original_price": 18736000,
-    "discount_price": 17402100,
-    "discount_percent_str": "7.12%",
-    "payment_method": "現金付款計劃 (減3.5%) + 代繳從價印花稅",
+    "discount_price": 18080200,
+    "discount_percent_str": "3.50%",
+    "payment_method": "現金付款計劃 (減3.5%)",
     "price_list": "3K"
   },
   "2_6_E": {
@@ -266,8 +266,8 @@
     "price_list": "3K"
   },
   "2_37_G": {
-    "original_price": 109150009278000,
-    "discount_price": 99326508442900,
+    "original_price": 9278000,
+    "discount_price": 8442900,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3K"
@@ -280,8 +280,8 @@
     "price_list": "3K"
   },
   "2_35_G": {
-    "original_price": 108520009224000,
-    "discount_price": 98753208393800,
+    "original_price": 9224000,
+    "discount_price": 8393800,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3K"
@@ -302,9 +302,9 @@
   },
   "2_39_H": {
     "original_price": 11016000,
-    "discount_price": 9652000,
-    "discount_percent_str": "12.38%",
-    "payment_method": "現金付款計劃 (減9.0%) + 代繳從價印花稅",
+    "discount_price": 10024500,
+    "discount_percent_str": "9.00%",
+    "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3K"
   },
   "2_38_H": {
@@ -315,15 +315,15 @@
     "price_list": "3K"
   },
   "2_37_H": {
-    "original_price": 108320009207000,
-    "discount_price": 98571208378300,
+    "original_price": 9207000,
+    "discount_price": 8378300,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3K"
   },
   "2_36_H": {
-    "original_price": 108010009181000,
-    "discount_price": 98289108354700,
+    "original_price": 9181000,
+    "discount_price": 8354700,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3K"

@@ -301,8 +301,8 @@
     "price_list": "6E"
   },
   "2_12_G": {
-    "original_price": 1003600010237000,
-    "discount_price": 672412006858700,
+    "original_price": 10237000,
+    "discount_price": 6858700,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "6E"

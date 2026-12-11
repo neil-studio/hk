@@ -553,8 +553,8 @@
     "price_list": "1N"
   },
   "2_12_E": {
-    "original_price": 67410006911000,
-    "discount_price": 45164704630300,
+    "original_price": 6911000,
+    "discount_price": 4630300,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "1N"
@@ -567,29 +567,29 @@
     "price_list": "1N"
   },
   "2_10_E": {
-    "original_price": 65990006764000,
-    "discount_price": 44213304531800,
+    "original_price": 6764000,
+    "discount_price": 4531800,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "1N"
   },
   "2_9_E": {
-    "original_price": 65510006715000,
-    "discount_price": 43891704499000,
+    "original_price": 6715000,
+    "discount_price": 4499000,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "1N"
   },
   "2_8_E": {
-    "original_price": 65270006691000,
-    "discount_price": 43730904482900,
+    "original_price": 6691000,
+    "discount_price": 4482900,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "1N"
   },
   "2_7_E": {
-    "original_price": 64800006642000,
-    "discount_price": 43416004450100,
+    "original_price": 6642000,
+    "discount_price": 4450100,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "1N"

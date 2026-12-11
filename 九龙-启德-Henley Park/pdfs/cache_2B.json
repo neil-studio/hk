@@ -427,8 +427,8 @@
     "price_list": "2B"
   },
   "低座B座MansionB_3_C": {
-    "original_price": 68150007360000,
-    "discount_price": 62357256734400,
+    "original_price": 7360000,
+    "discount_price": 6734400,
     "discount_percent_str": "8.50%",
     "payment_method": "現金付款計劃 (減8.5%)",
     "price_list": "2B"

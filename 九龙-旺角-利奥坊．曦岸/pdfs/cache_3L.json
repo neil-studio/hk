@@ -245,15 +245,15 @@
     "price_list": "3L"
   },
   "2_20_B": {
-    "original_price": 1142300011652000,
-    "discount_price": 765341007806800,
+    "original_price": 11652000,
+    "discount_price": 7806800,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "3L"
   },
   "2_18_B": {
-    "original_price": 1126700011493000,
-    "discount_price": 754889007700300,
+    "original_price": 11493000,
+    "discount_price": 7700300,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "3L"

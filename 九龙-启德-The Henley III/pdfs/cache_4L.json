@@ -49,15 +49,15 @@
     "price_list": "4L"
   },
   "3A_2_E": {
-    "original_price": 64610005330000,
-    "discount_price": 56533754663700,
+    "original_price": 5330000,
+    "discount_price": 4663700,
     "discount_percent_str": "12.50%",
     "payment_method": "現金付款計劃 (減12.5%)",
     "price_list": "4L"
   },
   "3A_1_E": {
-    "original_price": 64010005281000,
-    "discount_price": 56008754620800,
+    "original_price": 5281000,
+    "discount_price": 4620800,
     "discount_percent_str": "12.50%",
     "payment_method": "現金付款計劃 (減12.5%)",
     "price_list": "4L"
@@ -246,9 +246,9 @@
   },
   "3B_3_D": {
     "original_price": 9212000,
-    "discount_price": 7818600,
-    "discount_percent_str": "15.13%",
-    "payment_method": "現金付款計劃 (減12.5%) + 代繳從價印花稅",
+    "discount_price": 8060500,
+    "discount_percent_str": "12.50%",
+    "payment_method": "現金付款計劃 (減12.5%)",
     "price_list": "4L"
   },
   "3B_2_D": {

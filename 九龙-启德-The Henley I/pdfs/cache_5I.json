@@ -252,29 +252,29 @@
     "price_list": "5I"
   },
   "2_5_J": {
-    "original_price": 109760009330000,
-    "discount_price": 99881608490300,
+    "original_price": 9330000,
+    "discount_price": 8490300,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "2_3_J": {
-    "original_price": 109410009300000,
-    "discount_price": 99563108463000,
+    "original_price": 9300000,
+    "discount_price": 8463000,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "2_2_J": {
-    "original_price": 108720009241000,
-    "discount_price": 98935208409300,
+    "original_price": 9241000,
+    "discount_price": 8409300,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "2_1_J": {
-    "original_price": 108030009183000,
-    "discount_price": 98307308356500,
+    "original_price": 9183000,
+    "discount_price": 8356500,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
@@ -385,36 +385,36 @@
     "price_list": "5I"
   },
   "低座A座CondominiumA_6_D": {
-    "original_price": 91540009246000,
-    "discount_price": 83301408413800,
+    "original_price": 9246000,
+    "discount_price": 8413800,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "低座A座CondominiumA_5_D": {
-    "original_price": 90450009135000,
-    "discount_price": 82309508312800,
+    "original_price": 9135000,
+    "discount_price": 8312800,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "低座A座CondominiumA_3_D": {
-    "original_price": 89630009053000,
-    "discount_price": 81563308238200,
+    "original_price": 9053000,
+    "discount_price": 8238200,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "低座A座CondominiumA_2_D": {
-    "original_price": 88820008971000,
-    "discount_price": 80826208163600,
+    "original_price": 8971000,
+    "discount_price": 8163600,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "低座A座CondominiumA_1_D": {
-    "original_price": 88000008888000,
-    "discount_price": 80080008088000,
+    "original_price": 8888000,
+    "discount_price": 8088000,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
@@ -455,36 +455,36 @@
     "price_list": "5I"
   },
   "低座A座CondominiumA_6_F": {
-    "original_price": 84390008523000,
-    "discount_price": 76794907755900,
+    "original_price": 8523000,
+    "discount_price": 7755900,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "低座A座CondominiumA_5_F": {
-    "original_price": 83380008421000,
-    "discount_price": 75875807663100,
+    "original_price": 8421000,
+    "discount_price": 7663100,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "低座A座CondominiumA_3_F": {
-    "original_price": 82630008346000,
-    "discount_price": 75193307594800,
+    "original_price": 8346000,
+    "discount_price": 7594800,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "低座A座CondominiumA_2_F": {
-    "original_price": 81870008269000,
-    "discount_price": 74501707524700,
+    "original_price": 8269000,
+    "discount_price": 7524700,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"
   },
   "低座A座CondominiumA_1_F": {
-    "original_price": 81120008193000,
-    "discount_price": 73819207455600,
+    "original_price": 8193000,
+    "discount_price": 7455600,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "5I"

@@ -105,8 +105,8 @@
     "price_list": "3D"
   },
   "1_10_B": {
-    "original_price": 66630006863000,
-    "discount_price": 37979103911900,
+    "original_price": 6863000,
+    "discount_price": 3911900,
     "discount_percent_str": "43.00%",
     "payment_method": "現金付款計劃 (減43.0%)",
     "price_list": "3D"
@@ -371,8 +371,8 @@
     "price_list": "3D"
   },
   "1_12_H": {
-    "original_price": 62820007163000,
-    "discount_price": 35807404082900,
+    "original_price": 7163000,
+    "discount_price": 4082900,
     "discount_percent_str": "43.00%",
     "payment_method": "現金付款計劃 (減43.0%)",
     "price_list": "3D"
@@ -413,8 +413,8 @@
     "price_list": "3D"
   },
   "1_6_H": {
-    "original_price": 60090006717000,
-    "discount_price": 34251303828600,
+    "original_price": 6717000,
+    "discount_price": 3828600,
     "discount_percent_str": "43.00%",
     "payment_method": "現金付款計劃 (減43.0%)",
     "price_list": "3D"
@@ -518,29 +518,29 @@
     "price_list": "3D"
   },
   "2_30_D": {
-    "original_price": 64390006633000,
-    "discount_price": 36702303780800,
+    "original_price": 6633000,
+    "discount_price": 3780800,
     "discount_percent_str": "43.00%",
     "payment_method": "現金付款計劃 (減43.0%)",
     "price_list": "3D"
   },
   "2_29_D": {
-    "original_price": 63590006550000,
-    "discount_price": 36246303733500,
+    "original_price": 6550000,
+    "discount_price": 3733500,
     "discount_percent_str": "43.00%",
     "payment_method": "現金付款計劃 (減43.0%)",
     "price_list": "3D"
   },
   "2_28_D": {
-    "original_price": 60980006282000,
-    "discount_price": 34758603580700,
+    "original_price": 6282000,
+    "discount_price": 3580700,
     "discount_percent_str": "43.00%",
     "payment_method": "現金付款計劃 (減43.0%)",
     "price_list": "3D"
   },
   "2_27_D": {
-    "original_price": 60170006198000,
-    "discount_price": 34296903532800,
+    "original_price": 6198000,
+    "discount_price": 3532800,
     "discount_percent_str": "43.00%",
     "payment_method": "現金付款計劃 (減43.0%)",
     "price_list": "3D"

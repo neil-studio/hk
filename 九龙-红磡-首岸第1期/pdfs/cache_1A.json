@@ -21,15 +21,15 @@
     "price_list": "1A"
   },
   "2_19_H": {
-    "original_price": 79700008995000,
-    "discount_price": 72527008185400,
+    "original_price": 8995000,
+    "discount_price": 8185400,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "1A"
   },
   "2_8_H": {
-    "original_price": 77570008529000,
-    "discount_price": 70588707761300,
+    "original_price": 8529000,
+    "discount_price": 7761300,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "1A"

@@ -308,8 +308,8 @@
     "price_list": "7Q"
   },
   "2_19_H": {
-    "original_price": 77300007845000,
-    "discount_price": 51791005256100,
+    "original_price": 7845000,
+    "discount_price": 5256100,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "7Q"
@@ -322,8 +322,8 @@
     "price_list": "7Q"
   },
   "2_15_H": {
-    "original_price": 75140007627000,
-    "discount_price": 50343805110000,
+    "original_price": 7627000,
+    "discount_price": 5110000,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "7Q"

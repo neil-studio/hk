@@ -147,8 +147,8 @@
     "price_list": "3G"
   },
   "1_12_H": {
-    "original_price": 103230008516000,
-    "discount_price": 93939307749500,
+    "original_price": 8516000,
+    "discount_price": 7749500,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3G"
@@ -168,15 +168,15 @@
     "price_list": "3G"
   },
   "1_8_H": {
-    "original_price": 96740007981000,
-    "discount_price": 88033407262700,
+    "original_price": 7981000,
+    "discount_price": 7262700,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3G"
   },
   "1_7_H": {
-    "original_price": 96450007957000,
-    "discount_price": 87769507240800,
+    "original_price": 7957000,
+    "discount_price": 7240800,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3G"
@@ -189,29 +189,29 @@
     "price_list": "3G"
   },
   "1_5_H": {
-    "original_price": 95860008148000,
-    "discount_price": 87232607414600,
+    "original_price": 8148000,
+    "discount_price": 7414600,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3G"
   },
   "1_3_H": {
-    "original_price": 95570008123000,
-    "discount_price": 86968707391900,
+    "original_price": 8123000,
+    "discount_price": 7391900,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3G"
   },
   "1_2_H": {
-    "original_price": 94980008073000,
-    "discount_price": 86431807346400,
+    "original_price": 8073000,
+    "discount_price": 7346400,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3G"
   },
   "1_1_H": {
-    "original_price": 94390008023000,
-    "discount_price": 85894907300900,
+    "original_price": 8023000,
+    "discount_price": 7300900,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "3G"

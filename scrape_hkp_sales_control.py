@@ -329,6 +329,40 @@ def validate_henderson_pdf_structure(pdf_path):
         pass
     return False
 
+MAX_SANE_HENDERSON_PRICE = 2_000_000_000  # 单套住宅合理总价上限（20亿港元）
+
+
+def _parse_henderson_pdf_price(raw_cell):
+    """解析恒基价单 PDF 售价单元格：多行修订价取最后一行有效金额，避免数字拼接。"""
+    if raw_cell is None:
+        return None
+    text = str(raw_cell).strip()
+    if not text:
+        return None
+    candidates = []
+    for line in text.splitlines():
+        for token in re.split(r'\s+', line.strip()):
+            cleaned = token.replace(",", "").replace("$", "").replace("元", "").strip()
+            if re.fullmatch(r'\d+', cleaned):
+                val = int(cleaned)
+                if 100_000 <= val <= MAX_SANE_HENDERSON_PRICE:
+                    candidates.append(val)
+    return candidates[-1] if candidates else None
+
+
+def _is_sane_henderson_price(pdf_price, api_price=None):
+    """校验 PDF 售价是否在合理范围并与 API 原价保持一致性（防脏数据覆写）。"""
+    if not isinstance(pdf_price, (int, float)) or isinstance(pdf_price, bool):
+        return False
+    if pdf_price <= 0 or pdf_price > MAX_SANE_HENDERSON_PRICE:
+        return False
+    if api_price is not None and api_price > 0:
+        ratio = pdf_price / api_price
+        if ratio < 0.2 or ratio > 5.0:
+            return False
+    return True
+
+
 def get_henderson_pdf_data(detail_data, api_headers, project_dir, fallback_rate, pname):
     pdf_db = {}
     if not fitz:
@@ -369,6 +403,15 @@ def get_henderson_pdf_data(detail_data, api_headers, project_dir, fallback_rate,
             try:
                 with open(cache_path, 'r', encoding='utf-8') as cf:
                     cached_data = json.load(cf)
+                has_poisoned_price = any(
+                    isinstance(v, dict) and (
+                        (v.get("original_price") or 0) > MAX_SANE_HENDERSON_PRICE
+                        or (v.get("discount_price") or 0) > MAX_SANE_HENDERSON_PRICE
+                    )
+                    for v in cached_data.values()
+                )
+                if has_poisoned_price:
+                    raise ValueError("检测到旧缓存存在异常拼接价格，自动重新扫描 PDF")
                 for k_str, pdf_info in cached_data.items():
                     parts = k_str.split('_')
                     if len(parts) == 3:
@@ -414,7 +457,6 @@ def get_henderson_pdf_data(detail_data, api_headers, project_dir, fallback_rate,
                         col1 = str(row.iloc[1]).replace("\n", "").replace(" ", "").strip()
                         col2 = str(row.iloc[2]).replace("\n", "").replace(" ", "").strip()
                         col3 = str(row.iloc[3]).replace("\n", "").replace(" ", "").strip()
-                        col4 = str(row.iloc[4]).replace("\n", "").replace(" ", "").strip()
                         
                         if "大廈" in col0 or "Block" in col0 or "樓層" in col1 or "Floor" in col1:
                             continue
@@ -426,10 +468,8 @@ def get_henderson_pdf_data(detail_data, api_headers, project_dir, fallback_rate,
                         flat_clean = re.sub(r'[^A-Z0-9]', '', col2.upper())
                         if not flat_clean:
                             continue
-                        price_str = col4.replace(",", "").replace("$", "").replace("元", "")
-                        try:
-                            price = int(price_str)
-                        except ValueError:
+                        price = _parse_henderson_pdf_price(row.iloc[4])
+                        if price is None:
                             continue
                         
                         area_match = re.search(r'\((\d+)\)', col3)
@@ -1561,16 +1601,28 @@ def main():
                         payment_method = '-'
                     else:
                         # 针对在售定价单位计算精准的付款折扣（回退默认项目最高值）
+                        api_price = price
                         u_rate, u_title = calculate_unit_discount(u, detail_data.get('payment', []), max_discount_rate, max_discount_title)
-                        # 强力的 恒基系 PDF 价格预加载覆写
+                        # 强力的 恒基系 PDF 价格预加载覆写（含一致性与越界校验）
+                        pdf_info_checked = None
                         if henderson_pdf_db:
                             norm_b = normalize_bname(bname).replace("座", "")
                             norm_floor = str(floor).strip()
                             norm_flat = str(flat).strip()
                             pdf_key = (norm_b, norm_floor, norm_flat)
                             if pdf_key in henderson_pdf_db:
-                                if "original_price" in henderson_pdf_db[pdf_key]:
-                                    price = henderson_pdf_db[pdf_key]["original_price"]
+                                candidate_info = henderson_pdf_db[pdf_key]
+                                pdf_orig = candidate_info.get("original_price")
+                                if pdf_orig is not None:
+                                    if _is_sane_henderson_price(pdf_orig, api_price):
+                                        price = pdf_orig
+                                        if net_area > 0:
+                                            price_per_sq_ft = int(round(price / net_area))
+                                        pdf_info_checked = candidate_info
+                                    else:
+                                        print(f"      ⚠️ [安全拦截] 忽略 {pname} {bname} {floor}楼{flat}室 异常 PDF 原价 ({pdf_orig})，保留 API 原价 ({api_price})")
+                                else:
+                                    pdf_info_checked = candidate_info
                                 
                         if price:
                             discount_price = round(price * (1 - u_rate))
@@ -1580,51 +1632,46 @@ def main():
                                 discount_price_per_sq_ft = int(round(discount_price / net_area))
                                 
                         # 强力的 PDF 覆写代理
-                        if henderson_pdf_db:
-                            norm_b = normalize_bname(bname).replace("座", "")
-                            norm_floor = str(floor).strip()
-                            norm_flat = str(flat).strip()
-                            pdf_key = (norm_b, norm_floor, norm_flat)
-                            if pdf_key in henderson_pdf_db:
-                                pdf_info = henderson_pdf_db[pdf_key]
+                        if pdf_info_checked:
+                            pdf_info = pdf_info_checked
+                            
+                            # 双保险：仅当 API 售价为空（招标），或 PDF 算出的价格比 API 常规售价更划算（便宜）时才覆写
+                            pdf_discount_price = pdf_info.get("discount_price")
+                            if pdf_discount_price is None:
+                                pdf_discount_price = pdf_info.get("original_price", 0)
                                 
-                                # 双保险：仅当 API 售价为空（招标），或 PDF 算出的价格比 API 常规售价更划算（便宜）时才覆写
-                                pdf_discount_price = pdf_info.get("discount_price")
-                                if pdf_discount_price is None:
-                                    pdf_discount_price = pdf_info.get("original_price", 0)
-                                    
-                                if not price or discount_price is None or pdf_discount_price < discount_price:
-                                    if "original_price" in pdf_info:
-                                        price = pdf_info["original_price"]
-                                        if net_area > 0:
-                                            price_per_sq_ft = int(round(price / net_area))
+                            if not price or discount_price is None or pdf_discount_price < discount_price:
+                                if "original_price" in pdf_info and _is_sane_henderson_price(pdf_info["original_price"], api_price):
+                                    price = pdf_info["original_price"]
+                                    if net_area > 0:
+                                        price_per_sq_ft = int(round(price / net_area))
+                                        
+                                if pdf_info.get("is_compensation"):
+                                    if price:
+                                        c_rate = pdf_info["direct_rate"]
+                                        contract_price = int(price * (1 - c_rate))
+                                        contract_price = (contract_price // 100) * 100
+                                        
+                                        if "启德海湾 1" in pname:
+                                            sd_amount = int(contract_price * 0.0375)
+                                            payment_method = f"現金付款計劃 (減{c_rate * 100:.1f}%) + 代繳3.75%印花稅"
+                                        else:
+                                            sd_amount = calculate_scale2_stamp_duty(contract_price)
+                                            payment_method = f"現金付款計劃 (減{c_rate * 100:.1f}%) + 代繳從價印花稅"
                                             
-                                    if pdf_info.get("is_compensation"):
-                                        if price:
-                                            c_rate = pdf_info["direct_rate"]
-                                            contract_price = int(price * (1 - c_rate))
-                                            contract_price = (contract_price // 100) * 100
-                                            
-                                            if "启德海湾 1" in pname:
-                                                sd_amount = int(contract_price * 0.0375)
-                                                payment_method = f"現金付款計劃 (減{c_rate * 100:.1f}%) + 代繳3.75%印花稅"
-                                            else:
-                                                sd_amount = calculate_scale2_stamp_duty(contract_price)
-                                                payment_method = f"現金付款計劃 (減{c_rate * 100:.1f}%) + 代繳從價印花稅"
-                                                
-                                            discount_price = contract_price - sd_amount
-                                            discount_price = int((discount_price // 100) * 100)
-                                            
-                                            total_benefit_pct = (price - discount_price) / price
-                                            discount_percent_str = f"{total_benefit_pct * 100:.2f}%"
-                                            if net_area > 0:
-                                                discount_price_per_sq_ft = int(round(discount_price / net_area))
-                                    else:
-                                        discount_price = pdf_info["discount_price"]
-                                        discount_percent_str = pdf_info["discount_percent_str"]
-                                        payment_method = pdf_info["payment_method"]
+                                        discount_price = contract_price - sd_amount
+                                        discount_price = int((discount_price // 100) * 100)
+                                        
+                                        total_benefit_pct = (price - discount_price) / price
+                                        discount_percent_str = f"{total_benefit_pct * 100:.2f}%"
                                         if net_area > 0:
                                             discount_price_per_sq_ft = int(round(discount_price / net_area))
+                                else:
+                                    discount_price = pdf_info["discount_price"]
+                                    discount_percent_str = pdf_info["discount_percent_str"]
+                                    payment_method = pdf_info["payment_method"]
+                                    if net_area > 0:
+                                        discount_price_per_sq_ft = int(round(discount_price / net_area))
 
                 unit_info = {
                     'unit_id': unit_id,

@@ -147,22 +147,22 @@
     "price_list": "2R"
   },
   "2_12_B": {
-    "original_price": 1087700011095000,
-    "discount_price": 728759007433600,
+    "original_price": 11095000,
+    "discount_price": 7433600,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "2R"
   },
   "2_10_B": {
-    "original_price": 1064200010855000,
-    "discount_price": 713014007272800,
+    "original_price": 10855000,
+    "discount_price": 7272800,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "2R"
   },
   "2_8_B": {
-    "original_price": 1052500010736000,
-    "discount_price": 705175007193100,
+    "original_price": 10736000,
+    "discount_price": 7193100,
     "discount_percent_str": "33.00%",
     "payment_method": "現金付款計劃 (減33.0%)",
     "price_list": "2R"

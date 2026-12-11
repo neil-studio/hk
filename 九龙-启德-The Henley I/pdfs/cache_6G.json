@@ -1,14 +1,14 @@
 {
   "2_40_G": {
-    "original_price": 111140009447000,
-    "discount_price": 101137408596700,
+    "original_price": 9447000,
+    "discount_price": 8596700,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "6G"
   },
   "2_40_H": {
-    "original_price": 110220009369000,
-    "discount_price": 100300208525700,
+    "original_price": 9369000,
+    "discount_price": 8525700,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "6G"
@@ -28,15 +28,15 @@
     "price_list": "6G"
   },
   "2_7_J": {
-    "original_price": 111840009506000,
-    "discount_price": 101774408650400,
+    "original_price": 9506000,
+    "discount_price": 8650400,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "6G"
   },
   "2_6_J": {
-    "original_price": 110780009416000,
-    "discount_price": 100809808568500,
+    "original_price": 9416000,
+    "discount_price": 8568500,
     "discount_percent_str": "9.00%",
     "payment_method": "現金付款計劃 (減9.0%)",
     "price_list": "6G"
