@@ -6544,7 +6544,7 @@ function triggerPdfPrint() {
   selectedList.forEach(p => {
     const imgInfo = getProjectImageInfo(p.name);
     if (imgInfo) {
-      p.photo_url = imgInfo.original || imgInfo.thumb;
+      p.photo_url = imgInfo.hd || imgInfo.thumb;
     }
   });
 

@@ -16,3 +16,15 @@ scratch/
 secondhand_images/
 web/secondhand_images/
 
+# 非前端运行资产与本地大图原件（本地保留，不部署到 GitHub Pages）
+map/images/projects/original/
+*/pdfs/*.pdf
+成交历史数据库_backup_*.db
+hk_properties.db
+sales_control_history.db
+raw.html
+codebase_bundle.md
+project_codebase.zip
+scratch_next_data.json
+scratch_test.py
+
