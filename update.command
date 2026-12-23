@@ -228,12 +228,14 @@ fi
 CURRENT_BRANCH=$(git branch --show-current)
 echo ""
 echo "[6/6] 正在全量暂存并推送至 GitHub 分支 (${CURRENT_BRANCH})..."
+PUSHED=0
 if [ -n "$(git status --porcelain)" ]; then
     git add .
     git commit -m "自动同步新盘与地图数据(全量): $(date +'%Y-%m-%d %H:%M:%S')"
     git push origin "${CURRENT_BRANCH}"
     if [ $? -eq 0 ]; then
         echo "👍 数据已全量同步至 GitHub (${CURRENT_BRANCH})。"
+        PUSHED=1
     else
         echo "❌ 错误: git push 推送失败，请检查网络或 Git 权限。"
         read -p "按回车键退出..."
@@ -243,12 +245,104 @@ else
     echo "ℹ️ 提示: 本地数据无任何变动，无需上传。"
 fi
 
+# ==========================================
+# [校验] 推送后线上 GitHub Pages 实时 HTTP 校验
+# ==========================================
+echo ""
+if [ "$PUSHED" -eq 1 ]; then
+    echo "[校验] 正在等待 GitHub Pages 部署并校验线上数据版本..."
+    python3 - <<'PYEOF'
+import json, subprocess, sys, time
+
+BASE = "https://neil-studio.github.io/hk"
+with open("data.json", "r", encoding="utf-8") as f:
+    local_data = json.load(f)
+target_hash = local_data.get("version_hash") or local_data.get("global_stats", {}).get("version_hash", "")
+if not target_hash:
+    print("⚠️ 未能从本地 data.json 读取 version_hash，跳过版本号比对。")
+    sys.exit(0)
+
+def fetch(path):
+    url = f"{BASE}/{path}?v={int(time.time()*1000)}"
+    proc = subprocess.run(
+        ["curl", "-sS", "-L", "-w", "\n%{http_code}", "-H", "Cache-Control: no-cache", "--max-time", "25", url],
+        capture_output=True, check=False
+    )
+    if proc.returncode != 0:
+        raise RuntimeError(proc.stderr.decode("utf-8", "ignore").strip())
+    raw = proc.stdout
+    idx = raw.rfind(b"\n")
+    return int(raw[idx+1:].decode()), raw[:idx]
+
+ok = False
+for attempt in range(1, 19):
+    try:
+        st, body = fetch("data.json")
+        if st == 200:
+            d = json.loads(body.decode("utf-8"))
+            vh = d.get("version_hash") or d.get("global_stats", {}).get("version_hash")
+            print(f"  第 {attempt}/18 次检查: HTTP {st} | 线上 version_hash={vh} (目标: {target_hash})")
+            if vh == target_hash:
+                ok = True
+                break
+        else:
+            print(f"  第 {attempt}/18 次检查: HTTP {st}")
+    except Exception as e:
+        print(f"  第 {attempt}/18 次检查异常: {e}")
+    time.sleep(10)
+
+if not ok:
+    print("❌ 警告: 等待 3 分钟后线上 data.json 仍未更新到目标版本，请稍后手动检查 GitHub Pages 部署状态！")
+    sys.exit(1)
+
+checks = ["index.html", "sales.html", "analytics.html", "featured.html", "map/index.html", "analytics_data.json", "map/hk_project_coords.json"]
+all_ok = True
+for path in checks:
+    try:
+        st, body = fetch(path)
+        if st != 200:
+            print(f"  ❌ [{st}] {path}")
+            all_ok = False
+            continue
+        extra = ""
+        if path == "analytics_data.json":
+            avh = json.loads(body.decode("utf-8")).get("version_hash")
+            if avh != target_hash:
+                print(f"  ❌ [{st}] {path} version_hash 不一致: {avh} != {target_hash}")
+                all_ok = False
+                continue
+            extra = f" | version_hash={avh}"
+        elif path == "map/hk_project_coords.json":
+            m = json.loads(body.decode("utf-8"))
+            cnt = len(m) if isinstance(m, list) else len(m.get("projects", []))
+            extra = f" | projects={cnt}"
+        print(f"  ✅ [{st}] {path}{extra}")
+    except Exception as e:
+        print(f"  ❌ {path} 校验异常: {e}")
+        all_ok = False
+
+sys.exit(0 if all_ok else 1)
+PYEOF
+    VERIFY_RC=$?
+else
+    VERIFY_RC=0
+    echo "[校验] 本次无新增推送，跳过线上部署轮询。"
+fi
+
 # 最终完成
 echo ""
-echo "=================================================="
-echo "🎉 恭喜！全站与地图一键安全同步流程已全部结束！"
-echo "正式版发布地址: https://neil-studio.github.io/hk/"
-echo "全景地图子系统: https://neil-studio.github.io/hk/map/"
-echo "=================================================="
+if [ "$VERIFY_RC" -eq 0 ]; then
+    echo "=================================================="
+    echo "🎉 恭喜！全站与地图一键安全同步与线上校验已全部通过！"
+    echo "正式版发布地址: https://neil-studio.github.io/hk/"
+    echo "全景地图子系统: https://neil-studio.github.io/hk/map/"
+    echo "=================================================="
+else
+    echo "=================================================="
+    echo "⚠️ 注意：代码已推送，但线上校验未全部通过，请检查上方红叉项！"
+    echo "正式版发布地址: https://neil-studio.github.io/hk/"
+    echo "全景地图子系统: https://neil-studio.github.io/hk/map/"
+    echo "=================================================="
+fi
 echo ""
 read -p "按回车键关闭此窗口..."
