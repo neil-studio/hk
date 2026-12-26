@@ -2154,19 +2154,19 @@
         "date": "2026-12-04"
       },
       {
+        "unit_name": "2座 5楼 B2室",
+        "layout": "2 房",
+        "sqft": "343 呎",
+        "price": "818.2 万",
+        "unit_price": "$23,854/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "1座 21楼 A2室",
         "layout": "2 房",
         "sqft": "396 呎",
         "price": "1085 万",
         "unit_price": "$27,399/呎",
-        "date": "2026-12-22"
-      },
-      {
-        "unit_name": "1座 12楼 A2室",
-        "layout": "2 房",
-        "sqft": "396 呎",
-        "price": "999.9 万",
-        "unit_price": "$25,249/呎",
         "date": "2026-12-22"
       },
       {
@@ -4265,8 +4265,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000",
     "total_units": 571,
-    "sale_units": 85,
-    "sold_units": 125,
+    "sale_units": 82,
+    "sold_units": 126,
     "priced_units": 0,
     "pending_units": 443,
     "basic_price_desc": "1000万左右",
@@ -4677,8 +4677,8 @@
       },
       {
         "layout": "1 房",
-        "unsold_count": 194,
-        "on_sale_count": 62,
+        "unsold_count": 193,
+        "on_sale_count": 59,
         "sqft_range": "307 - 334 呎",
         "price_range": "691.9 万 - 841.7 万 (含招标)"
       },
@@ -4715,20 +4715,20 @@
         "date": "2026-05-13"
       },
       {
+        "unit_name": "6座 11楼 F室",
+        "layout": "1 房",
+        "sqft": "334 呎",
+        "price": "714.6 万",
+        "unit_price": "$21,395/呎",
+        "date": "2026-12-22"
+      },
+      {
         "unit_name": "8座 5楼 B室",
         "layout": "1 房",
         "sqft": "307 呎",
         "price": "807.4 万",
         "unit_price": "$26,300/呎",
         "date": "2026-12-16"
-      },
-      {
-        "unit_name": "6座 15楼 F室",
-        "layout": "1 房",
-        "sqft": "334 呎",
-        "price": "718.2 万",
-        "unit_price": "$21,503/呎",
-        "date": "2026-12-12"
       },
       {
         "unit_name": "6座 8楼 A室",
@@ -4812,14 +4812,14 @@
     "is_suspended": false,
     "stats": {
       "total": 571,
-      "sold": 125,
-      "sale": 34,
-      "priced": 51,
-      "stopped": 0,
+      "sold": 126,
+      "sale": 30,
+      "priced": 52,
+      "stopped": 2,
       "pending": 361,
-      "sold_rate": 21.9
+      "sold_rate": 22.1
     },
-    "stopped_units": 0,
+    "stopped_units": 2,
     "is_tender_project": false,
     "hkp_rank": 23
   },
@@ -6545,20 +6545,20 @@
         "date": "2026-10-28"
       },
       {
+        "unit_name": "1B座 22楼 H室",
+        "layout": "1 房",
+        "sqft": "322 呎",
+        "price": "662.2 万",
+        "unit_price": "$20,565/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "1B座 18楼 H室",
         "layout": "1 房",
         "sqft": "322 呎",
         "price": "655.6 万",
         "unit_price": "$20,360/呎",
         "date": "2026-12-18"
-      },
-      {
-        "unit_name": "1B座 26楼 H室",
-        "layout": "1 房",
-        "sqft": "322 呎",
-        "price": "667.2 万",
-        "unit_price": "$20,720/呎",
-        "date": "2026-12-17"
       },
       {
         "unit_name": "1A座 36楼 E室",
@@ -9473,20 +9473,20 @@
     ],
     "recent_transactions": [
       {
+        "unit_name": "泓璟座 7楼 A室",
+        "layout": "开放式",
+        "sqft": "243 呎",
+        "price": "543.8 万",
+        "unit_price": "$22,379/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "泓璟座 12楼 E室",
         "layout": "开放式",
         "sqft": "168 呎",
         "price": "399.8 万",
         "unit_price": "$23,798/呎",
         "date": "2026-12-19"
-      },
-      {
-        "unit_name": "泓璟座 7楼 A室",
-        "layout": "开放式",
-        "sqft": "243 呎",
-        "price": "543.8 万",
-        "unit_price": "$22,379/呎",
-        "date": "2026-12-04"
       },
       {
         "unit_name": "泓璟座 25楼 C室",
@@ -10490,20 +10490,20 @@
         "date": "2026-11-24"
       },
       {
+        "unit_name": "The Boundary座 15楼 B室",
+        "layout": "1 房",
+        "sqft": "260 呎",
+        "price": "489 万",
+        "unit_price": "$18,808/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "The Boundary座 18楼 B室",
         "layout": "1 房",
         "sqft": "260 呎",
         "price": "509 万",
         "unit_price": "$19,577/呎",
         "date": "2026-12-07"
-      },
-      {
-        "unit_name": "The Boundary座 15楼 B室",
-        "layout": "1 房",
-        "sqft": "260 呎",
-        "price": "489 万",
-        "unit_price": "$18,808/呎",
-        "date": "2026-11-30"
       }
     ],
     "address": "界限街2C號",
@@ -10954,20 +10954,20 @@
         "date": "2026-12-08"
       },
       {
+        "unit_name": "住宅大楼 - 西翼座 15楼 A室",
+        "layout": "4 房",
+        "sqft": "2217 呎",
+        "price": "1.11 亿",
+        "unit_price": "$50,280/呎",
+        "date": "2026-12-22"
+      },
+      {
         "unit_name": "住宅大楼 - 东翼座 7楼 A室",
         "layout": "4 房",
         "sqft": "1322 呎",
         "price": "4714.3 万",
         "unit_price": "$35,660/呎",
         "date": "2026-12-08"
-      },
-      {
-        "unit_name": "住宅大楼 - 东翼座 3楼 A室",
-        "layout": "4 房",
-        "sqft": "1322 呎",
-        "price": "4194 万",
-        "unit_price": "$31,725/呎",
-        "date": "2026-12-03"
       }
     ],
     "address": "義德道1號",
@@ -11752,20 +11752,20 @@
         "date": "2026-11-25"
       },
       {
+        "unit_name": "PORTO座 19楼 C室",
+        "layout": "2 房",
+        "sqft": "436 呎",
+        "price": "1156.4 万",
+        "unit_price": "$26,523/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "PORTO座 6楼 A室",
         "layout": "2 房",
         "sqft": "389 呎",
         "price": "897.8 万",
         "unit_price": "$23,080/呎",
         "date": "2026-12-12"
-      },
-      {
-        "unit_name": "PORTO座 19楼 C室",
-        "layout": "2 房",
-        "sqft": "436 呎",
-        "price": "1156.4 万",
-        "unit_price": "$26,523/呎",
-        "date": "2026-12-04"
       }
     ],
     "address": "平瀾街9號",
@@ -15326,13 +15326,13 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 509,
-    "sale_units": 19,
-    "sold_units": 48,
+    "sale_units": 18,
+    "sold_units": 49,
     "priced_units": 0,
     "pending_units": 465,
     "basic_price_desc": "",
     "excel_min_price_desc": "招标发售 (参考近期成交约$1700万+)",
-    "min_price_wan": 1741.3,
+    "min_price_wan": 1732.6,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -15582,8 +15582,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 237,
-        "on_sale_count": 6,
+        "unsold_count": 236,
+        "on_sale_count": 5,
         "sqft_range": "434 - 570 呎",
         "price_range": "招标"
       },
@@ -15604,20 +15604,20 @@
     ],
     "recent_transactions": [
       {
+        "unit_name": "5A座 9楼 J室",
+        "layout": "2 房",
+        "sqft": "555 呎",
+        "price": "1732.6 万",
+        "unit_price": "$31,218/呎",
+        "date": "2026-12-22"
+      },
+      {
         "unit_name": "5A座 12楼 J室",
         "layout": "2 房",
         "sqft": "555 呎",
         "price": "1798.9 万",
         "unit_price": "$32,413/呎",
         "date": "2026-12-01"
-      },
-      {
-        "unit_name": "5A座 19楼 J室",
-        "layout": "2 房",
-        "sqft": "555 呎",
-        "price": "1853.9 万",
-        "unit_price": "$33,404/呎",
-        "date": "2026-11-24"
       },
       {
         "unit_name": "5B座 16楼 D室",
@@ -15676,12 +15676,12 @@
     "is_suspended": false,
     "stats": {
       "total": 509,
-      "sold": 48,
-      "sale": 19,
+      "sold": 49,
+      "sale": 18,
       "priced": 0,
       "stopped": 0,
       "pending": 442,
-      "sold_rate": 9.4
+      "sold_rate": 9.6
     },
     "stopped_units": 0,
     "is_tender_project": true,
@@ -17789,8 +17789,8 @@
     "is_coming_soon": false,
     "price_tier": "1亿以上",
     "total_units": 256,
-    "sale_units": 15,
-    "sold_units": 109,
+    "sale_units": 14,
+    "sold_units": 110,
     "priced_units": 0,
     "pending_units": 117,
     "basic_price_desc": "1亿以上",
@@ -18228,13 +18228,21 @@
       },
       {
         "layout": "4 房",
-        "unsold_count": 95,
-        "on_sale_count": 14,
+        "unsold_count": 94,
+        "on_sale_count": 13,
         "sqft_range": "1089 - 4608 呎",
         "price_range": "招标"
       }
     ],
     "recent_transactions": [
+      {
+        "unit_name": "2座 12楼 A室",
+        "layout": "4 房",
+        "sqft": "1104 呎",
+        "price": "3616 万",
+        "unit_price": "$32,754/呎",
+        "date": "2026-12-23"
+      },
       {
         "unit_name": "1座 8楼 B室",
         "layout": "4 房",
@@ -18242,14 +18250,6 @@
         "price": "6732.7 万",
         "unit_price": "$47,817/呎",
         "date": "2026-12-22"
-      },
-      {
-        "unit_name": "1座 18楼 B室",
-        "layout": "4 房",
-        "sqft": "1408 呎",
-        "price": "7527.5 万",
-        "unit_price": "$53,462/呎",
-        "date": "2026-12-10"
       }
     ],
     "address": "承豐道26號",
@@ -18260,7 +18260,7 @@
     "primary_school_net": "34校网",
     "secondary_school_net": "九龍城校网",
     "school_net": "34校网 / 九龍城校网",
-    "max_price_wan": 16953.3,
+    "max_price_wan": 7527.48,
     "has_price_data": true,
     "building_count": 7,
     "selling_points": "1、启德跑道区最前排半岛位龙头地王：新鸿基地产在启德跑道区前端龙头半岛位打造的压轴顶奢大宅，户户大比例直面全无遮挡的一线维多利亚港海景及璀璨烟花景。\n2、低密纯大户型奢适规划与私梯大堂：全盘主打三房及四房宏阔大宅（四房占近七成），配备独立私人升降机大堂，层高与开间尺度极为震撼，出入皆为深港两地顶尖名流领袖。\n3、新鸿基现楼品质保障与奢华会所：新鸿基顶级工艺打造，现楼陆续交付所见即所得，配备逾8万呎临海奢华双会所「Club Wave」，在启德跑道区具备无可撼动的标杆领袖地位。",
@@ -18296,12 +18296,12 @@
     "is_suspended": false,
     "stats": {
       "total": 256,
-      "sold": 109,
-      "sale": 15,
+      "sold": 110,
+      "sale": 14,
       "priced": 0,
       "stopped": 15,
       "pending": 117,
-      "sold_rate": 42.6
+      "sold_rate": 43.0
     },
     "stopped_units": 15,
     "is_tender_project": true,
@@ -18484,19 +18484,19 @@
         "date": "2025-12-23"
       },
       {
+        "unit_name": "1座 6楼 A2室",
+        "layout": "2 房",
+        "sqft": "450 呎",
+        "price": "1492.9 万",
+        "unit_price": "$33,176/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "1座 22楼 A5室",
         "layout": "2 房",
         "sqft": "612 呎",
         "price": "2316 万",
         "unit_price": "$37,843/呎",
-        "date": "2026-12-17"
-      },
-      {
-        "unit_name": "1座 12楼 A5室",
-        "layout": "2 房",
-        "sqft": "612 呎",
-        "price": "2129.8 万",
-        "unit_price": "$34,801/呎",
         "date": "2026-12-17"
       },
       {
@@ -19033,20 +19033,20 @@
         "date": "2026-09-23"
       },
       {
+        "unit_name": "2座 18楼 A室",
+        "layout": "2 房",
+        "sqft": "448 呎",
+        "price": "987.7 万",
+        "unit_price": "$22,047/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "2座 20楼 C室",
         "layout": "2 房",
         "sqft": "395 呎",
         "price": "920 万",
         "unit_price": "$23,291/呎",
         "date": "2026-12-19"
-      },
-      {
-        "unit_name": "2座 19楼 P室",
-        "layout": "2 房",
-        "sqft": "399 呎",
-        "price": "971.2 万",
-        "unit_price": "$24,341/呎",
-        "date": "2026-12-18"
       }
     ],
     "address": "承景街2號",
@@ -19088,12 +19088,12 @@
     "is_suspended": false,
     "stats": {
       "total": 750,
-      "sold": 544,
-      "sale": 89,
-      "priced": 71,
+      "sold": 536,
+      "sale": 97,
+      "priced": 63,
       "stopped": 2,
       "pending": 115,
-      "sold_rate": 72.5
+      "sold_rate": 71.5
     },
     "stopped_units": 2,
     "is_tender_project": false,
@@ -31471,8 +31471,8 @@
     "stats": {
       "total": 264,
       "sold": 231,
-      "sale": 24,
-      "priced": 1,
+      "sale": 25,
+      "priced": 0,
       "stopped": 0,
       "pending": 8,
       "sold_rate": 87.5
@@ -38634,20 +38634,20 @@
         "date": "2026-10-16"
       },
       {
+        "unit_name": "2座 6楼 A室",
+        "layout": "4 房",
+        "sqft": "2236 呎",
+        "price": "7572.2 万",
+        "unit_price": "$33,865/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "5座 3楼 A室",
         "layout": "4 房",
         "sqft": "2310 呎",
         "price": "7660 万",
         "unit_price": "$33,160/呎",
         "date": "2026-12-17"
-      },
-      {
-        "unit_name": "2座 6楼 A室",
-        "layout": "4 房",
-        "sqft": "2236 呎",
-        "price": "7572.2 万",
-        "unit_price": "$33,865/呎",
-        "date": "2026-12-03"
       }
     ],
     "address": "利南道66號",
@@ -38716,8 +38716,8 @@
     "is_coming_soon": false,
     "price_tier": "5000-10000",
     "total_units": 447,
-    "sale_units": 34,
-    "sold_units": 397,
+    "sale_units": 33,
+    "sold_units": 398,
     "priced_units": 2,
     "pending_units": 25,
     "basic_price_desc": "7000万左右",
@@ -38816,8 +38816,8 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 42,
-        "on_sale_count": 26,
+        "unsold_count": 41,
+        "on_sale_count": 25,
         "sqft_range": "925 - 1116 呎",
         "price_range": "招标"
       },
@@ -38863,20 +38863,20 @@
         "date": "2026-12-09"
       },
       {
+        "unit_name": "2A座 19楼 D室",
+        "layout": "3 房",
+        "sqft": "992 呎",
+        "price": "3521.6 万",
+        "unit_price": "$35,500/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "2A座 25楼 A室",
         "layout": "3 房",
         "sqft": "997 呎",
         "price": "3788.6 万",
         "unit_price": "$38,000/呎",
         "date": "2026-12-22"
-      },
-      {
-        "unit_name": "2A座 21楼 A室",
-        "layout": "3 房",
-        "sqft": "997 呎",
-        "price": "3469.6 万",
-        "unit_price": "$34,800/呎",
-        "date": "2026-12-01"
       },
       {
         "unit_name": "1A座 28楼 A室",
@@ -38936,12 +38936,12 @@
     "is_suspended": false,
     "stats": {
       "total": 447,
-      "sold": 397,
-      "sale": 34,
+      "sold": 398,
+      "sale": 33,
       "priced": 0,
       "stopped": 0,
       "pending": 16,
-      "sold_rate": 88.8
+      "sold_rate": 89.0
     },
     "stopped_units": 0,
     "is_tender_project": true,
@@ -41330,7 +41330,7 @@
     },
     "stopped_units": 1,
     "is_tender_project": false,
-    "hkp_rank": 195
+    "hkp_rank": 194
   },
   {
     "name": "The Henley III",
@@ -41618,7 +41618,7 @@
     },
     "stopped_units": 2,
     "is_tender_project": false,
-    "hkp_rank": 197
+    "hkp_rank": 196
   },
   {
     "name": "扬海",
@@ -41636,8 +41636,8 @@
     "priced_units": 5,
     "pending_units": 6,
     "basic_price_desc": "5300万起",
-    "excel_min_price_desc": "$7064.4万 - $1.07亿",
-    "min_price_wan": 7064.4,
+    "excel_min_price_desc": "$5227.66万 - $7194.93万",
+    "min_price_wan": 5227.66,
     "sqft_price_desc": "3.7万起",
     "main_layout": "1299呎、1420呎",
     "reason": "1.\t黄竹坑站上盖港岛南岸2期，太古与嘉里强强联合，享纯正铁路上盖与THE SOUTHSIDE大型商场便利。\n2.\t直面深水湾及寿臣山极佳山海景观，承接港岛南区传统富豪圈层红利，享极佳尊贵感与私密性。\n3.\t汇聚顶级国际学校圈，15分钟直达中环CBD，兼顾名校教育、高效通勤与高质素租务回报。",
@@ -41778,7 +41778,7 @@
         "unsold_count": 7,
         "on_sale_count": 5,
         "sqft_range": "1299 - 1634 呎",
-        "price_range": "7064.4 万 - 1.07 亿"
+        "price_range": "5227.7 万 - 7194.9 万"
       }
     ],
     "recent_transactions": [
@@ -41788,7 +41788,7 @@
         "sqft": "341 呎",
         "price": "918 万",
         "unit_price": "$26,920/呎",
-        "date": "2024-04-22"
+        "date": "2024-04-23"
       },
       {
         "unit_name": "2B座 27楼 F室",
@@ -41796,7 +41796,7 @@
         "sqft": "343 呎",
         "price": "977 万",
         "unit_price": "$28,484/呎",
-        "date": "2024-04-22"
+        "date": "2024-04-23"
       },
       {
         "unit_name": "2B座 6楼 E室",
@@ -41804,7 +41804,7 @@
         "sqft": "553 呎",
         "price": "1530.7 万",
         "unit_price": "$27,680/呎",
-        "date": "2026-01-14"
+        "date": "2026-01-15"
       },
       {
         "unit_name": "2B座 19楼 G室",
@@ -41812,7 +41812,7 @@
         "sqft": "470 呎",
         "price": "1342.5 万",
         "unit_price": "$28,565/呎",
-        "date": "2025-11-03"
+        "date": "2025-11-28"
       },
       {
         "unit_name": "1B座 29楼 B室",
@@ -41820,7 +41820,7 @@
         "sqft": "941 呎",
         "price": "4359.8 万",
         "unit_price": "$46,332/呎",
-        "date": "2026-07-27"
+        "date": "2026-07-28"
       },
       {
         "unit_name": "1B座 11楼 B室",
@@ -41828,7 +41828,7 @@
         "sqft": "941 呎",
         "price": "3554.9 万",
         "unit_price": "$37,778/呎",
-        "date": "2026-04-19"
+        "date": "2026-04-20"
       },
       {
         "unit_name": "1B座 31楼 A室",
@@ -41836,7 +41836,7 @@
         "sqft": "1420 呎",
         "price": "8556.9 万",
         "unit_price": "$60,260/呎",
-        "date": "2026-03-04"
+        "date": "2026-03-05"
       },
       {
         "unit_name": "1B座 10楼 A室",
@@ -41844,7 +41844,7 @@
         "sqft": "1420 呎",
         "price": "5909.7 万",
         "unit_price": "$41,618/呎",
-        "date": "2026-02-25"
+        "date": "2026-02-26"
       }
     ],
     "address": "香葉道11號",
@@ -41855,7 +41855,7 @@
     "primary_school_net": "18校网",
     "secondary_school_net": "南區校网",
     "school_net": "18校网 / 南區校网",
-    "max_price_wan": 10738.7,
+    "max_price_wan": 7194.93,
     "has_price_data": true,
     "building_count": 4,
     "selling_points": "1、港铁黄竹坑站上盖港岛南岸第2期：嘉里建设、信和置业及港铁强强联合打造，纯正铁路上盖无缝出行，南港岛线2站直达金钟，迅速切换中环核心金融圈。\n2、近51万呎商场THE SOUTHSIDE成熟生活圈：基座连接南区最大地标购物中心，餐饮、超市、娱乐一应俱全；项目部分高层单位可眺望深湾游艇会及寿臣山翠绿山景。\n3、嘉里顶奢物业服务与国际学区聚集：秉承嘉里豪宅一贯的高品质工艺与尊贵物业服务，邻近新加坡国际学校等多所名校，租赁承接力强劲，深受金融高管与陪读家庭青睐。",
@@ -41897,7 +41897,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 200
+    "hkp_rank": 199
   },
   {
     "name": "Central Peak II",
@@ -42462,7 +42462,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 201
+    "hkp_rank": 200
   },
   {
     "name": "维港汇 I",
@@ -42835,7 +42835,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 202
+    "hkp_rank": 201
   },
   {
     "name": "大学阁",
@@ -43225,7 +43225,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 203
+    "hkp_rank": 202
   },
   {
     "name": "42 Tung St.",
@@ -43534,7 +43534,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 204
+    "hkp_rank": 203
   },
   {
     "name": "No.3 Repulse Bay Road",
@@ -44187,7 +44187,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 205
+    "hkp_rank": 204
   },
   {
     "name": "逸南",
@@ -44359,7 +44359,7 @@
     },
     "stopped_units": 23,
     "is_tender_project": true,
-    "hkp_rank": 206
+    "hkp_rank": 205
   },
   {
     "name": "Monaco 第1期",
@@ -44629,7 +44629,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 208
+    "hkp_rank": 207
   },
   {
     "name": "维港汇 III",
@@ -45060,7 +45060,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 210
+    "hkp_rank": 209
   },
   {
     "name": "Prince Central",
@@ -45338,7 +45338,7 @@
     },
     "stopped_units": 18,
     "is_tender_project": false,
-    "hkp_rank": 211
+    "hkp_rank": 210
   },
   {
     "name": "本木",
@@ -45590,7 +45590,7 @@
     },
     "stopped_units": 2,
     "is_tender_project": true,
-    "hkp_rank": 212
+    "hkp_rank": 211
   },
   {
     "name": "Eight Kwai Fong Happy Valley",
@@ -46034,7 +46034,7 @@
     },
     "stopped_units": 24,
     "is_tender_project": false,
-    "hkp_rank": 215
+    "hkp_rank": 214
   },
   {
     "name": "21 Borrett Road 第1期",
@@ -46576,7 +46576,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 217
+    "hkp_rank": 216
   },
   {
     "name": "Central Peak I",
@@ -47161,7 +47161,7 @@
     },
     "stopped_units": 3,
     "is_tender_project": true,
-    "hkp_rank": 220
+    "hkp_rank": 219
   },
   {
     "name": "128 Waterloo",
@@ -47563,7 +47563,7 @@
     },
     "stopped_units": 1,
     "is_tender_project": false,
-    "hkp_rank": 224
+    "hkp_rank": 223
   },
   {
     "name": "st. george's mansions",
@@ -47576,7 +47576,7 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 175,
-    "sale_units": 9,
+    "sale_units": 10,
     "sold_units": 165,
     "priced_units": 0,
     "pending_units": 1,
@@ -47754,7 +47754,7 @@
       {
         "layout": "2 房",
         "unsold_count": 10,
-        "on_sale_count": 9,
+        "on_sale_count": 10,
         "sqft_range": "764 呎",
         "price_range": "招标"
       }
@@ -47851,15 +47851,15 @@
     "stats": {
       "total": 175,
       "sold": 165,
-      "sale": 9,
+      "sale": 10,
       "priced": 0,
       "stopped": 0,
-      "pending": 1,
+      "pending": 0,
       "sold_rate": 94.3
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 228
+    "hkp_rank": 227
   },
   {
     "name": "利奥坊．曦岸",
@@ -48285,7 +48285,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 230
+    "hkp_rank": 229
   },
   {
     "name": "红山半岛 - C区",
@@ -49506,7 +49506,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 231
+    "hkp_rank": 230
   },
   {
     "name": "15 Western Street",
@@ -49763,7 +49763,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 234
+    "hkp_rank": 233
   },
   {
     "name": "One Eighty",
@@ -50015,7 +50015,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 240
+    "hkp_rank": 239
   },
   {
     "name": "傲玟",
@@ -50420,7 +50420,7 @@
     },
     "stopped_units": 1,
     "is_tender_project": true,
-    "hkp_rank": 241
+    "hkp_rank": 240
   },
   {
     "name": "汇玺III",
@@ -50703,7 +50703,7 @@
     },
     "stopped_units": 6,
     "is_tender_project": false,
-    "hkp_rank": 242
+    "hkp_rank": 241
   },
   {
     "name": "皇府湾",
@@ -51848,7 +51848,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 245
+    "hkp_rank": 244
   },
   {
     "name": "深水湾径8号",
@@ -51861,13 +51861,13 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 54,
-    "sale_units": 0,
+    "sale_units": 1,
     "sold_units": 24,
     "priced_units": 0,
     "pending_units": 34,
     "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$1.75亿+)",
-    "min_price_wan": 17476.5,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$2.13亿+)",
+    "min_price_wan": 21348.26,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -52306,9 +52306,9 @@
       {
         "layout": "4 房",
         "unsold_count": 22,
-        "on_sale_count": 0,
+        "on_sale_count": 1,
         "sqft_range": "3407 - 12566 呎",
-        "price_range": "待定/详见价单"
+        "price_range": "招标"
       }
     ],
     "recent_transactions": [
@@ -52353,7 +52353,7 @@
     "primary_school_net": "18校网",
     "secondary_school_net": "南區校网",
     "school_net": "18校网 / 南區校网",
-    "max_price_wan": 60544.0,
+    "max_price_wan": 29498.0,
     "has_price_data": true,
     "building_count": 3,
     "selling_points": "1、港岛南区深水湾径超级隐秘纯豪宅：中信泰富倾力打造，坐落港岛南区深水湾径8号高尚地段，背靠寿臣山，面向深水湾，群山环抱，风水绝佳，私密性与尊贵感极强。\n2、全盘纯大户型奢宅与顶级绿色建筑认证：全盘提供约2,800至7,700平方呎超大分层及复式大宅，全户型开间恢宏，获LEED金级及WELL等多项国际顶级绿色健康建筑认证。\n3、顶级富豪圈层与无可挑剔的传世属性：深水湾历来是香港顶级富豪世家扎根之地，项目安保严密、出入尊崇，买家皆为商界领袖与两地显赫家族，具备无可替代的资产传世价值。",
@@ -52387,15 +52387,15 @@
     "stats": {
       "total": 54,
       "sold": 24,
-      "sale": 0,
+      "sale": 1,
       "priced": 0,
       "stopped": 0,
-      "pending": 30,
+      "pending": 29,
       "sold_rate": 44.4
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 257
+    "hkp_rank": 256
   },
   {
     "name": "南津．迎岸",
@@ -52975,7 +52975,7 @@
       "line2": "港铁 2站直达金钟 | 🚅 高铁 3站",
       "line3": "✈️ 机场约 42分 | 🚘 深圳湾口岸 40分*"
     },
-    "hkp_rank": 259
+    "hkp_rank": 258
   },
   {
     "name": "津汇",
@@ -53174,7 +53174,7 @@
       "line2": "港铁 4站达金钟/中环 | 🚅 高铁 2站",
       "line3": "✈️ 机场约 30分 | 🚘 皇岗口岸 35分*"
     },
-    "hkp_rank": 261
+    "hkp_rank": 260
   },
   {
     "name": "利奥坊．凯岸",
@@ -53544,7 +53544,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 262
+    "hkp_rank": 261
   },
   {
     "name": "巴丙顿山",
@@ -53971,7 +53971,7 @@
       "line2": "港铁 2站达中环 | 🚅 高铁 3站",
       "line3": "✈️ 机场约 32分 | 🚘 深圳湾口岸 38分*"
     },
-    "hkp_rank": 263
+    "hkp_rank": 262
   },
   {
     "name": "柏蔚山",
@@ -54314,7 +54314,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 266
+    "hkp_rank": 265
   },
   {
     "name": "君誉峰",
@@ -54495,7 +54495,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 268
+    "hkp_rank": 267
   },
   {
     "name": "Oasis Kai Tak",
@@ -54681,7 +54681,7 @@
       "line2": "港铁 4站达金钟/中环 | 🚅 高铁 4站",
       "line3": "✈️ 机场约 30分 | 🚘 皇岗口岸 32分*"
     },
-    "hkp_rank": 269
+    "hkp_rank": 268
   },
   {
     "name": "明寓",
@@ -54975,7 +54975,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 270
+    "hkp_rank": 269
   },
   {
     "name": "南湾",
@@ -55384,7 +55384,7 @@
       "line2": "港铁 3站直达金钟超级枢纽 | 🚅 高铁 3站",
       "line3": "✈️ 机场约 38分 | 🚘 深圳湾口岸 38分*"
     },
-    "hkp_rank": 271
+    "hkp_rank": 270
   },
   {
     "name": "海璇",
@@ -55694,7 +55694,7 @@
     },
     "stopped_units": 6,
     "is_tender_project": false,
-    "hkp_rank": 272
+    "hkp_rank": 271
   },
   {
     "name": "君豪峰",
@@ -55902,7 +55902,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 274
+    "hkp_rank": 273
   },
   {
     "name": "尚璟",
@@ -56325,7 +56325,7 @@
     "max_price_wan": 11154.88,
     "has_price_data": true,
     "is_tender_project": false,
-    "hkp_rank": 275
+    "hkp_rank": 274
   },
   {
     "name": "尚誉",
@@ -56547,7 +56547,7 @@
       "line2": "港铁 直达中环/金钟约 12分 | 🚅 高铁 3站",
       "line3": "✈️ 机场约 38分 | 🚘 深圳湾口岸 42分*"
     },
-    "hkp_rank": 279
+    "hkp_rank": 278
   },
   {
     "name": "皓畋",
@@ -56906,7 +56906,7 @@
       "line2": "港铁 4站达金钟/中环 | 🚅 高铁 2站",
       "line3": "✈️ 机场约 30分 | 🚘 皇岗口岸 32分*"
     },
-    "hkp_rank": 283
+    "hkp_rank": 282
   },
   {
     "name": "君柏",
@@ -57142,7 +57142,7 @@
       "line2": "港铁 3站达金钟/中环 | 🚅 高铁 3站",
       "line3": "✈️ 机场约 30分 | 🚘 皇岗口岸 32分*"
     },
-    "hkp_rank": 286
+    "hkp_rank": 285
   },
   {
     "name": "Mount Nicholson II",
@@ -58205,7 +58205,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 289
+    "hkp_rank": 288
   },
   {
     "name": "天铸 (第2期)",
@@ -58453,7 +58453,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 292
+    "hkp_rank": 290
   },
   {
     "name": "帝汇豪庭",
@@ -58960,7 +58960,7 @@
     },
     "stopped_units": 9,
     "is_tender_project": true,
-    "hkp_rank": 293
+    "hkp_rank": 291
   },
   {
     "name": "红山半岛 - B区",
@@ -60097,7 +60097,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 294
+    "hkp_rank": 292
   },
   {
     "name": "天铸",
@@ -60356,7 +60356,7 @@
       "line2": "港铁 3站达金钟 | 🚅 高铁 2站",
       "line3": "✈️ 机场约 28分 | 🚘 深圳湾口岸 35分*"
     },
-    "hkp_rank": 296
+    "hkp_rank": 294
   },
   {
     "name": "Mount Nicholson I",
@@ -61421,7 +61421,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 297
+    "hkp_rank": 295
   },
   {
     "name": "罗便臣道80号",
@@ -61707,7 +61707,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 298
+    "hkp_rank": 296
   },
   {
     "name": "海天径 1号, 舂磡角道 44, 46, 48, 50号",
@@ -62783,6 +62783,2106 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
+    "hkp_rank": 297
+  },
+  {
+    "name": "蓝塘道23-39号",
+    "region": "港岛",
+    "district": "跑马地",
+    "lat": 22.268709,
+    "lng": 114.187429,
+    "sell_status": "on_sale",
+    "sell_status_cn": "出售中",
+    "is_coming_soon": false,
+    "price_tier": "",
+    "total_units": 18,
+    "sale_units": 3,
+    "sold_units": 15,
+    "priced_units": 0,
+    "pending_units": 2,
+    "basic_price_desc": "",
+    "excel_min_price_desc": "招标发售 (参考近期成交约$3.4亿+)",
+    "min_price_wan": 33980.0,
+    "sqft_price_desc": "",
+    "main_layout": "",
+    "reason": "",
+    "mainland_selling_points": "1、跑马地蓝塘道半山珍罕大型洋房群：恒隆地产倾力打造，坐落港岛传统老牌名流核心区跑马地半山，全盘仅规划18幢联排半独立豪华大宅，是跑马地数十年来罕见洋房力作。\n2、大尺度空间格局与私家花园独立车库：每幢大宅实用面积逾4,500平方呎，楼高三层，户户配备私人专属室内升降机、私家绿意花园及双停车位车库，营造极致尊贵豪居体验。\n3、跑马地名流生活圈与12名校网加持：坐拥港岛名校林立的12校网，邻近跑马地马场及铜锣湾核心商圈，闹中取静，出入皆名门雅士，具备无可比拟的世代传世收藏价值。",
+    "nearest_mtr": {
+      "nearest_mtr_id": "mtr_causeway_bay",
+      "nearest_mtr_name": "銅鑼灣站 (港島綫)",
+      "nearest_mtr_cn": "銅鑼灣",
+      "nearest_mtr_en": "Causeway Bay",
+      "nearest_mtr_lines": "港島綫",
+      "nearest_mtr_lat": 22.2802,
+      "nearest_mtr_lng": 114.184,
+      "dist_straight_m": 1326,
+      "dist_walk_m": 1824,
+      "walk_time_min": 21.9,
+      "route_geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.187526,
+            22.268784
+          ],
+          [
+            114.18794,
+            22.268323
+          ],
+          [
+            114.187938,
+            22.268264
+          ],
+          [
+            114.187902,
+            22.26823
+          ],
+          [
+            114.187766,
+            22.268202
+          ],
+          [
+            114.187684,
+            22.268164
+          ],
+          [
+            114.187595,
+            22.268305
+          ],
+          [
+            114.187525,
+            22.268386
+          ],
+          [
+            114.186735,
+            22.269256
+          ],
+          [
+            114.186594,
+            22.269392
+          ],
+          [
+            114.186367,
+            22.269557
+          ],
+          [
+            114.186191,
+            22.269657
+          ],
+          [
+            114.185762,
+            22.269854
+          ],
+          [
+            114.185716,
+            22.269895
+          ],
+          [
+            114.185702,
+            22.269926
+          ],
+          [
+            114.185709,
+            22.270004
+          ],
+          [
+            114.185729,
+            22.270063
+          ],
+          [
+            114.185735,
+            22.270156
+          ],
+          [
+            114.185732,
+            22.270181
+          ],
+          [
+            114.185338,
+            22.271328
+          ],
+          [
+            114.185206,
+            22.272042
+          ],
+          [
+            114.184345,
+            22.27387
+          ],
+          [
+            114.184657,
+            22.273981
+          ],
+          [
+            114.184776,
+            22.274072
+          ],
+          [
+            114.184852,
+            22.274151
+          ],
+          [
+            114.184892,
+            22.274219
+          ],
+          [
+            114.185024,
+            22.274497
+          ],
+          [
+            114.185052,
+            22.274484
+          ],
+          [
+            114.185078,
+            22.274506
+          ],
+          [
+            114.185118,
+            22.274538
+          ],
+          [
+            114.185305,
+            22.275301
+          ],
+          [
+            114.185271,
+            22.275308
+          ],
+          [
+            114.185237,
+            22.275315
+          ],
+          [
+            114.185342,
+            22.275823
+          ],
+          [
+            114.185358,
+            22.276245
+          ],
+          [
+            114.185355,
+            22.276355
+          ],
+          [
+            114.185407,
+            22.276356
+          ],
+          [
+            114.18546,
+            22.276358
+          ],
+          [
+            114.18534,
+            22.27679
+          ],
+          [
+            114.185382,
+            22.277042
+          ],
+          [
+            114.185449,
+            22.27707
+          ],
+          [
+            114.185417,
+            22.277165
+          ],
+          [
+            114.185391,
+            22.27724
+          ],
+          [
+            114.185447,
+            22.277262
+          ],
+          [
+            114.185636,
+            22.277442
+          ],
+          [
+            114.185667,
+            22.277468
+          ],
+          [
+            114.185701,
+            22.277494
+          ],
+          [
+            114.185953,
+            22.277764
+          ],
+          [
+            114.185913,
+            22.277874
+          ],
+          [
+            114.186002,
+            22.27788
+          ],
+          [
+            114.18603,
+            22.277904
+          ],
+          [
+            114.186021,
+            22.277933
+          ],
+          [
+            114.186013,
+            22.277987
+          ],
+          [
+            114.186053,
+            22.278969
+          ],
+          [
+            114.186013,
+            22.278984
+          ],
+          [
+            114.186016,
+            22.279025
+          ],
+          [
+            114.186018,
+            22.279058
+          ],
+          [
+            114.186019,
+            22.279078
+          ],
+          [
+            114.185688,
+            22.279285
+          ],
+          [
+            114.185233,
+            22.279569
+          ],
+          [
+            114.184528,
+            22.280009
+          ],
+          [
+            114.184524,
+            22.280027
+          ],
+          [
+            114.184585,
+            22.280033
+          ],
+          [
+            114.184592,
+            22.280057
+          ],
+          [
+            114.184609,
+            22.280078
+          ],
+          [
+            114.184628,
+            22.280104
+          ],
+          [
+            114.184636,
+            22.280114
+          ],
+          [
+            114.18455,
+            22.280123
+          ],
+          [
+            114.184592,
+            22.280178
+          ],
+          [
+            114.184598,
+            22.280186
+          ],
+          [
+            114.184001,
+            22.280173
+          ]
+        ]
+      }
+    },
+    "developer": "恒隆地产",
+    "completion_date": "现楼发售 (即买即住)",
+    "sales_control_summary": [
+      {
+        "layout": "1 房",
+        "unsold_count": 1,
+        "on_sale_count": 1,
+        "sqft_range": "4571 呎",
+        "price_range": "招标"
+      },
+      {
+        "layout": "2 房",
+        "unsold_count": 1,
+        "on_sale_count": 1,
+        "sqft_range": "4571 呎",
+        "price_range": "招标"
+      },
+      {
+        "layout": "3 房",
+        "unsold_count": 1,
+        "on_sale_count": 1,
+        "sqft_range": "4599 呎",
+        "price_range": "招标"
+      }
+    ],
+    "recent_transactions": [
+      {
+        "unit_name": "A号屋 (蓝塘道31号)座 -楼 -室",
+        "layout": "1 房",
+        "sqft": "4571 呎",
+        "price": "4.47 亿",
+        "unit_price": "$97,832/呎",
+        "date": "2026-01-01"
+      },
+      {
+        "unit_name": "B号屋 (蓝塘道31号)座 -楼 -室",
+        "layout": "1 房",
+        "sqft": "4599 呎",
+        "price": "4.47 亿",
+        "unit_price": "$97,237/呎",
+        "date": "2026-01-01"
+      },
+      {
+        "unit_name": "B号屋 (蓝塘道39号)座 -楼 -室",
+        "layout": "3 房",
+        "sqft": "4599 呎",
+        "price": "3.40 亿",
+        "unit_price": "$73,886/呎",
+        "date": "2021-07-26"
+      },
+      {
+        "unit_name": "A号屋 (蓝塘道33号)座 -楼 -室",
+        "layout": "4 房",
+        "sqft": "4571 呎",
+        "price": "2.28 亿",
+        "unit_price": "$49,853/呎",
+        "date": "2025-12-22"
+      },
+      {
+        "unit_name": "B号屋 (蓝塘道29号)座 -楼 -室",
+        "layout": "4 房",
+        "sqft": "4599 呎",
+        "price": "2.50 亿",
+        "unit_price": "$54,360/呎",
+        "date": "2024-06-05"
+      }
+    ],
+    "address": "藍塘道23-39號",
+    "main_area": "港岛湾仔及东半山",
+    "micro_district": "跑马地及黄泥涌",
+    "micro_district_en": "Happy Valley & Wong Nai Chung",
+    "plan_id": "FEAT-S-H7",
+    "primary_school_net": "12校网",
+    "secondary_school_net": "灣仔校网",
+    "school_net": "12校网 / 灣仔校网",
+    "max_price_wan": 44719.2,
+    "has_price_data": true,
+    "building_count": 1,
+    "selling_points": "1、跑马地蓝塘道半山珍罕大型洋房群：恒隆地产倾力打造，坐落港岛传统老牌名流核心区跑马地半山，全盘仅规划18幢联排半独立豪华大宅，是跑马地数十年来罕见洋房力作。\n2、大尺度空间格局与私家花园独立车库：每幢大宅实用面积逾4,500平方呎，楼高三层，户户配备私人专属室内升降机、私家绿意花园及双停车位车库，营造极致尊贵豪居体验。\n3、跑马地名流生活圈与12名校网加持：坐拥港岛名校林立的12校网，邻近跑马地马场及铜锣湾核心商圈，闹中取静，出入皆名门雅士，具备无可比拟的世代传世收藏价值。",
+    "tower_count": 1,
+    "tower_names": [
+      "独立屋销控表"
+    ],
+    "property_type": "ready",
+    "property_type_desc": "现房 (现楼发售)",
+    "marketing_url": "https://drive.google.com/drive/folders/19K9pMHeJSGFHPYL4NEqMdgqozsvTSaG2",
+    "has_marketing_materials": false,
+    "property_positioning": "🏡 自住型产品",
+    "core_pros": "★ 跑马地蓝塘道半山珍罕大型洋房群\n🏡【社区】顶级纯独立洋房聚落，享私家花园泳池与至高隐逸私密\n🎓【名校】全港顶尖 12 名校网，享传统公立名校优质升学梯队\n🛍️【商业】邻近/周边1.5km聚合利园等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
+    "quantified_cons": "🚇【交通】步行至最近港铁銅鑼灣站超12分钟，建议接驳小巴至地铁",
+    "commute_guidance": "🚘 车程约 6-8分 直达铜锣湾站\n港铁 2站达金钟 | 🚅 高铁 4站\n✈️ 机场约 30分 | 🚘 皇岗口岸 35分*",
+    "is_sold_out": false,
+    "comparison_commute": {
+      "line1": "🚘 车程约 6-8分 直达铜锣湾站",
+      "line2": "港铁 2站达金钟 | 🚅 高铁 4站",
+      "line3": "✈️ 机场约 30分 | 🚘 皇岗口岸 35分*"
+    },
+    "community_type": "C",
+    "community_type_name": "纯独立洋房聚落",
+    "is_community": true,
+    "parent_community": "蓝塘道23-39号",
+    "volume_format": "villa",
+    "is_suspended": false,
+    "stats": {
+      "total": 18,
+      "sold": 15,
+      "sale": 3,
+      "priced": 0,
+      "stopped": 0,
+      "pending": 0,
+      "sold_rate": 83.3
+    },
+    "stopped_units": 0,
+    "is_tender_project": true,
+    "hkp_rank": 298
+  },
+  {
+    "name": "50 Stanley Village Road",
+    "region": "港岛",
+    "district": "赤柱",
+    "lat": 22.221185,
+    "lng": 114.211475,
+    "sell_status": "on_sale",
+    "sell_status_cn": "出售中",
+    "is_coming_soon": false,
+    "price_tier": "",
+    "total_units": 12,
+    "sale_units": 1,
+    "sold_units": 11,
+    "priced_units": 0,
+    "pending_units": 0,
+    "basic_price_desc": "",
+    "excel_min_price_desc": "招标发售 (参考近期成交约$1.49亿+)",
+    "min_price_wan": 14852.0,
+    "sqft_price_desc": "",
+    "main_layout": "",
+    "reason": "",
+    "mainland_selling_points": "1、港岛南区赤柱村道纯正低密滨海豪宅：坐落赤柱核心静谧地段赤柱村道50号，依山面海，漫步数分钟即达赤柱正滩与美利楼滨海长廊，尽享纯正欧陆海滨度假惬意生活。\n2、信和置业精工打造稀缺纯独立洋房大宅：全盘规划低密度独栋洋房规制，户户配备超大私家庭院花园、独立私人车库与景观露台，尺度宽绰大气，尽享高私密隐贵天地。\n3、南区传统涉外富豪圈层与顶级国际学校：紧邻香港国际学校（HKIS）及圣士提反书院，周边汇聚外资高管、使领馆外籍精英与两地隐形富豪，极具长期稀缺收藏价值。",
+    "nearest_mtr": {
+      "nearest_mtr_id": "mtr_ocean_park",
+      "nearest_mtr_name": "柴灣站 (港島綫)",
+      "nearest_mtr_cn": "柴灣",
+      "nearest_mtr_en": "Chai Wan",
+      "nearest_mtr_lines": "港島綫",
+      "nearest_mtr_lat": 22.2649,
+      "nearest_mtr_lng": 114.2371,
+      "dist_straight_m": 5530,
+      "dist_walk_m": 7824,
+      "walk_time_min": 93.9,
+      "route_geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.211471,
+            22.221179
+          ],
+          [
+            114.211469,
+            22.221181
+          ],
+          [
+            114.211348,
+            22.221285
+          ],
+          [
+            114.211242,
+            22.22146
+          ],
+          [
+            114.211205,
+            22.22145
+          ],
+          [
+            114.211168,
+            22.221585
+          ],
+          [
+            114.211169,
+            22.221735
+          ],
+          [
+            114.211192,
+            22.22183
+          ],
+          [
+            114.211219,
+            22.221804
+          ],
+          [
+            114.211268,
+            22.221932
+          ],
+          [
+            114.211348,
+            22.222037
+          ],
+          [
+            114.211437,
+            22.222124
+          ],
+          [
+            114.211508,
+            22.222176
+          ],
+          [
+            114.211845,
+            22.2223
+          ],
+          [
+            114.212175,
+            22.222399
+          ],
+          [
+            114.212279,
+            22.222475
+          ],
+          [
+            114.212375,
+            22.222582
+          ],
+          [
+            114.212449,
+            22.222721
+          ],
+          [
+            114.212541,
+            22.223098
+          ],
+          [
+            114.212598,
+            22.223258
+          ],
+          [
+            114.212571,
+            22.223272
+          ],
+          [
+            114.21274,
+            22.223533
+          ],
+          [
+            114.213142,
+            22.223906
+          ],
+          [
+            114.213286,
+            22.224008
+          ],
+          [
+            114.21367,
+            22.224231
+          ],
+          [
+            114.213753,
+            22.224298
+          ],
+          [
+            114.214085,
+            22.224664
+          ],
+          [
+            114.214407,
+            22.224838
+          ],
+          [
+            114.214357,
+            22.224915
+          ],
+          [
+            114.214255,
+            22.224854
+          ],
+          [
+            114.214101,
+            22.224756
+          ],
+          [
+            114.213969,
+            22.224704
+          ],
+          [
+            114.213413,
+            22.224603
+          ],
+          [
+            114.213081,
+            22.224587
+          ],
+          [
+            114.212832,
+            22.224635
+          ],
+          [
+            114.212746,
+            22.224664
+          ],
+          [
+            114.21277,
+            22.224704
+          ],
+          [
+            114.213109,
+            22.224881
+          ],
+          [
+            114.21369,
+            22.2251
+          ],
+          [
+            114.213872,
+            22.225098
+          ],
+          [
+            114.214143,
+            22.225182
+          ],
+          [
+            114.214728,
+            22.225437
+          ],
+          [
+            114.214895,
+            22.225598
+          ],
+          [
+            114.214996,
+            22.225903
+          ],
+          [
+            114.215149,
+            22.226056
+          ],
+          [
+            114.215561,
+            22.226273
+          ],
+          [
+            114.215706,
+            22.226297
+          ],
+          [
+            114.215833,
+            22.226415
+          ],
+          [
+            114.216199,
+            22.227
+          ],
+          [
+            114.216474,
+            22.227398
+          ],
+          [
+            114.216765,
+            22.227601
+          ],
+          [
+            114.216786,
+            22.227676
+          ],
+          [
+            114.216784,
+            22.227823
+          ],
+          [
+            114.216724,
+            22.228213
+          ],
+          [
+            114.216729,
+            22.228229
+          ],
+          [
+            114.216746,
+            22.228277
+          ],
+          [
+            114.216874,
+            22.228413
+          ],
+          [
+            114.216885,
+            22.228496
+          ],
+          [
+            114.216713,
+            22.229052
+          ],
+          [
+            114.21669,
+            22.229384
+          ],
+          [
+            114.216796,
+            22.230013
+          ],
+          [
+            114.216783,
+            22.230739
+          ],
+          [
+            114.216738,
+            22.230864
+          ],
+          [
+            114.216678,
+            22.23096
+          ],
+          [
+            114.216581,
+            22.231264
+          ],
+          [
+            114.216536,
+            22.231317
+          ],
+          [
+            114.216434,
+            22.231384
+          ],
+          [
+            114.216382,
+            22.231454
+          ],
+          [
+            114.216287,
+            22.231784
+          ],
+          [
+            114.216117,
+            22.232083
+          ],
+          [
+            114.216112,
+            22.232118
+          ],
+          [
+            114.216141,
+            22.232181
+          ],
+          [
+            114.215976,
+            22.232315
+          ],
+          [
+            114.216023,
+            22.232369
+          ],
+          [
+            114.216048,
+            22.232435
+          ],
+          [
+            114.216186,
+            22.232455
+          ],
+          [
+            114.216371,
+            22.232806
+          ],
+          [
+            114.216643,
+            22.232956
+          ],
+          [
+            114.216609,
+            22.232976
+          ],
+          [
+            114.216724,
+            22.233071
+          ],
+          [
+            114.216904,
+            22.23311
+          ],
+          [
+            114.216965,
+            22.233265
+          ],
+          [
+            114.217139,
+            22.233408
+          ],
+          [
+            114.21714,
+            22.2335
+          ],
+          [
+            114.217187,
+            22.233505
+          ],
+          [
+            114.21732,
+            22.233469
+          ],
+          [
+            114.217366,
+            22.233493
+          ],
+          [
+            114.21734,
+            22.233724
+          ],
+          [
+            114.217441,
+            22.233818
+          ],
+          [
+            114.217528,
+            22.233835
+          ],
+          [
+            114.217673,
+            22.233986
+          ],
+          [
+            114.217819,
+            22.233935
+          ],
+          [
+            114.218109,
+            22.233921
+          ],
+          [
+            114.218183,
+            22.234031
+          ],
+          [
+            114.218282,
+            22.234074
+          ],
+          [
+            114.218275,
+            22.234163
+          ],
+          [
+            114.218382,
+            22.234335
+          ],
+          [
+            114.218368,
+            22.234382
+          ],
+          [
+            114.218469,
+            22.234449
+          ],
+          [
+            114.218478,
+            22.234728
+          ],
+          [
+            114.218792,
+            22.234838
+          ],
+          [
+            114.218911,
+            22.234946
+          ],
+          [
+            114.218945,
+            22.235057
+          ],
+          [
+            114.21887,
+            22.235321
+          ],
+          [
+            114.218971,
+            22.235532
+          ],
+          [
+            114.218788,
+            22.23565
+          ],
+          [
+            114.218725,
+            22.235857
+          ],
+          [
+            114.218425,
+            22.235984
+          ],
+          [
+            114.218417,
+            22.236111
+          ],
+          [
+            114.218274,
+            22.236191
+          ],
+          [
+            114.218196,
+            22.236347
+          ],
+          [
+            114.218024,
+            22.236404
+          ],
+          [
+            114.217955,
+            22.236477
+          ],
+          [
+            114.217786,
+            22.236755
+          ],
+          [
+            114.217775,
+            22.236933
+          ],
+          [
+            114.217778,
+            22.236961
+          ],
+          [
+            114.21779,
+            22.237081
+          ],
+          [
+            114.217934,
+            22.237305
+          ],
+          [
+            114.217832,
+            22.237471
+          ],
+          [
+            114.218021,
+            22.237615
+          ],
+          [
+            114.21881,
+            22.237994
+          ],
+          [
+            114.219288,
+            22.238364
+          ],
+          [
+            114.219357,
+            22.238377
+          ],
+          [
+            114.219437,
+            22.238491
+          ],
+          [
+            114.219673,
+            22.238529
+          ],
+          [
+            114.219688,
+            22.2386
+          ],
+          [
+            114.219673,
+            22.238677
+          ],
+          [
+            114.21968,
+            22.238749
+          ],
+          [
+            114.219783,
+            22.239052
+          ],
+          [
+            114.219956,
+            22.239185
+          ],
+          [
+            114.220121,
+            22.239532
+          ],
+          [
+            114.22025,
+            22.239612
+          ],
+          [
+            114.220331,
+            22.239785
+          ],
+          [
+            114.220449,
+            22.239853
+          ],
+          [
+            114.220636,
+            22.240153
+          ],
+          [
+            114.220783,
+            22.240125
+          ],
+          [
+            114.220975,
+            22.240163
+          ],
+          [
+            114.221034,
+            22.240132
+          ],
+          [
+            114.221039,
+            22.240129
+          ],
+          [
+            114.221178,
+            22.240059
+          ],
+          [
+            114.221283,
+            22.240008
+          ],
+          [
+            114.221308,
+            22.240052
+          ],
+          [
+            114.221399,
+            22.240047
+          ],
+          [
+            114.221434,
+            22.240438
+          ],
+          [
+            114.221504,
+            22.240935
+          ],
+          [
+            114.221569,
+            22.241043
+          ],
+          [
+            114.221625,
+            22.241103
+          ],
+          [
+            114.221867,
+            22.241257
+          ],
+          [
+            114.221933,
+            22.241358
+          ],
+          [
+            114.221968,
+            22.24145
+          ],
+          [
+            114.222013,
+            22.242068
+          ],
+          [
+            114.221982,
+            22.242176
+          ],
+          [
+            114.221879,
+            22.24237
+          ],
+          [
+            114.221856,
+            22.24249
+          ],
+          [
+            114.221886,
+            22.242657
+          ],
+          [
+            114.222022,
+            22.242952
+          ],
+          [
+            114.222026,
+            22.242997
+          ],
+          [
+            114.222047,
+            22.243025
+          ],
+          [
+            114.22204,
+            22.243059
+          ],
+          [
+            114.222085,
+            22.243067
+          ],
+          [
+            114.222042,
+            22.243105
+          ],
+          [
+            114.222102,
+            22.243134
+          ],
+          [
+            114.222047,
+            22.243158
+          ],
+          [
+            114.222048,
+            22.243176
+          ],
+          [
+            114.222115,
+            22.243197
+          ],
+          [
+            114.222045,
+            22.243233
+          ],
+          [
+            114.222038,
+            22.24325
+          ],
+          [
+            114.22212,
+            22.2433
+          ],
+          [
+            114.22206,
+            22.243331
+          ],
+          [
+            114.222057,
+            22.243347
+          ],
+          [
+            114.222128,
+            22.243366
+          ],
+          [
+            114.222057,
+            22.243409
+          ],
+          [
+            114.222058,
+            22.243432
+          ],
+          [
+            114.222197,
+            22.243507
+          ],
+          [
+            114.222351,
+            22.2435
+          ],
+          [
+            114.222591,
+            22.243421
+          ],
+          [
+            114.222721,
+            22.243416
+          ],
+          [
+            114.222706,
+            22.243449
+          ],
+          [
+            114.222695,
+            22.243896
+          ],
+          [
+            114.222759,
+            22.24408
+          ],
+          [
+            114.222716,
+            22.244234
+          ],
+          [
+            114.22265,
+            22.244339
+          ],
+          [
+            114.22261,
+            22.244403
+          ],
+          [
+            114.222416,
+            22.244723
+          ],
+          [
+            114.22229,
+            22.244809
+          ],
+          [
+            114.22219,
+            22.244772
+          ],
+          [
+            114.221894,
+            22.244545
+          ],
+          [
+            114.221581,
+            22.244816
+          ],
+          [
+            114.221708,
+            22.245001
+          ],
+          [
+            114.221844,
+            22.245199
+          ],
+          [
+            114.221973,
+            22.245512
+          ],
+          [
+            114.222071,
+            22.245862
+          ],
+          [
+            114.222059,
+            22.245999
+          ],
+          [
+            114.222076,
+            22.246045
+          ],
+          [
+            114.222207,
+            22.24613
+          ],
+          [
+            114.222273,
+            22.246231
+          ],
+          [
+            114.222464,
+            22.246289
+          ],
+          [
+            114.222623,
+            22.246259
+          ],
+          [
+            114.222678,
+            22.246267
+          ],
+          [
+            114.222779,
+            22.2463
+          ],
+          [
+            114.222909,
+            22.246383
+          ],
+          [
+            114.222996,
+            22.246438
+          ],
+          [
+            114.223128,
+            22.246461
+          ],
+          [
+            114.22341,
+            22.246739
+          ],
+          [
+            114.223535,
+            22.246882
+          ],
+          [
+            114.223652,
+            22.24695
+          ],
+          [
+            114.223793,
+            22.246993
+          ],
+          [
+            114.224127,
+            22.247427
+          ],
+          [
+            114.224279,
+            22.247542
+          ],
+          [
+            114.224302,
+            22.247789
+          ],
+          [
+            114.224388,
+            22.247949
+          ],
+          [
+            114.224259,
+            22.248204
+          ],
+          [
+            114.224329,
+            22.248295
+          ],
+          [
+            114.224705,
+            22.248303
+          ],
+          [
+            114.224683,
+            22.248416
+          ],
+          [
+            114.224806,
+            22.248504
+          ],
+          [
+            114.224912,
+            22.248964
+          ],
+          [
+            114.225081,
+            22.249231
+          ],
+          [
+            114.224994,
+            22.249363
+          ],
+          [
+            114.225024,
+            22.24944
+          ],
+          [
+            114.224937,
+            22.249529
+          ],
+          [
+            114.224909,
+            22.249789
+          ],
+          [
+            114.225006,
+            22.249803
+          ],
+          [
+            114.225069,
+            22.249687
+          ],
+          [
+            114.225229,
+            22.249568
+          ],
+          [
+            114.225438,
+            22.249535
+          ],
+          [
+            114.225692,
+            22.24978
+          ],
+          [
+            114.226303,
+            22.251
+          ],
+          [
+            114.226612,
+            22.251326
+          ],
+          [
+            114.226629,
+            22.251447
+          ],
+          [
+            114.22672,
+            22.251541
+          ],
+          [
+            114.226912,
+            22.251627
+          ],
+          [
+            114.227369,
+            22.251743
+          ],
+          [
+            114.227452,
+            22.251762
+          ],
+          [
+            114.227414,
+            22.251862
+          ],
+          [
+            114.227448,
+            22.252002
+          ],
+          [
+            114.227724,
+            22.252313
+          ],
+          [
+            114.227755,
+            22.252392
+          ],
+          [
+            114.227847,
+            22.252461
+          ],
+          [
+            114.227889,
+            22.252565
+          ],
+          [
+            114.227934,
+            22.252663
+          ],
+          [
+            114.228012,
+            22.252691
+          ],
+          [
+            114.228206,
+            22.253069
+          ],
+          [
+            114.228605,
+            22.253562
+          ],
+          [
+            114.22853,
+            22.253887
+          ],
+          [
+            114.228498,
+            22.254188
+          ],
+          [
+            114.228437,
+            22.254367
+          ],
+          [
+            114.228336,
+            22.254426
+          ],
+          [
+            114.228314,
+            22.254517
+          ],
+          [
+            114.228373,
+            22.254637
+          ],
+          [
+            114.228307,
+            22.254826
+          ],
+          [
+            114.228289,
+            22.255036
+          ],
+          [
+            114.228221,
+            22.25531
+          ],
+          [
+            114.228343,
+            22.256124
+          ],
+          [
+            114.228341,
+            22.256334
+          ],
+          [
+            114.228399,
+            22.256517
+          ],
+          [
+            114.22829,
+            22.256646
+          ],
+          [
+            114.228302,
+            22.256688
+          ],
+          [
+            114.228179,
+            22.256736
+          ],
+          [
+            114.228246,
+            22.257043
+          ],
+          [
+            114.228271,
+            22.25709
+          ],
+          [
+            114.228224,
+            22.257099
+          ],
+          [
+            114.228183,
+            22.257108
+          ],
+          [
+            114.228162,
+            22.257064
+          ],
+          [
+            114.228112,
+            22.257073
+          ],
+          [
+            114.22805,
+            22.257085
+          ],
+          [
+            114.228029,
+            22.257089
+          ],
+          [
+            114.228093,
+            22.257371
+          ],
+          [
+            114.228004,
+            22.257439
+          ],
+          [
+            114.227957,
+            22.257519
+          ],
+          [
+            114.228072,
+            22.257485
+          ],
+          [
+            114.228085,
+            22.257503
+          ],
+          [
+            114.228061,
+            22.257614
+          ],
+          [
+            114.228031,
+            22.257626
+          ],
+          [
+            114.228117,
+            22.25778
+          ],
+          [
+            114.22817,
+            22.257982
+          ],
+          [
+            114.228161,
+            22.258016
+          ],
+          [
+            114.228106,
+            22.258029
+          ],
+          [
+            114.228062,
+            22.257999
+          ],
+          [
+            114.227958,
+            22.257875
+          ],
+          [
+            114.227895,
+            22.257851
+          ],
+          [
+            114.227845,
+            22.257846
+          ],
+          [
+            114.227699,
+            22.257882
+          ],
+          [
+            114.227603,
+            22.257931
+          ],
+          [
+            114.227444,
+            22.258094
+          ],
+          [
+            114.227388,
+            22.258111
+          ],
+          [
+            114.227252,
+            22.258121
+          ],
+          [
+            114.227217,
+            22.258141
+          ],
+          [
+            114.227072,
+            22.258314
+          ],
+          [
+            114.226795,
+            22.258483
+          ],
+          [
+            114.226702,
+            22.258628
+          ],
+          [
+            114.226622,
+            22.258759
+          ],
+          [
+            114.226628,
+            22.258832
+          ],
+          [
+            114.226674,
+            22.258874
+          ],
+          [
+            114.226998,
+            22.259042
+          ],
+          [
+            114.227026,
+            22.259056
+          ],
+          [
+            114.227038,
+            22.259062
+          ],
+          [
+            114.227088,
+            22.259087
+          ],
+          [
+            114.227139,
+            22.25914
+          ],
+          [
+            114.22719,
+            22.259257
+          ],
+          [
+            114.227216,
+            22.259282
+          ],
+          [
+            114.227283,
+            22.259302
+          ],
+          [
+            114.227355,
+            22.259259
+          ],
+          [
+            114.227447,
+            22.259285
+          ],
+          [
+            114.227507,
+            22.259344
+          ],
+          [
+            114.227666,
+            22.259385
+          ],
+          [
+            114.2278,
+            22.259345
+          ],
+          [
+            114.227864,
+            22.259271
+          ],
+          [
+            114.227988,
+            22.259256
+          ],
+          [
+            114.228138,
+            22.259142
+          ],
+          [
+            114.228251,
+            22.259137
+          ],
+          [
+            114.228878,
+            22.259787
+          ],
+          [
+            114.229366,
+            22.260128
+          ],
+          [
+            114.22955,
+            22.260157
+          ],
+          [
+            114.229681,
+            22.260148
+          ],
+          [
+            114.229791,
+            22.260208
+          ],
+          [
+            114.229959,
+            22.260231
+          ],
+          [
+            114.230062,
+            22.26026
+          ],
+          [
+            114.230113,
+            22.26026
+          ],
+          [
+            114.230162,
+            22.260321
+          ],
+          [
+            114.230197,
+            22.260339
+          ],
+          [
+            114.230319,
+            22.260368
+          ],
+          [
+            114.230392,
+            22.260407
+          ],
+          [
+            114.23045,
+            22.260463
+          ],
+          [
+            114.230505,
+            22.260516
+          ],
+          [
+            114.230815,
+            22.260697
+          ],
+          [
+            114.230864,
+            22.260741
+          ],
+          [
+            114.230933,
+            22.260849
+          ],
+          [
+            114.230965,
+            22.260963
+          ],
+          [
+            114.231028,
+            22.261056
+          ],
+          [
+            114.231384,
+            22.261322
+          ],
+          [
+            114.231515,
+            22.261494
+          ],
+          [
+            114.231678,
+            22.261437
+          ],
+          [
+            114.23173,
+            22.261269
+          ],
+          [
+            114.231883,
+            22.261124
+          ],
+          [
+            114.231935,
+            22.261086
+          ],
+          [
+            114.232114,
+            22.26101
+          ],
+          [
+            114.232214,
+            22.260979
+          ],
+          [
+            114.232315,
+            22.260994
+          ],
+          [
+            114.232452,
+            22.261033
+          ],
+          [
+            114.23269,
+            22.261133
+          ],
+          [
+            114.233485,
+            22.261217
+          ],
+          [
+            114.233563,
+            22.261217
+          ],
+          [
+            114.233662,
+            22.261156
+          ],
+          [
+            114.233805,
+            22.261161
+          ],
+          [
+            114.234528,
+            22.261438
+          ],
+          [
+            114.234672,
+            22.261505
+          ],
+          [
+            114.234701,
+            22.261538
+          ],
+          [
+            114.234724,
+            22.261606
+          ],
+          [
+            114.235886,
+            22.261988
+          ],
+          [
+            114.235851,
+            22.262066
+          ],
+          [
+            114.235817,
+            22.262132
+          ],
+          [
+            114.236025,
+            22.262223
+          ],
+          [
+            114.236221,
+            22.26233
+          ],
+          [
+            114.236231,
+            22.262356
+          ],
+          [
+            114.236217,
+            22.262378
+          ],
+          [
+            114.236257,
+            22.262404
+          ],
+          [
+            114.236287,
+            22.262424
+          ],
+          [
+            114.236237,
+            22.26249
+          ],
+          [
+            114.236217,
+            22.26255
+          ],
+          [
+            114.236212,
+            22.262978
+          ],
+          [
+            114.236236,
+            22.263019
+          ],
+          [
+            114.236158,
+            22.263058
+          ],
+          [
+            114.23617,
+            22.263074
+          ],
+          [
+            114.236187,
+            22.263065
+          ],
+          [
+            114.236257,
+            22.263176
+          ],
+          [
+            114.236307,
+            22.263273
+          ],
+          [
+            114.2365,
+            22.263548
+          ],
+          [
+            114.236447,
+            22.263592
+          ],
+          [
+            114.236672,
+            22.263969
+          ],
+          [
+            114.236706,
+            22.263962
+          ],
+          [
+            114.236768,
+            22.264082
+          ],
+          [
+            114.236633,
+            22.264199
+          ],
+          [
+            114.236831,
+            22.264375
+          ],
+          [
+            114.236882,
+            22.264437
+          ],
+          [
+            114.236936,
+            22.264503
+          ],
+          [
+            114.236911,
+            22.264514
+          ],
+          [
+            114.236926,
+            22.264574
+          ],
+          [
+            114.236929,
+            22.264596
+          ],
+          [
+            114.237006,
+            22.264676
+          ],
+          [
+            114.23707,
+            22.26479
+          ],
+          [
+            114.237122,
+            22.26489
+          ]
+        ]
+      }
+    },
+    "developer": "新鸿基地产",
+    "completion_date": "现楼发售 (即买即住)",
+    "sales_control_summary": [
+      {
+        "layout": "4 房",
+        "unsold_count": 1,
+        "on_sale_count": 1,
+        "sqft_range": "4076 呎",
+        "price_range": "招标"
+      }
+    ],
+    "recent_transactions": [
+      {
+        "unit_name": "8号屋座 -楼 -室",
+        "layout": "3 房",
+        "sqft": "2895 呎",
+        "price": "1.07 亿",
+        "unit_price": "$36,891/呎",
+        "date": "2025-05-23"
+      },
+      {
+        "unit_name": "5号屋座 -楼 -室",
+        "layout": "3 房",
+        "sqft": "2760 呎",
+        "price": "1.69 亿",
+        "unit_price": "$61,159/呎",
+        "date": "2019-04-15"
+      },
+      {
+        "unit_name": "2号屋座 -楼 -室",
+        "layout": "4 房",
+        "sqft": "3233 呎",
+        "price": "1.49 亿",
+        "unit_price": "$45,939/呎",
+        "date": "2015-05-08"
+      },
+      {
+        "unit_name": "3号屋座 -楼 -室",
+        "layout": "4 房",
+        "sqft": "3179 呎",
+        "price": "1.69 亿",
+        "unit_price": "$53,254/呎",
+        "date": "2015-04-29"
+      }
+    ],
+    "address": "赤柱村道50號",
+    "main_area": "港岛南区",
+    "micro_district": "赤柱及黄麻角",
+    "micro_district_en": "Stanley",
+    "plan_id": "FEAT-S-H19",
+    "primary_school_net": "18校网",
+    "secondary_school_net": "南區校网",
+    "school_net": "18校网 / 南區校网",
+    "max_price_wan": 16929.4,
+    "has_price_data": true,
+    "building_count": 1,
+    "selling_points": "1、港岛南区赤柱村道纯正低密滨海豪宅：坐落赤柱核心静谧地段赤柱村道50号，依山面海，漫步数分钟即达赤柱正滩与美利楼滨海长廊，尽享纯正欧陆海滨度假惬意生活。\n2、信和置业精工打造稀缺纯独立洋房大宅：全盘规划低密度独栋洋房规制，户户配备超大私家庭院花园、独立私人车库与景观露台，尺度宽绰大气，尽享高私密隐贵天地。\n3、南区传统涉外富豪圈层与顶级国际学校：紧邻香港国际学校（HKIS）及圣士提反书院，周边汇聚外资高管、使领馆外籍精英与两地隐形富豪，极具长期稀缺收藏价值。",
+    "tower_count": 1,
+    "tower_names": [
+      "独立屋销控表"
+    ],
+    "property_type": "ready",
+    "property_type_desc": "现房 (现楼发售)",
+    "marketing_url": "https://drive.google.com/drive/folders/1RwHdEb3TwziHvkfsQyuLHwOUOuRkNdtt",
+    "has_marketing_materials": false,
+    "property_positioning": "🏡 自住型产品",
+    "core_pros": "★ 港岛南区赤柱村道纯正低密滨海豪宅\n🏡【社区】顶级纯独立洋房聚落，享私家花园泳池与至高隐逸私密\n🛍️【商业】邻近/周边1.5km聚合赤柱广场等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
+    "quantified_cons": "🚇【交通】地处低密私密地脉无就近步行地铁站，依赖接驳小巴或自驾\n🎓【校网】非传统四大名校网（所属18校网，升学建议搭配优质私立或国际学校）",
+    "commute_guidance": "🚘 车程约 6-8分 直达柴湾站\n港铁 12站达中环 | 🚅 高铁 13站\n✈️ 机场约 40分 | 🚘 深圳湾口岸 38分*",
+    "is_sold_out": false,
+    "comparison_commute": {
+      "line1": "🚘 车程约 6-8分 直达柴湾站",
+      "line2": "港铁 12站达中环 | 🚅 高铁 13站",
+      "line3": "✈️ 机场约 40分 | 🚘 深圳湾口岸 38分*"
+    },
+    "community_type": "C",
+    "community_type_name": "纯独立洋房聚落",
+    "is_community": true,
+    "parent_community": "50 Stanley Village Road",
+    "volume_format": "villa",
+    "is_suspended": false,
+    "stats": {
+      "total": 12,
+      "sold": 11,
+      "sale": 1,
+      "priced": 0,
+      "stopped": 0,
+      "pending": 0,
+      "sold_rate": 91.7
+    },
+    "stopped_units": 0,
+    "is_tender_project": true,
     "hkp_rank": 299
   },
   {
@@ -62887,22 +64987,22 @@
       "total": 139,
       "sold": 107,
       "sale": 26,
-      "priced": 0,
+      "priced": 6,
       "stopped": 0,
-      "pending": 6,
+      "pending": 0,
       "sold_rate": 77.0
     },
     "stopped_units": 0,
     "is_sold_out": false,
     "price_tier": "",
     "total_units": 139,
-    "sale_units": 26,
+    "sale_units": 32,
     "sold_units": 107,
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$429万+)",
-    "min_price_wan": 429.0,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$429.19万+)",
+    "min_price_wan": 429.19,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -62913,48 +65013,56 @@
       {
         "layout": "开放式",
         "unsold_count": 2,
-        "on_sale_count": 1,
+        "on_sale_count": 2,
         "sqft_range": "192 - 205 呎",
         "price_range": "招标"
       },
       {
         "layout": "1 房",
         "unsold_count": 17,
-        "on_sale_count": 14,
+        "on_sale_count": 17,
         "sqft_range": "248 - 347 呎",
         "price_range": "招标"
       },
       {
         "layout": "2 房",
         "unsold_count": 3,
-        "on_sale_count": 2,
+        "on_sale_count": 3,
         "sqft_range": "357 呎",
         "price_range": "招标"
       },
       {
         "layout": "3 房",
         "unsold_count": 10,
-        "on_sale_count": 9,
+        "on_sale_count": 10,
         "sqft_range": "487 呎",
         "price_range": "招标"
       }
     ],
     "recent_transactions": [
       {
-        "unit_name": "太子壹号座 21楼 F室",
+        "unit_name": "太子壹号座 28楼 F室",
         "layout": "开放式",
         "sqft": "205 呎",
-        "price": "436.1 万",
-        "unit_price": "$21,273/呎",
-        "date": "2026-12-21"
+        "price": "467.6 万",
+        "unit_price": "$22,810/呎",
+        "date": "2026-12-22"
       },
       {
-        "unit_name": "太子壹号座 9楼 G室",
+        "unit_name": "太子壹号座 27楼 F室",
         "layout": "开放式",
-        "sqft": "215 呎",
-        "price": "429.2 万",
-        "unit_price": "$19,962/呎",
-        "date": "2026-12-21"
+        "sqft": "205 呎",
+        "price": "466.6 万",
+        "unit_price": "$22,761/呎",
+        "date": "2026-12-22"
+      },
+      {
+        "unit_name": "太子壹号座 10楼 E室",
+        "layout": "1 房",
+        "sqft": "265 呎",
+        "price": "535.9 万",
+        "unit_price": "$20,223/呎",
+        "date": "2026-12-22"
       },
       {
         "unit_name": "太子壹号座 12楼 E室",
@@ -62965,12 +65073,12 @@
         "date": "2026-12-21"
       },
       {
-        "unit_name": "太子壹号座 11楼 A室",
-        "layout": "1 房",
-        "sqft": "347 呎",
-        "price": "700 万",
-        "unit_price": "$20,173/呎",
-        "date": "2026-12-21"
+        "unit_name": "太子壹号座 22楼 E室",
+        "layout": "2 房",
+        "sqft": "357 呎",
+        "price": "784.2 万",
+        "unit_price": "$21,966/呎",
+        "date": "2026-12-22"
       },
       {
         "unit_name": "太子壹号座 16楼 E室",
@@ -62979,14 +65087,6 @@
         "price": "749.1 万",
         "unit_price": "$20,983/呎",
         "date": "2026-12-15"
-      },
-      {
-        "unit_name": "太子壹号座 26楼 E室",
-        "layout": "2 房",
-        "sqft": "357 呎",
-        "price": "808 万",
-        "unit_price": "$22,633/呎",
-        "date": "2026-12-13"
       },
       {
         "unit_name": "太子壹号座 16楼 D室",
@@ -63620,8 +65720,8 @@
     "stats": {
       "total": 98,
       "sold": 76,
-      "sale": 6,
-      "priced": 1,
+      "sale": 7,
+      "priced": 0,
       "stopped": 14,
       "pending": 1,
       "sold_rate": 77.6
@@ -66014,774 +68114,6 @@
     "hkp_rank": 999999
   },
   {
-    "name": "耀爵台",
-    "region": "九龙",
-    "district": "何文田",
-    "lat": 22.326895,
-    "lng": 114.180597,
-    "sell_status": "on_sale",
-    "sell_status_cn": "出售中",
-    "is_coming_soon": false,
-    "price_tier": "",
-    "total_units": 14,
-    "sale_units": 3,
-    "sold_units": 11,
-    "priced_units": 3,
-    "pending_units": 0,
-    "basic_price_desc": "",
-    "excel_min_price_desc": "$2949.07万 - $3203.55万",
-    "min_price_wan": 2949.07,
-    "sqft_price_desc": "",
-    "main_layout": "",
-    "reason": "",
-    "mainland_selling_points": "1、何文田加多利山老牌名门贵胄地脉：坐落伯爵街2A号纯住宅静谧地段，紧邻传统豪宅加多利山板块，闹中取静，汇聚城中显赫望族与高阶圈层。\n2、一梯一伙纯大户型尊享极致私密空间：全盘专为高净值大家族打造，一层一伙专属电梯大堂，空间开间阔绰通透，配备国际一线高定精装，尊享名门私邸气度。\n3、顶尖34名校网加持与双铁立体通勤：划入全港顶尖拔尖率的九龙34名校网，步行数分钟即达旺角东及太子站，兼备名校教育护城河与速达港岛核心区的极速通勤。",
-    "nearest_mtr": {
-      "nearest_mtr_id": "mtr_sung_wong_toi",
-      "nearest_mtr_name": "宋皇臺站 (屯馬綫)",
-      "nearest_mtr_cn": "宋皇臺",
-      "nearest_mtr_en": "Sung Wong Toi",
-      "nearest_mtr_lines": "屯馬綫",
-      "nearest_mtr_lat": 22.3261,
-      "nearest_mtr_lng": 114.1894,
-      "dist_straight_m": 910,
-      "dist_walk_m": 1122,
-      "walk_time_min": 15.0,
-      "route_geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            114.180591,
-            22.327004
-          ],
-          [
-            114.181817,
-            22.327058
-          ],
-          [
-            114.181811,
-            22.327111
-          ],
-          [
-            114.181917,
-            22.327116
-          ],
-          [
-            114.182032,
-            22.327121
-          ],
-          [
-            114.182757,
-            22.327154
-          ],
-          [
-            114.183055,
-            22.327166
-          ],
-          [
-            114.183107,
-            22.327168
-          ],
-          [
-            114.183353,
-            22.327179
-          ],
-          [
-            114.183566,
-            22.327188
-          ],
-          [
-            114.183711,
-            22.327195
-          ],
-          [
-            114.183768,
-            22.327197
-          ],
-          [
-            114.183889,
-            22.32722
-          ],
-          [
-            114.183928,
-            22.327223
-          ],
-          [
-            114.184049,
-            22.327228
-          ],
-          [
-            114.184139,
-            22.327231
-          ],
-          [
-            114.184661,
-            22.327246
-          ],
-          [
-            114.18533,
-            22.327266
-          ],
-          [
-            114.18536,
-            22.327267
-          ],
-          [
-            114.185363,
-            22.32723
-          ],
-          [
-            114.185389,
-            22.32712
-          ],
-          [
-            114.185398,
-            22.327078
-          ],
-          [
-            114.185411,
-            22.327015
-          ],
-          [
-            114.185379,
-            22.327009
-          ],
-          [
-            114.18539,
-            22.32696
-          ],
-          [
-            114.185392,
-            22.326948
-          ],
-          [
-            114.185407,
-            22.32688
-          ],
-          [
-            114.185457,
-            22.326892
-          ],
-          [
-            114.186232,
-            22.327029
-          ],
-          [
-            114.186275,
-            22.327036
-          ],
-          [
-            114.186396,
-            22.326444
-          ],
-          [
-            114.186415,
-            22.326366
-          ],
-          [
-            114.186441,
-            22.326291
-          ],
-          [
-            114.186473,
-            22.326217
-          ],
-          [
-            114.186511,
-            22.326145
-          ],
-          [
-            114.186554,
-            22.326077
-          ],
-          [
-            114.186769,
-            22.325766
-          ],
-          [
-            114.186812,
-            22.325704
-          ],
-          [
-            114.186921,
-            22.325767
-          ],
-          [
-            114.186982,
-            22.325674
-          ],
-          [
-            114.187014,
-            22.325626
-          ],
-          [
-            114.187023,
-            22.325612
-          ],
-          [
-            114.187034,
-            22.325619
-          ],
-          [
-            114.187055,
-            22.325634
-          ],
-          [
-            114.18823,
-            22.326333
-          ],
-          [
-            114.188599,
-            22.326175
-          ],
-          [
-            114.188865,
-            22.326061
-          ],
-          [
-            114.18927,
-            22.325887
-          ],
-          [
-            114.189273,
-            22.325893
-          ],
-          [
-            114.189323,
-            22.326055
-          ],
-          [
-            114.189355,
-            22.326119
-          ]
-        ]
-      }
-    },
-    "developer": "光大控股 / 柏汇国际",
-    "completion_date": "现楼发售 (即买即住)",
-    "sales_control_summary": [
-      {
-        "layout": "3 房",
-        "unsold_count": 3,
-        "on_sale_count": 3,
-        "sqft_range": "982 呎",
-        "price_range": "2949.1 万 - 3203.6 万"
-      }
-    ],
-    "recent_transactions": [
-      {
-        "unit_name": "耀爵台座 15楼 -室",
-        "layout": "3 房",
-        "sqft": "982 呎",
-        "price": "2050 万",
-        "unit_price": "$20,876/呎",
-        "date": "2022-05-18"
-      },
-      {
-        "unit_name": "耀爵台座 9楼 -室",
-        "layout": "3 房",
-        "sqft": "982 呎",
-        "price": "1928 万",
-        "unit_price": "$19,633/呎",
-        "date": "2021-10-07"
-      },
-      {
-        "unit_name": "耀爵台座 21&22楼 -室",
-        "layout": "4 房",
-        "sqft": "1986 呎",
-        "price": "6550 万",
-        "unit_price": "$32,981/呎",
-        "date": "2018-08-28"
-      }
-    ],
-    "address": "伯爵街2A號",
-    "main_area": "九龙中（九龙城/何文田）",
-    "micro_district": "何文田及加多利山",
-    "micro_district_en": "Ho Man Tin & Kadoorie Hill",
-    "plan_id": "OZP-S-K7-24",
-    "primary_school_net": "34校网",
-    "secondary_school_net": "九龙城区校网",
-    "school_net": "34校网 / 九龙城区校网",
-    "max_price_wan": 3203.55,
-    "has_price_data": true,
-    "building_count": 1,
-    "selling_points": "1、何文田加多利山老牌名门贵胄地脉：坐落伯爵街2A号纯住宅静谧地段，紧邻传统豪宅加多利山板块，闹中取静，汇聚城中显赫望族与高阶圈层。\n2、一梯一伙纯大户型尊享极致私密空间：全盘专为高净值大家族打造，一层一伙专属电梯大堂，空间开间阔绰通透，配备国际一线高定精装，尊享名门私邸气度。\n3、顶尖34名校网加持与双铁立体通勤：划入全港顶尖拔尖率的九龙34名校网，步行数分钟即达旺角东及太子站，兼备名校教育护城河与速达港岛核心区的极速通勤。",
-    "tower_count": 1,
-    "tower_names": [
-      "耀爵台"
-    ],
-    "property_type": "ready",
-    "property_type_desc": "现房 (现楼发售)",
-    "marketing_url": "https://drive.google.com/drive/folders/1QVASef4NgiRPOja90MKZRd_mT2ECEd2E",
-    "has_marketing_materials": false,
-    "property_positioning": "💷 投资型产品",
-    "core_pros": "★ 何文田加多利山老牌名门贵胄地脉\n🎓【名校】全港顶尖 34 名校网，享传统公立名校优质升学梯队\n🛍️【商业】邻近/周边1.5km聚合爱民广场等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
-    "quantified_cons": "🏢【社区】属单幢精致物业，公用绿化及大型会所相对小巧\n🚇【交通】步行至最近港铁土瓜灣站超12分钟，建议接驳小巴至地铁",
-    "commute_guidance": "🚌 专线小巴约 3-5分 直达宋皇臺站\n港铁 3站达金钟/中环 | 🚅 高铁 2站\n✈️ 机场约 28分 | 🚘 皇岗口岸 28分*",
-    "is_sold_out": false,
-    "comparison_commute": {
-      "line1": "🚌 专线小巴约 3-5分 直达宋皇臺站",
-      "line2": "港铁 3站达金钟/中环 | 🚅 高铁 2站",
-      "line3": "✈️ 机场约 28分 | 🚘 皇岗口岸 28分*"
-    },
-    "community_type": "E",
-    "community_type_name": "市区单幢精致物业",
-    "is_community": false,
-    "parent_community": "耀爵台",
-    "volume_format": "single",
-    "is_suspended": false,
-    "stats": {
-      "total": 14,
-      "sold": 11,
-      "sale": 0,
-      "priced": 3,
-      "stopped": 0,
-      "pending": 0,
-      "sold_rate": 78.6
-    },
-    "stopped_units": 0,
-    "is_tender_project": false,
-    "hkp_rank": 999999
-  },
-  {
-    "name": "蓝塘道23-39号",
-    "region": "港岛",
-    "district": "跑马地",
-    "lat": 22.268709,
-    "lng": 114.187429,
-    "sell_status": "on_sale",
-    "sell_status_cn": "出售中",
-    "is_coming_soon": false,
-    "price_tier": "",
-    "total_units": 18,
-    "sale_units": 3,
-    "sold_units": 15,
-    "priced_units": 0,
-    "pending_units": 2,
-    "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$3.4亿+)",
-    "min_price_wan": 33980.0,
-    "sqft_price_desc": "",
-    "main_layout": "",
-    "reason": "",
-    "mainland_selling_points": "1、跑马地蓝塘道半山珍罕大型洋房群：恒隆地产倾力打造，坐落港岛传统老牌名流核心区跑马地半山，全盘仅规划18幢联排半独立豪华大宅，是跑马地数十年来罕见洋房力作。\n2、大尺度空间格局与私家花园独立车库：每幢大宅实用面积逾4,500平方呎，楼高三层，户户配备私人专属室内升降机、私家绿意花园及双停车位车库，营造极致尊贵豪居体验。\n3、跑马地名流生活圈与12名校网加持：坐拥港岛名校林立的12校网，邻近跑马地马场及铜锣湾核心商圈，闹中取静，出入皆名门雅士，具备无可比拟的世代传世收藏价值。",
-    "nearest_mtr": {
-      "nearest_mtr_id": "mtr_causeway_bay",
-      "nearest_mtr_name": "銅鑼灣站 (港島綫)",
-      "nearest_mtr_cn": "銅鑼灣",
-      "nearest_mtr_en": "Causeway Bay",
-      "nearest_mtr_lines": "港島綫",
-      "nearest_mtr_lat": 22.2802,
-      "nearest_mtr_lng": 114.184,
-      "dist_straight_m": 1326,
-      "dist_walk_m": 1824,
-      "walk_time_min": 21.9,
-      "route_geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            114.187526,
-            22.268784
-          ],
-          [
-            114.18794,
-            22.268323
-          ],
-          [
-            114.187938,
-            22.268264
-          ],
-          [
-            114.187902,
-            22.26823
-          ],
-          [
-            114.187766,
-            22.268202
-          ],
-          [
-            114.187684,
-            22.268164
-          ],
-          [
-            114.187595,
-            22.268305
-          ],
-          [
-            114.187525,
-            22.268386
-          ],
-          [
-            114.186735,
-            22.269256
-          ],
-          [
-            114.186594,
-            22.269392
-          ],
-          [
-            114.186367,
-            22.269557
-          ],
-          [
-            114.186191,
-            22.269657
-          ],
-          [
-            114.185762,
-            22.269854
-          ],
-          [
-            114.185716,
-            22.269895
-          ],
-          [
-            114.185702,
-            22.269926
-          ],
-          [
-            114.185709,
-            22.270004
-          ],
-          [
-            114.185729,
-            22.270063
-          ],
-          [
-            114.185735,
-            22.270156
-          ],
-          [
-            114.185732,
-            22.270181
-          ],
-          [
-            114.185338,
-            22.271328
-          ],
-          [
-            114.185206,
-            22.272042
-          ],
-          [
-            114.184345,
-            22.27387
-          ],
-          [
-            114.184657,
-            22.273981
-          ],
-          [
-            114.184776,
-            22.274072
-          ],
-          [
-            114.184852,
-            22.274151
-          ],
-          [
-            114.184892,
-            22.274219
-          ],
-          [
-            114.185024,
-            22.274497
-          ],
-          [
-            114.185052,
-            22.274484
-          ],
-          [
-            114.185078,
-            22.274506
-          ],
-          [
-            114.185118,
-            22.274538
-          ],
-          [
-            114.185305,
-            22.275301
-          ],
-          [
-            114.185271,
-            22.275308
-          ],
-          [
-            114.185237,
-            22.275315
-          ],
-          [
-            114.185342,
-            22.275823
-          ],
-          [
-            114.185358,
-            22.276245
-          ],
-          [
-            114.185355,
-            22.276355
-          ],
-          [
-            114.185407,
-            22.276356
-          ],
-          [
-            114.18546,
-            22.276358
-          ],
-          [
-            114.18534,
-            22.27679
-          ],
-          [
-            114.185382,
-            22.277042
-          ],
-          [
-            114.185449,
-            22.27707
-          ],
-          [
-            114.185417,
-            22.277165
-          ],
-          [
-            114.185391,
-            22.27724
-          ],
-          [
-            114.185447,
-            22.277262
-          ],
-          [
-            114.185636,
-            22.277442
-          ],
-          [
-            114.185667,
-            22.277468
-          ],
-          [
-            114.185701,
-            22.277494
-          ],
-          [
-            114.185953,
-            22.277764
-          ],
-          [
-            114.185913,
-            22.277874
-          ],
-          [
-            114.186002,
-            22.27788
-          ],
-          [
-            114.18603,
-            22.277904
-          ],
-          [
-            114.186021,
-            22.277933
-          ],
-          [
-            114.186013,
-            22.277987
-          ],
-          [
-            114.186053,
-            22.278969
-          ],
-          [
-            114.186013,
-            22.278984
-          ],
-          [
-            114.186016,
-            22.279025
-          ],
-          [
-            114.186018,
-            22.279058
-          ],
-          [
-            114.186019,
-            22.279078
-          ],
-          [
-            114.185688,
-            22.279285
-          ],
-          [
-            114.185233,
-            22.279569
-          ],
-          [
-            114.184528,
-            22.280009
-          ],
-          [
-            114.184524,
-            22.280027
-          ],
-          [
-            114.184585,
-            22.280033
-          ],
-          [
-            114.184592,
-            22.280057
-          ],
-          [
-            114.184609,
-            22.280078
-          ],
-          [
-            114.184628,
-            22.280104
-          ],
-          [
-            114.184636,
-            22.280114
-          ],
-          [
-            114.18455,
-            22.280123
-          ],
-          [
-            114.184592,
-            22.280178
-          ],
-          [
-            114.184598,
-            22.280186
-          ],
-          [
-            114.184001,
-            22.280173
-          ]
-        ]
-      }
-    },
-    "developer": "恒隆地产",
-    "completion_date": "现楼发售 (即买即住)",
-    "sales_control_summary": [
-      {
-        "layout": "1 房",
-        "unsold_count": 1,
-        "on_sale_count": 1,
-        "sqft_range": "4571 呎",
-        "price_range": "招标"
-      },
-      {
-        "layout": "2 房",
-        "unsold_count": 1,
-        "on_sale_count": 1,
-        "sqft_range": "4571 呎",
-        "price_range": "招标"
-      },
-      {
-        "layout": "3 房",
-        "unsold_count": 1,
-        "on_sale_count": 1,
-        "sqft_range": "4599 呎",
-        "price_range": "招标"
-      }
-    ],
-    "recent_transactions": [
-      {
-        "unit_name": "A号屋 (蓝塘道31号)座 -楼 -室",
-        "layout": "1 房",
-        "sqft": "4571 呎",
-        "price": "4.47 亿",
-        "unit_price": "$97,832/呎",
-        "date": "2026-01-01"
-      },
-      {
-        "unit_name": "B号屋 (蓝塘道31号)座 -楼 -室",
-        "layout": "1 房",
-        "sqft": "4599 呎",
-        "price": "4.47 亿",
-        "unit_price": "$97,237/呎",
-        "date": "2026-01-01"
-      },
-      {
-        "unit_name": "B号屋 (蓝塘道39号)座 -楼 -室",
-        "layout": "3 房",
-        "sqft": "4599 呎",
-        "price": "3.40 亿",
-        "unit_price": "$73,886/呎",
-        "date": "2021-07-26"
-      },
-      {
-        "unit_name": "A号屋 (蓝塘道33号)座 -楼 -室",
-        "layout": "4 房",
-        "sqft": "4571 呎",
-        "price": "2.28 亿",
-        "unit_price": "$49,853/呎",
-        "date": "2025-12-22"
-      },
-      {
-        "unit_name": "B号屋 (蓝塘道29号)座 -楼 -室",
-        "layout": "4 房",
-        "sqft": "4599 呎",
-        "price": "2.50 亿",
-        "unit_price": "$54,360/呎",
-        "date": "2024-06-05"
-      }
-    ],
-    "address": "藍塘道23-39號",
-    "main_area": "港岛湾仔及东半山",
-    "micro_district": "跑马地及黄泥涌",
-    "micro_district_en": "Happy Valley & Wong Nai Chung",
-    "plan_id": "FEAT-S-H7",
-    "primary_school_net": "12校网",
-    "secondary_school_net": "灣仔校网",
-    "school_net": "12校网 / 灣仔校网",
-    "max_price_wan": 44719.2,
-    "has_price_data": true,
-    "building_count": 1,
-    "selling_points": "1、跑马地蓝塘道半山珍罕大型洋房群：恒隆地产倾力打造，坐落港岛传统老牌名流核心区跑马地半山，全盘仅规划18幢联排半独立豪华大宅，是跑马地数十年来罕见洋房力作。\n2、大尺度空间格局与私家花园独立车库：每幢大宅实用面积逾4,500平方呎，楼高三层，户户配备私人专属室内升降机、私家绿意花园及双停车位车库，营造极致尊贵豪居体验。\n3、跑马地名流生活圈与12名校网加持：坐拥港岛名校林立的12校网，邻近跑马地马场及铜锣湾核心商圈，闹中取静，出入皆名门雅士，具备无可比拟的世代传世收藏价值。",
-    "tower_count": 1,
-    "tower_names": [
-      "独立屋销控表"
-    ],
-    "property_type": "ready",
-    "property_type_desc": "现房 (现楼发售)",
-    "marketing_url": "https://drive.google.com/drive/folders/19K9pMHeJSGFHPYL4NEqMdgqozsvTSaG2",
-    "has_marketing_materials": false,
-    "property_positioning": "🏡 自住型产品",
-    "core_pros": "★ 跑马地蓝塘道半山珍罕大型洋房群\n🏡【社区】顶级纯独立洋房聚落，享私家花园泳池与至高隐逸私密\n🎓【名校】全港顶尖 12 名校网，享传统公立名校优质升学梯队\n🛍️【商业】邻近/周边1.5km聚合利园等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
-    "quantified_cons": "🚇【交通】步行至最近港铁銅鑼灣站超12分钟，建议接驳小巴至地铁",
-    "commute_guidance": "🚘 车程约 6-8分 直达铜锣湾站\n港铁 2站达金钟 | 🚅 高铁 4站\n✈️ 机场约 30分 | 🚘 皇岗口岸 35分*",
-    "is_sold_out": false,
-    "comparison_commute": {
-      "line1": "🚘 车程约 6-8分 直达铜锣湾站",
-      "line2": "港铁 2站达金钟 | 🚅 高铁 4站",
-      "line3": "✈️ 机场约 30分 | 🚘 皇岗口岸 35分*"
-    },
-    "community_type": "C",
-    "community_type_name": "纯独立洋房聚落",
-    "is_community": true,
-    "parent_community": "蓝塘道23-39号",
-    "volume_format": "villa",
-    "is_suspended": false,
-    "stats": {
-      "total": 18,
-      "sold": 15,
-      "sale": 3,
-      "priced": 0,
-      "stopped": 0,
-      "pending": 0,
-      "sold_rate": 83.3
-    },
-    "stopped_units": 0,
-    "is_tender_project": true,
-    "hkp_rank": 999999
-  },
-  {
     "name": "柏汇",
     "district": "筲箕湾",
     "area": "港岛",
@@ -68511,6 +69843,335 @@
     "address": "環角道7-11號"
   },
   {
+    "name": "耀爵台",
+    "region": "九龙",
+    "district": "何文田",
+    "lat": 22.326895,
+    "lng": 114.180597,
+    "sell_status": "on_sale",
+    "sell_status_cn": "出售中",
+    "is_coming_soon": false,
+    "price_tier": "",
+    "total_units": 14,
+    "sale_units": 2,
+    "sold_units": 12,
+    "priced_units": 3,
+    "pending_units": 0,
+    "basic_price_desc": "",
+    "excel_min_price_desc": "$3147.05万 - $3203.55万",
+    "min_price_wan": 3147.05,
+    "sqft_price_desc": "",
+    "main_layout": "",
+    "reason": "",
+    "mainland_selling_points": "1、何文田加多利山老牌名门贵胄地脉：坐落伯爵街2A号纯住宅静谧地段，紧邻传统豪宅加多利山板块，闹中取静，汇聚城中显赫望族与高阶圈层。\n2、一梯一伙纯大户型尊享极致私密空间：全盘专为高净值大家族打造，一层一伙专属电梯大堂，空间开间阔绰通透，配备国际一线高定精装，尊享名门私邸气度。\n3、顶尖34名校网加持与双铁立体通勤：划入全港顶尖拔尖率的九龙34名校网，步行数分钟即达旺角东及太子站，兼备名校教育护城河与速达港岛核心区的极速通勤。",
+    "nearest_mtr": {
+      "nearest_mtr_id": "mtr_sung_wong_toi",
+      "nearest_mtr_name": "宋皇臺站 (屯馬綫)",
+      "nearest_mtr_cn": "宋皇臺",
+      "nearest_mtr_en": "Sung Wong Toi",
+      "nearest_mtr_lines": "屯馬綫",
+      "nearest_mtr_lat": 22.3261,
+      "nearest_mtr_lng": 114.1894,
+      "dist_straight_m": 910,
+      "dist_walk_m": 1122,
+      "walk_time_min": 15.0,
+      "route_geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.180591,
+            22.327004
+          ],
+          [
+            114.181817,
+            22.327058
+          ],
+          [
+            114.181811,
+            22.327111
+          ],
+          [
+            114.181917,
+            22.327116
+          ],
+          [
+            114.182032,
+            22.327121
+          ],
+          [
+            114.182757,
+            22.327154
+          ],
+          [
+            114.183055,
+            22.327166
+          ],
+          [
+            114.183107,
+            22.327168
+          ],
+          [
+            114.183353,
+            22.327179
+          ],
+          [
+            114.183566,
+            22.327188
+          ],
+          [
+            114.183711,
+            22.327195
+          ],
+          [
+            114.183768,
+            22.327197
+          ],
+          [
+            114.183889,
+            22.32722
+          ],
+          [
+            114.183928,
+            22.327223
+          ],
+          [
+            114.184049,
+            22.327228
+          ],
+          [
+            114.184139,
+            22.327231
+          ],
+          [
+            114.184661,
+            22.327246
+          ],
+          [
+            114.18533,
+            22.327266
+          ],
+          [
+            114.18536,
+            22.327267
+          ],
+          [
+            114.185363,
+            22.32723
+          ],
+          [
+            114.185389,
+            22.32712
+          ],
+          [
+            114.185398,
+            22.327078
+          ],
+          [
+            114.185411,
+            22.327015
+          ],
+          [
+            114.185379,
+            22.327009
+          ],
+          [
+            114.18539,
+            22.32696
+          ],
+          [
+            114.185392,
+            22.326948
+          ],
+          [
+            114.185407,
+            22.32688
+          ],
+          [
+            114.185457,
+            22.326892
+          ],
+          [
+            114.186232,
+            22.327029
+          ],
+          [
+            114.186275,
+            22.327036
+          ],
+          [
+            114.186396,
+            22.326444
+          ],
+          [
+            114.186415,
+            22.326366
+          ],
+          [
+            114.186441,
+            22.326291
+          ],
+          [
+            114.186473,
+            22.326217
+          ],
+          [
+            114.186511,
+            22.326145
+          ],
+          [
+            114.186554,
+            22.326077
+          ],
+          [
+            114.186769,
+            22.325766
+          ],
+          [
+            114.186812,
+            22.325704
+          ],
+          [
+            114.186921,
+            22.325767
+          ],
+          [
+            114.186982,
+            22.325674
+          ],
+          [
+            114.187014,
+            22.325626
+          ],
+          [
+            114.187023,
+            22.325612
+          ],
+          [
+            114.187034,
+            22.325619
+          ],
+          [
+            114.187055,
+            22.325634
+          ],
+          [
+            114.18823,
+            22.326333
+          ],
+          [
+            114.188599,
+            22.326175
+          ],
+          [
+            114.188865,
+            22.326061
+          ],
+          [
+            114.18927,
+            22.325887
+          ],
+          [
+            114.189273,
+            22.325893
+          ],
+          [
+            114.189323,
+            22.326055
+          ],
+          [
+            114.189355,
+            22.326119
+          ]
+        ]
+      }
+    },
+    "developer": "光大控股 / 柏汇国际",
+    "completion_date": "现楼发售 (即买即住)",
+    "sales_control_summary": [
+      {
+        "layout": "3 房",
+        "unsold_count": 2,
+        "on_sale_count": 2,
+        "sqft_range": "982 呎",
+        "price_range": "3147.1 万 - 3203.6 万"
+      }
+    ],
+    "recent_transactions": [
+      {
+        "unit_name": "耀爵台座 11楼 -室",
+        "layout": "3 房",
+        "sqft": "982 呎",
+        "price": "1700 万",
+        "unit_price": "$17,312/呎",
+        "date": "2026-12-21"
+      },
+      {
+        "unit_name": "耀爵台座 15楼 -室",
+        "layout": "3 房",
+        "sqft": "982 呎",
+        "price": "2050 万",
+        "unit_price": "$20,876/呎",
+        "date": "2022-05-18"
+      },
+      {
+        "unit_name": "耀爵台座 21&22楼 -室",
+        "layout": "4 房",
+        "sqft": "1986 呎",
+        "price": "6550 万",
+        "unit_price": "$32,981/呎",
+        "date": "2018-08-28"
+      }
+    ],
+    "address": "伯爵街2A號",
+    "main_area": "九龙中（九龙城/何文田）",
+    "micro_district": "何文田及加多利山",
+    "micro_district_en": "Ho Man Tin & Kadoorie Hill",
+    "plan_id": "OZP-S-K7-24",
+    "primary_school_net": "34校网",
+    "secondary_school_net": "九龙城区校网",
+    "school_net": "34校网 / 九龙城区校网",
+    "max_price_wan": 3203.55,
+    "has_price_data": true,
+    "building_count": 1,
+    "selling_points": "1、何文田加多利山老牌名门贵胄地脉：坐落伯爵街2A号纯住宅静谧地段，紧邻传统豪宅加多利山板块，闹中取静，汇聚城中显赫望族与高阶圈层。\n2、一梯一伙纯大户型尊享极致私密空间：全盘专为高净值大家族打造，一层一伙专属电梯大堂，空间开间阔绰通透，配备国际一线高定精装，尊享名门私邸气度。\n3、顶尖34名校网加持与双铁立体通勤：划入全港顶尖拔尖率的九龙34名校网，步行数分钟即达旺角东及太子站，兼备名校教育护城河与速达港岛核心区的极速通勤。",
+    "tower_count": 1,
+    "tower_names": [
+      "耀爵台"
+    ],
+    "property_type": "ready",
+    "property_type_desc": "现房 (现楼发售)",
+    "marketing_url": "https://drive.google.com/drive/folders/1QVASef4NgiRPOja90MKZRd_mT2ECEd2E",
+    "has_marketing_materials": false,
+    "property_positioning": "💷 投资型产品",
+    "core_pros": "★ 何文田加多利山老牌名门贵胄地脉\n🎓【名校】全港顶尖 34 名校网，享传统公立名校优质升学梯队\n🛍️【商业】邻近/周边1.5km聚合爱民广场等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
+    "quantified_cons": "🏢【社区】属单幢精致物业，公用绿化及大型会所相对小巧\n🚇【交通】步行至最近港铁土瓜灣站超12分钟，建议接驳小巴至地铁",
+    "commute_guidance": "🚌 专线小巴约 3-5分 直达宋皇臺站\n港铁 3站达金钟/中环 | 🚅 高铁 2站\n✈️ 机场约 28分 | 🚘 皇岗口岸 28分*",
+    "is_sold_out": false,
+    "comparison_commute": {
+      "line1": "🚌 专线小巴约 3-5分 直达宋皇臺站",
+      "line2": "港铁 3站达金钟/中环 | 🚅 高铁 2站",
+      "line3": "✈️ 机场约 28分 | 🚘 皇岗口岸 28分*"
+    },
+    "community_type": "E",
+    "community_type_name": "市区单幢精致物业",
+    "is_community": false,
+    "parent_community": "耀爵台",
+    "volume_format": "single",
+    "is_suspended": false,
+    "stats": {
+      "total": 14,
+      "sold": 12,
+      "sale": 0,
+      "priced": 2,
+      "stopped": 0,
+      "pending": 0,
+      "sold_rate": 85.7
+    },
+    "stopped_units": 0,
+    "is_tender_project": false,
+    "hkp_rank": 999999
+  },
+  {
     "name": "339 Tai Hang Road",
     "region": "港岛",
     "district": "跑马地",
@@ -69490,1667 +71151,6 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 999999
-  },
-  {
-    "name": "50 Stanley Village Road",
-    "region": "港岛",
-    "district": "赤柱",
-    "lat": 22.221185,
-    "lng": 114.211475,
-    "sell_status": "on_sale",
-    "sell_status_cn": "出售中",
-    "is_coming_soon": false,
-    "price_tier": "",
-    "total_units": 12,
-    "sale_units": 1,
-    "sold_units": 11,
-    "priced_units": 0,
-    "pending_units": 0,
-    "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$1.49亿+)",
-    "min_price_wan": 14852.0,
-    "sqft_price_desc": "",
-    "main_layout": "",
-    "reason": "",
-    "mainland_selling_points": "1、港岛南区赤柱村道纯正低密滨海豪宅：坐落赤柱核心静谧地段赤柱村道50号，依山面海，漫步数分钟即达赤柱正滩与美利楼滨海长廊，尽享纯正欧陆海滨度假惬意生活。\n2、信和置业精工打造稀缺纯独立洋房大宅：全盘规划低密度独栋洋房规制，户户配备超大私家庭院花园、独立私人车库与景观露台，尺度宽绰大气，尽享高私密隐贵天地。\n3、南区传统涉外富豪圈层与顶级国际学校：紧邻香港国际学校（HKIS）及圣士提反书院，周边汇聚外资高管、使领馆外籍精英与两地隐形富豪，极具长期稀缺收藏价值。",
-    "nearest_mtr": {
-      "nearest_mtr_id": "mtr_ocean_park",
-      "nearest_mtr_name": "柴灣站 (港島綫)",
-      "nearest_mtr_cn": "柴灣",
-      "nearest_mtr_en": "Chai Wan",
-      "nearest_mtr_lines": "港島綫",
-      "nearest_mtr_lat": 22.2649,
-      "nearest_mtr_lng": 114.2371,
-      "dist_straight_m": 5530,
-      "dist_walk_m": 7824,
-      "walk_time_min": 93.9,
-      "route_geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            114.211471,
-            22.221179
-          ],
-          [
-            114.211469,
-            22.221181
-          ],
-          [
-            114.211348,
-            22.221285
-          ],
-          [
-            114.211242,
-            22.22146
-          ],
-          [
-            114.211205,
-            22.22145
-          ],
-          [
-            114.211168,
-            22.221585
-          ],
-          [
-            114.211169,
-            22.221735
-          ],
-          [
-            114.211192,
-            22.22183
-          ],
-          [
-            114.211219,
-            22.221804
-          ],
-          [
-            114.211268,
-            22.221932
-          ],
-          [
-            114.211348,
-            22.222037
-          ],
-          [
-            114.211437,
-            22.222124
-          ],
-          [
-            114.211508,
-            22.222176
-          ],
-          [
-            114.211845,
-            22.2223
-          ],
-          [
-            114.212175,
-            22.222399
-          ],
-          [
-            114.212279,
-            22.222475
-          ],
-          [
-            114.212375,
-            22.222582
-          ],
-          [
-            114.212449,
-            22.222721
-          ],
-          [
-            114.212541,
-            22.223098
-          ],
-          [
-            114.212598,
-            22.223258
-          ],
-          [
-            114.212571,
-            22.223272
-          ],
-          [
-            114.21274,
-            22.223533
-          ],
-          [
-            114.213142,
-            22.223906
-          ],
-          [
-            114.213286,
-            22.224008
-          ],
-          [
-            114.21367,
-            22.224231
-          ],
-          [
-            114.213753,
-            22.224298
-          ],
-          [
-            114.214085,
-            22.224664
-          ],
-          [
-            114.214407,
-            22.224838
-          ],
-          [
-            114.214357,
-            22.224915
-          ],
-          [
-            114.214255,
-            22.224854
-          ],
-          [
-            114.214101,
-            22.224756
-          ],
-          [
-            114.213969,
-            22.224704
-          ],
-          [
-            114.213413,
-            22.224603
-          ],
-          [
-            114.213081,
-            22.224587
-          ],
-          [
-            114.212832,
-            22.224635
-          ],
-          [
-            114.212746,
-            22.224664
-          ],
-          [
-            114.21277,
-            22.224704
-          ],
-          [
-            114.213109,
-            22.224881
-          ],
-          [
-            114.21369,
-            22.2251
-          ],
-          [
-            114.213872,
-            22.225098
-          ],
-          [
-            114.214143,
-            22.225182
-          ],
-          [
-            114.214728,
-            22.225437
-          ],
-          [
-            114.214895,
-            22.225598
-          ],
-          [
-            114.214996,
-            22.225903
-          ],
-          [
-            114.215149,
-            22.226056
-          ],
-          [
-            114.215561,
-            22.226273
-          ],
-          [
-            114.215706,
-            22.226297
-          ],
-          [
-            114.215833,
-            22.226415
-          ],
-          [
-            114.216199,
-            22.227
-          ],
-          [
-            114.216474,
-            22.227398
-          ],
-          [
-            114.216765,
-            22.227601
-          ],
-          [
-            114.216786,
-            22.227676
-          ],
-          [
-            114.216784,
-            22.227823
-          ],
-          [
-            114.216724,
-            22.228213
-          ],
-          [
-            114.216729,
-            22.228229
-          ],
-          [
-            114.216746,
-            22.228277
-          ],
-          [
-            114.216874,
-            22.228413
-          ],
-          [
-            114.216885,
-            22.228496
-          ],
-          [
-            114.216713,
-            22.229052
-          ],
-          [
-            114.21669,
-            22.229384
-          ],
-          [
-            114.216796,
-            22.230013
-          ],
-          [
-            114.216783,
-            22.230739
-          ],
-          [
-            114.216738,
-            22.230864
-          ],
-          [
-            114.216678,
-            22.23096
-          ],
-          [
-            114.216581,
-            22.231264
-          ],
-          [
-            114.216536,
-            22.231317
-          ],
-          [
-            114.216434,
-            22.231384
-          ],
-          [
-            114.216382,
-            22.231454
-          ],
-          [
-            114.216287,
-            22.231784
-          ],
-          [
-            114.216117,
-            22.232083
-          ],
-          [
-            114.216112,
-            22.232118
-          ],
-          [
-            114.216141,
-            22.232181
-          ],
-          [
-            114.215976,
-            22.232315
-          ],
-          [
-            114.216023,
-            22.232369
-          ],
-          [
-            114.216048,
-            22.232435
-          ],
-          [
-            114.216186,
-            22.232455
-          ],
-          [
-            114.216371,
-            22.232806
-          ],
-          [
-            114.216643,
-            22.232956
-          ],
-          [
-            114.216609,
-            22.232976
-          ],
-          [
-            114.216724,
-            22.233071
-          ],
-          [
-            114.216904,
-            22.23311
-          ],
-          [
-            114.216965,
-            22.233265
-          ],
-          [
-            114.217139,
-            22.233408
-          ],
-          [
-            114.21714,
-            22.2335
-          ],
-          [
-            114.217187,
-            22.233505
-          ],
-          [
-            114.21732,
-            22.233469
-          ],
-          [
-            114.217366,
-            22.233493
-          ],
-          [
-            114.21734,
-            22.233724
-          ],
-          [
-            114.217441,
-            22.233818
-          ],
-          [
-            114.217528,
-            22.233835
-          ],
-          [
-            114.217673,
-            22.233986
-          ],
-          [
-            114.217819,
-            22.233935
-          ],
-          [
-            114.218109,
-            22.233921
-          ],
-          [
-            114.218183,
-            22.234031
-          ],
-          [
-            114.218282,
-            22.234074
-          ],
-          [
-            114.218275,
-            22.234163
-          ],
-          [
-            114.218382,
-            22.234335
-          ],
-          [
-            114.218368,
-            22.234382
-          ],
-          [
-            114.218469,
-            22.234449
-          ],
-          [
-            114.218478,
-            22.234728
-          ],
-          [
-            114.218792,
-            22.234838
-          ],
-          [
-            114.218911,
-            22.234946
-          ],
-          [
-            114.218945,
-            22.235057
-          ],
-          [
-            114.21887,
-            22.235321
-          ],
-          [
-            114.218971,
-            22.235532
-          ],
-          [
-            114.218788,
-            22.23565
-          ],
-          [
-            114.218725,
-            22.235857
-          ],
-          [
-            114.218425,
-            22.235984
-          ],
-          [
-            114.218417,
-            22.236111
-          ],
-          [
-            114.218274,
-            22.236191
-          ],
-          [
-            114.218196,
-            22.236347
-          ],
-          [
-            114.218024,
-            22.236404
-          ],
-          [
-            114.217955,
-            22.236477
-          ],
-          [
-            114.217786,
-            22.236755
-          ],
-          [
-            114.217775,
-            22.236933
-          ],
-          [
-            114.217778,
-            22.236961
-          ],
-          [
-            114.21779,
-            22.237081
-          ],
-          [
-            114.217934,
-            22.237305
-          ],
-          [
-            114.217832,
-            22.237471
-          ],
-          [
-            114.218021,
-            22.237615
-          ],
-          [
-            114.21881,
-            22.237994
-          ],
-          [
-            114.219288,
-            22.238364
-          ],
-          [
-            114.219357,
-            22.238377
-          ],
-          [
-            114.219437,
-            22.238491
-          ],
-          [
-            114.219673,
-            22.238529
-          ],
-          [
-            114.219688,
-            22.2386
-          ],
-          [
-            114.219673,
-            22.238677
-          ],
-          [
-            114.21968,
-            22.238749
-          ],
-          [
-            114.219783,
-            22.239052
-          ],
-          [
-            114.219956,
-            22.239185
-          ],
-          [
-            114.220121,
-            22.239532
-          ],
-          [
-            114.22025,
-            22.239612
-          ],
-          [
-            114.220331,
-            22.239785
-          ],
-          [
-            114.220449,
-            22.239853
-          ],
-          [
-            114.220636,
-            22.240153
-          ],
-          [
-            114.220783,
-            22.240125
-          ],
-          [
-            114.220975,
-            22.240163
-          ],
-          [
-            114.221034,
-            22.240132
-          ],
-          [
-            114.221039,
-            22.240129
-          ],
-          [
-            114.221178,
-            22.240059
-          ],
-          [
-            114.221283,
-            22.240008
-          ],
-          [
-            114.221308,
-            22.240052
-          ],
-          [
-            114.221399,
-            22.240047
-          ],
-          [
-            114.221434,
-            22.240438
-          ],
-          [
-            114.221504,
-            22.240935
-          ],
-          [
-            114.221569,
-            22.241043
-          ],
-          [
-            114.221625,
-            22.241103
-          ],
-          [
-            114.221867,
-            22.241257
-          ],
-          [
-            114.221933,
-            22.241358
-          ],
-          [
-            114.221968,
-            22.24145
-          ],
-          [
-            114.222013,
-            22.242068
-          ],
-          [
-            114.221982,
-            22.242176
-          ],
-          [
-            114.221879,
-            22.24237
-          ],
-          [
-            114.221856,
-            22.24249
-          ],
-          [
-            114.221886,
-            22.242657
-          ],
-          [
-            114.222022,
-            22.242952
-          ],
-          [
-            114.222026,
-            22.242997
-          ],
-          [
-            114.222047,
-            22.243025
-          ],
-          [
-            114.22204,
-            22.243059
-          ],
-          [
-            114.222085,
-            22.243067
-          ],
-          [
-            114.222042,
-            22.243105
-          ],
-          [
-            114.222102,
-            22.243134
-          ],
-          [
-            114.222047,
-            22.243158
-          ],
-          [
-            114.222048,
-            22.243176
-          ],
-          [
-            114.222115,
-            22.243197
-          ],
-          [
-            114.222045,
-            22.243233
-          ],
-          [
-            114.222038,
-            22.24325
-          ],
-          [
-            114.22212,
-            22.2433
-          ],
-          [
-            114.22206,
-            22.243331
-          ],
-          [
-            114.222057,
-            22.243347
-          ],
-          [
-            114.222128,
-            22.243366
-          ],
-          [
-            114.222057,
-            22.243409
-          ],
-          [
-            114.222058,
-            22.243432
-          ],
-          [
-            114.222197,
-            22.243507
-          ],
-          [
-            114.222351,
-            22.2435
-          ],
-          [
-            114.222591,
-            22.243421
-          ],
-          [
-            114.222721,
-            22.243416
-          ],
-          [
-            114.222706,
-            22.243449
-          ],
-          [
-            114.222695,
-            22.243896
-          ],
-          [
-            114.222759,
-            22.24408
-          ],
-          [
-            114.222716,
-            22.244234
-          ],
-          [
-            114.22265,
-            22.244339
-          ],
-          [
-            114.22261,
-            22.244403
-          ],
-          [
-            114.222416,
-            22.244723
-          ],
-          [
-            114.22229,
-            22.244809
-          ],
-          [
-            114.22219,
-            22.244772
-          ],
-          [
-            114.221894,
-            22.244545
-          ],
-          [
-            114.221581,
-            22.244816
-          ],
-          [
-            114.221708,
-            22.245001
-          ],
-          [
-            114.221844,
-            22.245199
-          ],
-          [
-            114.221973,
-            22.245512
-          ],
-          [
-            114.222071,
-            22.245862
-          ],
-          [
-            114.222059,
-            22.245999
-          ],
-          [
-            114.222076,
-            22.246045
-          ],
-          [
-            114.222207,
-            22.24613
-          ],
-          [
-            114.222273,
-            22.246231
-          ],
-          [
-            114.222464,
-            22.246289
-          ],
-          [
-            114.222623,
-            22.246259
-          ],
-          [
-            114.222678,
-            22.246267
-          ],
-          [
-            114.222779,
-            22.2463
-          ],
-          [
-            114.222909,
-            22.246383
-          ],
-          [
-            114.222996,
-            22.246438
-          ],
-          [
-            114.223128,
-            22.246461
-          ],
-          [
-            114.22341,
-            22.246739
-          ],
-          [
-            114.223535,
-            22.246882
-          ],
-          [
-            114.223652,
-            22.24695
-          ],
-          [
-            114.223793,
-            22.246993
-          ],
-          [
-            114.224127,
-            22.247427
-          ],
-          [
-            114.224279,
-            22.247542
-          ],
-          [
-            114.224302,
-            22.247789
-          ],
-          [
-            114.224388,
-            22.247949
-          ],
-          [
-            114.224259,
-            22.248204
-          ],
-          [
-            114.224329,
-            22.248295
-          ],
-          [
-            114.224705,
-            22.248303
-          ],
-          [
-            114.224683,
-            22.248416
-          ],
-          [
-            114.224806,
-            22.248504
-          ],
-          [
-            114.224912,
-            22.248964
-          ],
-          [
-            114.225081,
-            22.249231
-          ],
-          [
-            114.224994,
-            22.249363
-          ],
-          [
-            114.225024,
-            22.24944
-          ],
-          [
-            114.224937,
-            22.249529
-          ],
-          [
-            114.224909,
-            22.249789
-          ],
-          [
-            114.225006,
-            22.249803
-          ],
-          [
-            114.225069,
-            22.249687
-          ],
-          [
-            114.225229,
-            22.249568
-          ],
-          [
-            114.225438,
-            22.249535
-          ],
-          [
-            114.225692,
-            22.24978
-          ],
-          [
-            114.226303,
-            22.251
-          ],
-          [
-            114.226612,
-            22.251326
-          ],
-          [
-            114.226629,
-            22.251447
-          ],
-          [
-            114.22672,
-            22.251541
-          ],
-          [
-            114.226912,
-            22.251627
-          ],
-          [
-            114.227369,
-            22.251743
-          ],
-          [
-            114.227452,
-            22.251762
-          ],
-          [
-            114.227414,
-            22.251862
-          ],
-          [
-            114.227448,
-            22.252002
-          ],
-          [
-            114.227724,
-            22.252313
-          ],
-          [
-            114.227755,
-            22.252392
-          ],
-          [
-            114.227847,
-            22.252461
-          ],
-          [
-            114.227889,
-            22.252565
-          ],
-          [
-            114.227934,
-            22.252663
-          ],
-          [
-            114.228012,
-            22.252691
-          ],
-          [
-            114.228206,
-            22.253069
-          ],
-          [
-            114.228605,
-            22.253562
-          ],
-          [
-            114.22853,
-            22.253887
-          ],
-          [
-            114.228498,
-            22.254188
-          ],
-          [
-            114.228437,
-            22.254367
-          ],
-          [
-            114.228336,
-            22.254426
-          ],
-          [
-            114.228314,
-            22.254517
-          ],
-          [
-            114.228373,
-            22.254637
-          ],
-          [
-            114.228307,
-            22.254826
-          ],
-          [
-            114.228289,
-            22.255036
-          ],
-          [
-            114.228221,
-            22.25531
-          ],
-          [
-            114.228343,
-            22.256124
-          ],
-          [
-            114.228341,
-            22.256334
-          ],
-          [
-            114.228399,
-            22.256517
-          ],
-          [
-            114.22829,
-            22.256646
-          ],
-          [
-            114.228302,
-            22.256688
-          ],
-          [
-            114.228179,
-            22.256736
-          ],
-          [
-            114.228246,
-            22.257043
-          ],
-          [
-            114.228271,
-            22.25709
-          ],
-          [
-            114.228224,
-            22.257099
-          ],
-          [
-            114.228183,
-            22.257108
-          ],
-          [
-            114.228162,
-            22.257064
-          ],
-          [
-            114.228112,
-            22.257073
-          ],
-          [
-            114.22805,
-            22.257085
-          ],
-          [
-            114.228029,
-            22.257089
-          ],
-          [
-            114.228093,
-            22.257371
-          ],
-          [
-            114.228004,
-            22.257439
-          ],
-          [
-            114.227957,
-            22.257519
-          ],
-          [
-            114.228072,
-            22.257485
-          ],
-          [
-            114.228085,
-            22.257503
-          ],
-          [
-            114.228061,
-            22.257614
-          ],
-          [
-            114.228031,
-            22.257626
-          ],
-          [
-            114.228117,
-            22.25778
-          ],
-          [
-            114.22817,
-            22.257982
-          ],
-          [
-            114.228161,
-            22.258016
-          ],
-          [
-            114.228106,
-            22.258029
-          ],
-          [
-            114.228062,
-            22.257999
-          ],
-          [
-            114.227958,
-            22.257875
-          ],
-          [
-            114.227895,
-            22.257851
-          ],
-          [
-            114.227845,
-            22.257846
-          ],
-          [
-            114.227699,
-            22.257882
-          ],
-          [
-            114.227603,
-            22.257931
-          ],
-          [
-            114.227444,
-            22.258094
-          ],
-          [
-            114.227388,
-            22.258111
-          ],
-          [
-            114.227252,
-            22.258121
-          ],
-          [
-            114.227217,
-            22.258141
-          ],
-          [
-            114.227072,
-            22.258314
-          ],
-          [
-            114.226795,
-            22.258483
-          ],
-          [
-            114.226702,
-            22.258628
-          ],
-          [
-            114.226622,
-            22.258759
-          ],
-          [
-            114.226628,
-            22.258832
-          ],
-          [
-            114.226674,
-            22.258874
-          ],
-          [
-            114.226998,
-            22.259042
-          ],
-          [
-            114.227026,
-            22.259056
-          ],
-          [
-            114.227038,
-            22.259062
-          ],
-          [
-            114.227088,
-            22.259087
-          ],
-          [
-            114.227139,
-            22.25914
-          ],
-          [
-            114.22719,
-            22.259257
-          ],
-          [
-            114.227216,
-            22.259282
-          ],
-          [
-            114.227283,
-            22.259302
-          ],
-          [
-            114.227355,
-            22.259259
-          ],
-          [
-            114.227447,
-            22.259285
-          ],
-          [
-            114.227507,
-            22.259344
-          ],
-          [
-            114.227666,
-            22.259385
-          ],
-          [
-            114.2278,
-            22.259345
-          ],
-          [
-            114.227864,
-            22.259271
-          ],
-          [
-            114.227988,
-            22.259256
-          ],
-          [
-            114.228138,
-            22.259142
-          ],
-          [
-            114.228251,
-            22.259137
-          ],
-          [
-            114.228878,
-            22.259787
-          ],
-          [
-            114.229366,
-            22.260128
-          ],
-          [
-            114.22955,
-            22.260157
-          ],
-          [
-            114.229681,
-            22.260148
-          ],
-          [
-            114.229791,
-            22.260208
-          ],
-          [
-            114.229959,
-            22.260231
-          ],
-          [
-            114.230062,
-            22.26026
-          ],
-          [
-            114.230113,
-            22.26026
-          ],
-          [
-            114.230162,
-            22.260321
-          ],
-          [
-            114.230197,
-            22.260339
-          ],
-          [
-            114.230319,
-            22.260368
-          ],
-          [
-            114.230392,
-            22.260407
-          ],
-          [
-            114.23045,
-            22.260463
-          ],
-          [
-            114.230505,
-            22.260516
-          ],
-          [
-            114.230815,
-            22.260697
-          ],
-          [
-            114.230864,
-            22.260741
-          ],
-          [
-            114.230933,
-            22.260849
-          ],
-          [
-            114.230965,
-            22.260963
-          ],
-          [
-            114.231028,
-            22.261056
-          ],
-          [
-            114.231384,
-            22.261322
-          ],
-          [
-            114.231515,
-            22.261494
-          ],
-          [
-            114.231678,
-            22.261437
-          ],
-          [
-            114.23173,
-            22.261269
-          ],
-          [
-            114.231883,
-            22.261124
-          ],
-          [
-            114.231935,
-            22.261086
-          ],
-          [
-            114.232114,
-            22.26101
-          ],
-          [
-            114.232214,
-            22.260979
-          ],
-          [
-            114.232315,
-            22.260994
-          ],
-          [
-            114.232452,
-            22.261033
-          ],
-          [
-            114.23269,
-            22.261133
-          ],
-          [
-            114.233485,
-            22.261217
-          ],
-          [
-            114.233563,
-            22.261217
-          ],
-          [
-            114.233662,
-            22.261156
-          ],
-          [
-            114.233805,
-            22.261161
-          ],
-          [
-            114.234528,
-            22.261438
-          ],
-          [
-            114.234672,
-            22.261505
-          ],
-          [
-            114.234701,
-            22.261538
-          ],
-          [
-            114.234724,
-            22.261606
-          ],
-          [
-            114.235886,
-            22.261988
-          ],
-          [
-            114.235851,
-            22.262066
-          ],
-          [
-            114.235817,
-            22.262132
-          ],
-          [
-            114.236025,
-            22.262223
-          ],
-          [
-            114.236221,
-            22.26233
-          ],
-          [
-            114.236231,
-            22.262356
-          ],
-          [
-            114.236217,
-            22.262378
-          ],
-          [
-            114.236257,
-            22.262404
-          ],
-          [
-            114.236287,
-            22.262424
-          ],
-          [
-            114.236237,
-            22.26249
-          ],
-          [
-            114.236217,
-            22.26255
-          ],
-          [
-            114.236212,
-            22.262978
-          ],
-          [
-            114.236236,
-            22.263019
-          ],
-          [
-            114.236158,
-            22.263058
-          ],
-          [
-            114.23617,
-            22.263074
-          ],
-          [
-            114.236187,
-            22.263065
-          ],
-          [
-            114.236257,
-            22.263176
-          ],
-          [
-            114.236307,
-            22.263273
-          ],
-          [
-            114.2365,
-            22.263548
-          ],
-          [
-            114.236447,
-            22.263592
-          ],
-          [
-            114.236672,
-            22.263969
-          ],
-          [
-            114.236706,
-            22.263962
-          ],
-          [
-            114.236768,
-            22.264082
-          ],
-          [
-            114.236633,
-            22.264199
-          ],
-          [
-            114.236831,
-            22.264375
-          ],
-          [
-            114.236882,
-            22.264437
-          ],
-          [
-            114.236936,
-            22.264503
-          ],
-          [
-            114.236911,
-            22.264514
-          ],
-          [
-            114.236926,
-            22.264574
-          ],
-          [
-            114.236929,
-            22.264596
-          ],
-          [
-            114.237006,
-            22.264676
-          ],
-          [
-            114.23707,
-            22.26479
-          ],
-          [
-            114.237122,
-            22.26489
-          ]
-        ]
-      }
-    },
-    "developer": "新鸿基地产",
-    "completion_date": "现楼发售 (即买即住)",
-    "sales_control_summary": [
-      {
-        "layout": "4 房",
-        "unsold_count": 1,
-        "on_sale_count": 1,
-        "sqft_range": "4076 呎",
-        "price_range": "招标"
-      }
-    ],
-    "recent_transactions": [
-      {
-        "unit_name": "8号屋座 -楼 -室",
-        "layout": "3 房",
-        "sqft": "2895 呎",
-        "price": "1.07 亿",
-        "unit_price": "$36,891/呎",
-        "date": "2025-05-23"
-      },
-      {
-        "unit_name": "5号屋座 -楼 -室",
-        "layout": "3 房",
-        "sqft": "2760 呎",
-        "price": "1.69 亿",
-        "unit_price": "$61,159/呎",
-        "date": "2019-04-15"
-      },
-      {
-        "unit_name": "2号屋座 -楼 -室",
-        "layout": "4 房",
-        "sqft": "3233 呎",
-        "price": "1.49 亿",
-        "unit_price": "$45,939/呎",
-        "date": "2015-05-08"
-      },
-      {
-        "unit_name": "3号屋座 -楼 -室",
-        "layout": "4 房",
-        "sqft": "3179 呎",
-        "price": "1.69 亿",
-        "unit_price": "$53,254/呎",
-        "date": "2015-04-29"
-      }
-    ],
-    "address": "赤柱村道50號",
-    "main_area": "港岛南区",
-    "micro_district": "赤柱及黄麻角",
-    "micro_district_en": "Stanley",
-    "plan_id": "FEAT-S-H19",
-    "primary_school_net": "18校网",
-    "secondary_school_net": "南區校网",
-    "school_net": "18校网 / 南區校网",
-    "max_price_wan": 16929.4,
-    "has_price_data": true,
-    "building_count": 1,
-    "selling_points": "1、港岛南区赤柱村道纯正低密滨海豪宅：坐落赤柱核心静谧地段赤柱村道50号，依山面海，漫步数分钟即达赤柱正滩与美利楼滨海长廊，尽享纯正欧陆海滨度假惬意生活。\n2、信和置业精工打造稀缺纯独立洋房大宅：全盘规划低密度独栋洋房规制，户户配备超大私家庭院花园、独立私人车库与景观露台，尺度宽绰大气，尽享高私密隐贵天地。\n3、南区传统涉外富豪圈层与顶级国际学校：紧邻香港国际学校（HKIS）及圣士提反书院，周边汇聚外资高管、使领馆外籍精英与两地隐形富豪，极具长期稀缺收藏价值。",
-    "tower_count": 1,
-    "tower_names": [
-      "独立屋销控表"
-    ],
-    "property_type": "ready",
-    "property_type_desc": "现房 (现楼发售)",
-    "marketing_url": "https://drive.google.com/drive/folders/1RwHdEb3TwziHvkfsQyuLHwOUOuRkNdtt",
-    "has_marketing_materials": false,
-    "property_positioning": "🏡 自住型产品",
-    "core_pros": "★ 港岛南区赤柱村道纯正低密滨海豪宅\n🏡【社区】顶级纯独立洋房聚落，享私家花园泳池与至高隐逸私密\n🛍️【商业】邻近/周边1.5km聚合赤柱广场等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
-    "quantified_cons": "🚇【交通】地处低密私密地脉无就近步行地铁站，依赖接驳小巴或自驾\n🎓【校网】非传统四大名校网（所属18校网，升学建议搭配优质私立或国际学校）",
-    "commute_guidance": "🚘 车程约 6-8分 直达柴湾站\n港铁 12站达中环 | 🚅 高铁 13站\n✈️ 机场约 40分 | 🚘 深圳湾口岸 38分*",
-    "is_sold_out": false,
-    "comparison_commute": {
-      "line1": "🚘 车程约 6-8分 直达柴湾站",
-      "line2": "港铁 12站达中环 | 🚅 高铁 13站",
-      "line3": "✈️ 机场约 40分 | 🚘 深圳湾口岸 38分*"
-    },
-    "community_type": "C",
-    "community_type_name": "纯独立洋房聚落",
-    "is_community": true,
-    "parent_community": "50 Stanley Village Road",
-    "volume_format": "villa",
-    "is_suspended": false,
-    "stats": {
-      "total": 12,
-      "sold": 11,
-      "sale": 1,
-      "priced": 0,
-      "stopped": 0,
-      "pending": 0,
-      "sold_rate": 91.7
-    },
-    "stopped_units": 0,
-    "is_tender_project": true,
     "hkp_rank": 999999
   },
   {
