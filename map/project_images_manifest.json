@@ -1778,5 +1778,35 @@
     "hd_width": 1164,
     "hd_height": 1598,
     "aspect_ratio": 0.728
+  },
+  "FINNIE": {
+    "original": "images/projects/original/FINNIE/FINNIE.png",
+    "hd": "images/projects/hd/FINNIE.webp",
+    "thumb": "images/projects/thumb/FINNIE.webp",
+    "width": 996,
+    "height": 1202,
+    "hd_width": 996,
+    "hd_height": 1202,
+    "aspect_ratio": 0.829
+  },
+  "奕馆": {
+    "original": "images/projects/original/奕馆/奕馆.png",
+    "hd": "images/projects/hd/奕馆.webp",
+    "thumb": "images/projects/thumb/奕馆.webp",
+    "width": 2730,
+    "height": 1250,
+    "hd_width": 1600,
+    "hd_height": 733,
+    "aspect_ratio": 2.184
+  },
+  "瑧博": {
+    "original": "images/projects/original/瑧博/瑧博.png",
+    "hd": "images/projects/hd/瑧博.webp",
+    "thumb": "images/projects/thumb/瑧博.webp",
+    "width": 2332,
+    "height": 1494,
+    "hd_width": 1600,
+    "hd_height": 1025,
+    "aspect_ratio": 1.561
   }
 }
