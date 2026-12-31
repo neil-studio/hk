@@ -100,24 +100,24 @@
     "is_suspended": false,
     "stats": {
       "total": 94,
-      "sold": 2,
-      "sale": 2,
+      "sold": 4,
+      "sale": 0,
       "priced": 0,
       "stopped": 0,
       "pending": 90,
-      "sold_rate": 2.1
+      "sold_rate": 4.3
     },
     "stopped_units": 0,
     "is_sold_out": false,
     "price_tier": "",
     "total_units": 94,
-    "sale_units": 2,
-    "sold_units": 2,
+    "sale_units": 0,
+    "sold_units": 4,
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "售價待定",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$1.09亿+)",
-    "min_price_wan": 10900.0,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$1900万+)",
+    "min_price_wan": 1920.22,
     "sqft_price_desc": "呎價待定",
     "main_layout": "",
     "reason": "全新即將發售新盤",
@@ -141,20 +141,29 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 37,
-        "on_sale_count": 1,
-        "sqft_range": "365 - 479 呎",
-        "price_range": "招标"
-      },
-      {
-        "layout": "3 房",
-        "unsold_count": 1,
-        "on_sale_count": 1,
-        "sqft_range": "764 呎",
-        "price_range": "招标"
+        "unsold_count": 36,
+        "on_sale_count": 0,
+        "sqft_range": "365 - 471 呎",
+        "price_range": "待定/详见价单"
       }
     ],
     "recent_transactions": [
+      {
+        "unit_name": "奕馆座 18楼 G2室",
+        "layout": "2 房",
+        "sqft": "479 呎",
+        "price": "1920.2 万",
+        "unit_price": "$40,088/呎",
+        "date": "2026-12-25"
+      },
+      {
+        "unit_name": "奕馆座 18楼 G1室",
+        "layout": "3 房",
+        "sqft": "764 呎",
+        "price": "3826.7 万",
+        "unit_price": "$50,088/呎",
+        "date": "2026-12-25"
+      },
       {
         "unit_name": "奕馆座 29楼 S2室",
         "layout": "4 房",
@@ -297,17 +306,17 @@
     "stats": {
       "total": 46,
       "sold": 4,
-      "sale": 6,
+      "sale": 8,
       "priced": 0,
       "stopped": 0,
-      "pending": 36,
+      "pending": 34,
       "sold_rate": 8.7
     },
     "stopped_units": 0,
     "is_sold_out": false,
     "price_tier": "",
     "total_units": 46,
-    "sale_units": 6,
+    "sale_units": 8,
     "sold_units": 4,
     "priced_units": 0,
     "pending_units": 0,
@@ -324,7 +333,7 @@
       {
         "layout": "2 房",
         "unsold_count": 42,
-        "on_sale_count": 6,
+        "on_sale_count": 8,
         "sqft_range": "383 - 388 呎",
         "price_range": "招标"
       }
@@ -377,6 +386,317 @@
       "line3": "✈️ 机场约 36分 | 🚘 皇岗口岸 35分*"
     },
     "hkp_rank": 3
+  },
+  {
+    "name": "VAU Residence",
+    "region": "九龙",
+    "district": "何文田",
+    "lat": 22.319,
+    "lng": 114.174554,
+    "sell_status": "on_sale",
+    "sell_status_cn": "出售中",
+    "is_coming_soon": false,
+    "price_tier": "",
+    "total_units": 165,
+    "sale_units": 8,
+    "sold_units": 157,
+    "priced_units": 1,
+    "pending_units": 0,
+    "basic_price_desc": "",
+    "excel_min_price_desc": "$800.53万 - $1508.33万",
+    "min_price_wan": 800.53,
+    "sqft_price_desc": "",
+    "main_layout": "",
+    "reason": "",
+    "mainland_selling_points": "1、何文田自由道万科品质轻奢地标：万科香港倾心打造，坐落何文田传统豪宅区自由道11号，步行约7分钟即达港铁旺角东站，立体交通通达全港。\n2、南欧复古轻奢美学与多功能会所：融入南欧度假庄园设计风格，配备「Club VAU」精品会所及户外空中花园，户型开间方正，配置智能化家居。\n3、顶尖34名校网加持与高投资收益：位处九龙34名校网与九龙城名校圈，学区资源雄厚，深受港漂中产及本地陪读家庭青睐，租赁承接力与租金回报卓越。",
+    "nearest_mtr": {
+      "nearest_mtr_id": "mtr_mong_kok_east",
+      "nearest_mtr_name": "旺角東站 (東鐵綫)",
+      "nearest_mtr_cn": "旺角東",
+      "nearest_mtr_en": "Mong Kok East",
+      "nearest_mtr_lines": "東鐵綫",
+      "nearest_mtr_lat": 22.3221,
+      "nearest_mtr_lng": 114.1722,
+      "dist_straight_m": 421,
+      "dist_walk_m": 606,
+      "walk_time_min": 7.3,
+      "route_geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.174589,
+            22.318921
+          ],
+          [
+            114.174638,
+            22.31894
+          ],
+          [
+            114.174676,
+            22.318954
+          ],
+          [
+            114.174211,
+            22.320079
+          ],
+          [
+            114.17384,
+            22.320011
+          ],
+          [
+            114.173772,
+            22.319997
+          ],
+          [
+            114.173759,
+            22.320056
+          ],
+          [
+            114.173742,
+            22.320121
+          ],
+          [
+            114.173809,
+            22.32013
+          ],
+          [
+            114.173796,
+            22.320174
+          ],
+          [
+            114.173766,
+            22.32021
+          ],
+          [
+            114.173688,
+            22.320205
+          ],
+          [
+            114.173627,
+            22.320197
+          ],
+          [
+            114.173619,
+            22.320185
+          ],
+          [
+            114.17329,
+            22.32013
+          ],
+          [
+            114.172764,
+            22.320041
+          ],
+          [
+            114.172741,
+            22.320102
+          ],
+          [
+            114.172679,
+            22.320262
+          ],
+          [
+            114.172671,
+            22.320282
+          ],
+          [
+            114.172663,
+            22.320303
+          ],
+          [
+            114.172594,
+            22.320486
+          ],
+          [
+            114.172568,
+            22.320551
+          ],
+          [
+            114.172629,
+            22.320573
+          ],
+          [
+            114.17248,
+            22.32099
+          ],
+          [
+            114.172416,
+            22.321062
+          ],
+          [
+            114.172196,
+            22.321644
+          ],
+          [
+            114.172265,
+            22.32166
+          ],
+          [
+            114.172323,
+            22.321691
+          ],
+          [
+            114.172369,
+            22.321732
+          ],
+          [
+            114.172396,
+            22.321816
+          ],
+          [
+            114.172415,
+            22.322079
+          ],
+          [
+            114.172289,
+            22.322096
+          ],
+          [
+            114.172204,
+            22.322115
+          ]
+        ]
+      }
+    },
+    "developer": "万科香港",
+    "completion_date": "现楼发售 (已入伙)",
+    "sales_control_summary": [
+      {
+        "layout": "开放式",
+        "unsold_count": 2,
+        "on_sale_count": 2,
+        "sqft_range": "209 - 210 呎",
+        "price_range": "招标"
+      },
+      {
+        "layout": "1 房",
+        "unsold_count": 5,
+        "on_sale_count": 5,
+        "sqft_range": "264 - 283 呎",
+        "price_range": "800.5 万 - 948.3 万 (含招标)"
+      },
+      {
+        "layout": "3 房",
+        "unsold_count": 1,
+        "on_sale_count": 1,
+        "sqft_range": "499 呎",
+        "price_range": "1508.3 万"
+      }
+    ],
+    "recent_transactions": [
+      {
+        "unit_name": "VAU Residence座 7楼 G室",
+        "layout": "开放式",
+        "sqft": "211 呎",
+        "price": "609.5 万",
+        "unit_price": "$28,886/呎",
+        "date": "2026-08-24"
+      },
+      {
+        "unit_name": "VAU Residence座 27楼 E室",
+        "layout": "开放式",
+        "sqft": "209 呎",
+        "price": "618.4 万",
+        "unit_price": "$29,589/呎",
+        "date": "2026-06-02"
+      },
+      {
+        "unit_name": "VAU Residence座 16楼 C室",
+        "layout": "1 房",
+        "sqft": "264 呎",
+        "price": "792.6 万",
+        "unit_price": "$30,023/呎",
+        "date": "2026-10-20"
+      },
+      {
+        "unit_name": "VAU Residence座 19楼 B室",
+        "layout": "1 房",
+        "sqft": "277 呎",
+        "price": "785.3 万",
+        "unit_price": "$28,350/呎",
+        "date": "2026-06-15"
+      },
+      {
+        "unit_name": "VAU Residence座 26楼 F室",
+        "layout": "2 房",
+        "sqft": "384 呎",
+        "price": "1164.3 万",
+        "unit_price": "$30,320/呎",
+        "date": "2026-04-28"
+      },
+      {
+        "unit_name": "VAU Residence座 22楼 H室",
+        "layout": "2 房",
+        "sqft": "388 呎",
+        "price": "874.6 万",
+        "unit_price": "$22,541/呎",
+        "date": "2026-01-26"
+      },
+      {
+        "unit_name": "VAU Residence座 28楼 G室",
+        "layout": "3 房",
+        "sqft": "499 呎",
+        "price": "1696.6 万",
+        "unit_price": "$34,000/呎",
+        "date": "2025-07-15"
+      },
+      {
+        "unit_name": "VAU Residence座 27楼 G室",
+        "layout": "3 房",
+        "sqft": "499 呎",
+        "price": "1272.3 万",
+        "unit_price": "$25,497/呎",
+        "date": "2025-07-11"
+      }
+    ],
+    "address": "自由道11號",
+    "main_area": "九龙中（九龙城/何文田）",
+    "micro_district": "何文田及加多利山",
+    "micro_district_en": "Ho Man Tin & Kadoorie Hill",
+    "plan_id": "OZP-S-K7-24",
+    "primary_school_net": "34校网",
+    "secondary_school_net": "九龍城校网",
+    "school_net": "34校网 / 九龍城校网",
+    "max_price_wan": 1508.33,
+    "has_price_data": true,
+    "building_count": 1,
+    "selling_points": "1、何文田自由道万科品质轻奢地标：万科香港倾心打造，坐落何文田传统豪宅区自由道11号，步行约7分钟即达港铁旺角东站，立体交通通达全港。\n2、南欧复古轻奢美学与多功能会所：融入南欧度假庄园设计风格，配备「Club VAU」精品会所及户外空中花园，户型开间方正，配置智能化家居。\n3、顶尖34名校网加持与高投资收益：位处九龙34名校网与九龙城名校圈，学区资源雄厚，深受港漂中产及本地陪读家庭青睐，租赁承接力与租金回报卓越。",
+    "tower_count": 1,
+    "tower_names": [
+      "VAU Residence"
+    ],
+    "property_type": "ready",
+    "property_type_desc": "现房 (现楼发售)",
+    "marketing_url": "https://drive.google.com/drive/folders/1xK0Y6--v6NFAd64ec81IsHvwOU7o978u",
+    "has_marketing_materials": false,
+    "property_positioning": "💷 投资型产品",
+    "core_pros": "★ 何文田自由道万科品质轻奢地标\n🚇【轨交】步行约 7 分钟即达港铁旺角東站（轨交通勤从容便捷）\n🎓【名校】全港顶尖 34 名校网，享传统公立名校优质升学梯队\n🛍️【商业】邻近/周边1.5km聚合MOKO 新世纪广场等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
+    "quantified_cons": "🏢【社区】属单幢精致物业，公用绿化及大型会所相对小巧",
+    "commute_guidance": "步行约 606米 (7分) 到旺角東站\n港铁 2站达金钟 | 🚅 高铁 2站\n✈️ 机场约 28分 | 🚘 皇岗口岸 28分*",
+    "is_sold_out": false,
+    "comparison_commute": {
+      "line1": "步行约 606米 (7分) 到旺角東站",
+      "line2": "港铁 2站达金钟 | 🚅 高铁 2站",
+      "line3": "✈️ 机场约 28分 | 🚘 皇岗口岸 28分*"
+    },
+    "community_type": "E",
+    "community_type_name": "市区单幢精致物业",
+    "is_community": false,
+    "parent_community": "VAU Residence",
+    "volume_format": "single",
+    "is_suspended": false,
+    "stats": {
+      "total": 165,
+      "sold": 157,
+      "sale": 7,
+      "priced": 1,
+      "stopped": 0,
+      "pending": 0,
+      "sold_rate": 95.2
+    },
+    "stopped_units": 0,
+    "is_tender_project": false,
+    "hkp_rank": 6
   },
   {
     "name": "瀚澄",
@@ -539,7 +859,7 @@
       "line2": "港铁 3站达金钟 | 🚅 高铁 5站",
       "line3": "✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*"
     },
-    "hkp_rank": 4
+    "hkp_rank": 7
   },
   {
     "name": "海瑅湾 II",
@@ -552,8 +872,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000",
     "total_units": 1284,
-    "sale_units": 258,
-    "sold_units": 411,
+    "sale_units": 253,
+    "sold_units": 416,
     "priced_units": 40,
     "pending_units": 547,
     "basic_price_desc": "约680万起",
@@ -749,8 +1069,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 590,
-        "on_sale_count": 193,
+        "unsold_count": 585,
+        "on_sale_count": 188,
         "sqft_range": "410 - 602 呎",
         "price_range": "716.7 万 - 940 万 (含招标)"
       },
@@ -787,20 +1107,28 @@
         "date": "2026-11-03"
       },
       {
-        "unit_name": "3A座 40楼 C室",
+        "unit_name": "3A座 35楼 C室",
         "layout": "2 房",
         "sqft": "474 呎",
-        "price": "781.6 万",
-        "unit_price": "$16,489/呎",
-        "date": "2026-12-22"
+        "price": "773.8 万",
+        "unit_price": "$16,326/呎",
+        "date": "2026-12-29"
       },
       {
-        "unit_name": "3A座 33楼 E室",
+        "unit_name": "3B座 35楼 F室",
         "layout": "2 房",
-        "sqft": "460 呎",
-        "price": "758.4 万",
-        "unit_price": "$16,486/呎",
-        "date": "2026-12-22"
+        "sqft": "453 呎",
+        "price": "751.9 万",
+        "unit_price": "$16,598/呎",
+        "date": "2026-12-28"
+      },
+      {
+        "unit_name": "5B座 17楼 B室",
+        "layout": "3 房",
+        "sqft": "783 呎",
+        "price": "1479.6 万",
+        "unit_price": "$18,897/呎",
+        "date": "2026-12-28"
       },
       {
         "unit_name": "5B座 19楼 B室",
@@ -809,14 +1137,6 @@
         "price": "1485.5 万",
         "unit_price": "$18,972/呎",
         "date": "2026-12-18"
-      },
-      {
-        "unit_name": "5B座 15楼 B室",
-        "layout": "3 房",
-        "sqft": "783 呎",
-        "price": "1488.1 万",
-        "unit_price": "$19,005/呎",
-        "date": "2026-12-16"
       }
     ],
     "selling_points": "1、港铁康城站临海前排一线开扬全海景：位于日出康城临海核心地段，部分中高层单位坐拥全无遮挡的蓝塘海峡壮阔海景及维港景致，尽享水岸度假生活。\n2、将蓝隧道与跨湾大桥极速直通港岛东：经将蓝隧道及跨湾连接路，驾车数分钟即达东区海底隧道及太古坊CBD，交通网络全面升级，通勤效率大增。\n3、大型成熟商场地标与高性价比品质宜居：楼下即享近50万呎大型购物中心「The LOHAS」，配备大型豪华住客会所，户型方正实用，为中产家庭优质海景大宅。",
@@ -850,16 +1170,16 @@
     "is_suspended": false,
     "stats": {
       "total": 1284,
-      "sold": 411,
-      "sale": 229,
+      "sold": 416,
+      "sale": 224,
       "priced": 29,
       "stopped": 30,
       "pending": 585,
-      "sold_rate": 32.0
+      "sold_rate": 32.4
     },
     "stopped_units": 30,
     "is_tender_project": false,
-    "hkp_rank": 6
+    "hkp_rank": 9
   },
   {
     "name": "朗贤峰第IIA期",
@@ -873,7 +1193,7 @@
     "price_tier": "",
     "total_units": 418,
     "sale_units": 26,
-    "sold_units": 165,
+    "sold_units": 166,
     "priced_units": 20,
     "pending_units": 143,
     "basic_price_desc": "",
@@ -976,9 +1296,9 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 85,
+        "unsold_count": 84,
         "on_sale_count": 0,
-        "sqft_range": "684 - 1005 呎",
+        "sqft_range": "725 - 1005 呎",
         "price_range": "暂停销售"
       },
       {
@@ -1007,6 +1327,14 @@
         "date": "2024-12-27"
       },
       {
+        "unit_name": "3座 1楼 B室",
+        "layout": "3 房",
+        "sqft": "684 呎",
+        "price": "2223 万",
+        "unit_price": "$32,500/呎",
+        "date": "2026-12-28"
+      },
+      {
         "unit_name": "1座 15楼 D室",
         "layout": "3 房",
         "sqft": "685 呎",
@@ -1015,12 +1343,12 @@
         "date": "2024-12-31"
       },
       {
-        "unit_name": "1座 5楼 A室",
-        "layout": "3 房",
-        "sqft": "998 呎",
-        "price": "2386.2 万",
-        "unit_price": "$23,910/呎",
-        "date": "2024-12-31"
+        "unit_name": "2座 18楼 A室",
+        "layout": "4 房",
+        "sqft": "1432 呎",
+        "price": "4716.6 万",
+        "unit_price": "$32,937/呎",
+        "date": "2026-12-28"
       },
       {
         "unit_name": "2座 19楼 A室",
@@ -1028,14 +1356,6 @@
         "sqft": "1432 呎",
         "price": "4785.2 万",
         "unit_price": "$33,416/呎",
-        "date": "2026-12-09"
-      },
-      {
-        "unit_name": "2座 18楼 A室",
-        "layout": "4 房",
-        "sqft": "1432 呎",
-        "price": "4716.6 万",
-        "unit_price": "$32,937/呎",
         "date": "2026-12-09"
       }
     ],
@@ -1080,16 +1400,16 @@
     "is_suspended": false,
     "stats": {
       "total": 418,
-      "sold": 165,
+      "sold": 166,
       "sale": 6,
       "priced": 20,
       "stopped": 88,
-      "pending": 139,
-      "sold_rate": 39.5
+      "pending": 138,
+      "sold_rate": 39.7
     },
     "stopped_units": 88,
     "is_tender_project": false,
-    "hkp_rank": 7
+    "hkp_rank": 10
   },
   {
     "name": "原舍",
@@ -1412,7 +1732,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 9
+    "hkp_rank": 12
   },
   {
     "name": "滶晨 II",
@@ -1514,7 +1834,7 @@
       }
     },
     "developer": "新世界 / 帝国集团 / 资本策略 / 丽新发展 / 港铁",
-    "completion_date": "预计2026年入伙",
+    "completion_date": "现楼发售 (已入伙)",
     "sales_control_summary": [
       {
         "layout": "4 房",
@@ -1606,14 +1926,14 @@
     "tower_names": [
       "2座"
     ],
-    "property_type": "forward",
-    "property_type_desc": "期房 (预计2026年入伙)",
+    "property_type": "ready",
+    "property_type_desc": "现房 (现楼发售)",
     "intro_url": "https://mp.weixin.qq.com/s/bUxWEIM7Nm0x0zByqbS6Ww",
     "marketing_url": "https://drive.google.com/drive/folders/1u4TMWsOcApc7vZfwZONBS8Io_Ix4jW3n",
     "has_marketing_materials": true,
     "property_positioning": "⚖️ 投资自住兼顾",
-    "core_pros": "★ 港铁黄竹坑站上盖港岛南岸第5期\n🏡【社区】大型地标综合体分期，尊享全期中央园林与旗舰会所群\n🚇【轨交】港铁黄竹坑站正上盖 / 直通（基座无缝直通黄竹坑站大堂）\n🛍️【商业】基座直达 51 万呎 THE SOUTHSIDE 地标级商场",
-    "quantified_cons": "🎓【校网】非传统四大名校网（所属18校网，升学建议搭配优质私立或国际学校）\n⏳【交付】属预售楼花阶段（预计2026年交付，需等待工程竣工）",
+    "core_pros": "★ 港铁黄竹坑站上盖港岛南岸第5期\n🏡【社区】大型地标综合体分期，尊享全期中央园林与旗舰会所群\n🚇【轨交】港铁黄竹坑站正上盖 / 直通（基座无缝直通黄竹坑站大堂）\n🛍️【商业】基座直达 51 万呎 THE SOUTHSIDE 地标级商场\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
+    "quantified_cons": "🎓【校网】非传统四大名校网（所属18校网，升学建议搭配优质私立或国际学校）",
     "commute_guidance": "港铁【黃竹坑站正上盖 (商场THE SOUTHSIDE直连)】\n港铁 2站达金钟 | 🚅 高铁 4站\n✈️ 机场约 34分 | 🚘 深圳湾口岸 38分*",
     "is_sold_out": false,
     "comparison_commute": {
@@ -1638,7 +1958,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 10
+    "hkp_rank": 13
   },
   {
     "name": "芳菲",
@@ -1910,7 +2230,7 @@
     },
     "stopped_units": 2,
     "is_tender_project": false,
-    "hkp_rank": 11
+    "hkp_rank": 14
   },
   {
     "name": "瑅海",
@@ -2115,15 +2435,15 @@
     "sales_control_summary": [
       {
         "layout": "2 房",
-        "unsold_count": 59,
-        "on_sale_count": 55,
+        "unsold_count": 58,
+        "on_sale_count": 58,
         "sqft_range": "346 - 510 呎",
         "price_range": "804 万 - 1258.1 万 (含招标)"
       },
       {
         "layout": "3 房",
-        "unsold_count": 23,
-        "on_sale_count": 23,
+        "unsold_count": 22,
+        "on_sale_count": 22,
         "sqft_range": "668 - 690 呎",
         "price_range": "招标"
       },
@@ -2154,6 +2474,14 @@
         "date": "2026-12-04"
       },
       {
+        "unit_name": "2座 17楼 A2室",
+        "layout": "2 房",
+        "sqft": "394 呎",
+        "price": "911 万",
+        "unit_price": "$23,123/呎",
+        "date": "2026-12-29"
+      },
+      {
         "unit_name": "2座 5楼 B2室",
         "layout": "2 房",
         "sqft": "343 呎",
@@ -2162,12 +2490,12 @@
         "date": "2026-12-23"
       },
       {
-        "unit_name": "1座 21楼 A2室",
-        "layout": "2 房",
-        "sqft": "396 呎",
-        "price": "1085 万",
-        "unit_price": "$27,399/呎",
-        "date": "2026-12-22"
+        "unit_name": "1座 23楼 A1室",
+        "layout": "3 房",
+        "sqft": "690 呎",
+        "price": "2070 万",
+        "unit_price": "$30,000/呎",
+        "date": "2026-12-26"
       },
       {
         "unit_name": "1座 22楼 A3室",
@@ -2176,14 +2504,6 @@
         "price": "1962.2 万",
         "unit_price": "$29,375/呎",
         "date": "2026-12-11"
-      },
-      {
-        "unit_name": "1座 22楼 A1室",
-        "layout": "3 房",
-        "sqft": "690 呎",
-        "price": "2026.9 万",
-        "unit_price": "$29,375/呎",
-        "date": "2026-12-07"
       }
     ],
     "min_price_wan": 804.01,
@@ -2213,26 +2533,26 @@
     "is_suspended": false,
     "stats": {
       "total": 451,
-      "sold": 367,
-      "sale": 75,
-      "priced": 6,
-      "stopped": 4,
+      "sold": 369,
+      "sale": 35,
+      "priced": 48,
+      "stopped": 0,
       "pending": 0,
-      "sold_rate": 81.4
+      "sold_rate": 81.8
     },
-    "stopped_units": 4,
+    "stopped_units": 0,
     "tower_names": [
       "第1座",
       "第2座"
     ],
     "total_units": 451,
-    "sold_units": 366,
-    "sale_units": 81,
+    "sold_units": 368,
+    "sale_units": 83,
     "is_tender_project": false,
     "main_area": "九龙中（九龙城/何文田）",
     "micro_district": "红磡及黄埔",
     "micro_district_en": "Statutory Scheme (S/K9/28)",
-    "hkp_rank": 13
+    "hkp_rank": 16
   },
   {
     "name": "逸里1号",
@@ -2745,7 +3065,7 @@
       "逸里1号"
     ],
     "is_tender_project": false,
-    "hkp_rank": 15
+    "hkp_rank": 18
   },
   {
     "name": "首岸第2期",
@@ -2758,8 +3078,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 384,
-    "sale_units": 80,
-    "sold_units": 80,
+    "sale_units": 78,
+    "sold_units": 82,
     "priced_units": 0,
     "pending_units": 384,
     "basic_price_desc": "",
@@ -2987,8 +3307,8 @@
     "sales_control_summary": [
       {
         "layout": "2 房",
-        "unsold_count": 264,
-        "on_sale_count": 74,
+        "unsold_count": 262,
+        "on_sale_count": 72,
         "sqft_range": "339 - 432 呎",
         "price_range": "658.7 万 - 993.5 万"
       },
@@ -3002,20 +3322,20 @@
     ],
     "recent_transactions": [
       {
-        "unit_name": "3座 6楼 K室",
+        "unit_name": "3座 26楼 F室",
         "layout": "2 房",
-        "sqft": "339 呎",
-        "price": "670 万",
-        "unit_price": "$19,765/呎",
-        "date": "2026-12-21"
+        "sqft": "340 呎",
+        "price": "755.8 万",
+        "unit_price": "$22,228/呎",
+        "date": "2026-12-29"
       },
       {
-        "unit_name": "3座 12楼 E室",
+        "unit_name": "3座 6楼 F室",
         "layout": "2 房",
-        "sqft": "390 呎",
-        "price": "817.6 万",
-        "unit_price": "$20,965/呎",
-        "date": "2026-12-15"
+        "sqft": "340 呎",
+        "price": "678.1 万",
+        "unit_price": "$19,945/呎",
+        "date": "2026-12-28"
       },
       {
         "unit_name": "3座 18楼 A室",
@@ -3073,16 +3393,16 @@
     "is_suspended": false,
     "stats": {
       "total": 384,
-      "sold": 80,
-      "sale": 80,
+      "sold": 82,
+      "sale": 78,
       "priced": 0,
       "stopped": 0,
       "pending": 224,
-      "sold_rate": 20.8
+      "sold_rate": 21.4
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 16
+    "hkp_rank": 19
   },
   {
     "name": "叡璟II",
@@ -3095,14 +3415,14 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 407,
-    "sale_units": 25,
-    "sold_units": 345,
+    "sale_units": 24,
+    "sold_units": 346,
     "priced_units": 0,
     "pending_units": 407,
     "basic_price_desc": "即将发售 / 待定",
     "excel_min_price_desc": "招标发售 (参考近期成交约$669.3万+)",
     "min_price_wan": 669.3,
-    "max_price_wan": 1929.3,
+    "max_price_wan": 2013.7,
     "has_price_data": true,
     "sqft_price_desc": "",
     "main_layout": "1房 - 4房",
@@ -3331,8 +3651,8 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 21,
-        "on_sale_count": 21,
+        "unsold_count": 20,
+        "on_sale_count": 20,
         "sqft_range": "628 - 730 呎",
         "price_range": "招标"
       }
@@ -3360,7 +3680,7 @@
         "sqft": "412 呎",
         "price": "997.9 万",
         "unit_price": "$24,221/呎",
-        "date": "2026-12-14"
+        "date": "2026-12-28"
       },
       {
         "unit_name": "5B座 7楼 B室",
@@ -3371,20 +3691,20 @@
         "date": "2026-10-30"
       },
       {
+        "unit_name": "5A座 3楼 A室",
+        "layout": "3 房",
+        "sqft": "685 呎",
+        "price": "2013.7 万",
+        "unit_price": "$29,397/呎",
+        "date": "2026-12-30"
+      },
+      {
         "unit_name": "5A座 39楼 B室",
         "layout": "3 房",
         "sqft": "730 呎",
         "price": "1929.3 万",
         "unit_price": "$26,429/呎",
         "date": "2026-12-16"
-      },
-      {
-        "unit_name": "5A座 38楼 B室",
-        "layout": "3 房",
-        "sqft": "730 呎",
-        "price": "1757.3 万",
-        "unit_price": "$24,073/呎",
-        "date": "2026-11-16"
       }
     ],
     "selling_points": "1、西南九龙绝版巨无霸大型发展区：华润置地打造的西南九龙核心区临海综合住宅地标，全盘分6期规划约2,200伙，是香港核心市区近年来罕见的大型整体规划品质社区。\n2、自设约10万呎华润「万象生活」高端商场：基座首度引入内地顶奢商业运营品牌“万象生活”，下楼即享高端购物、特色餐饮及生活配套，彻底颠覆传统豪宅生活配套不足体验。\n3、步行5分钟直达南昌站3站8线枢纽：步行约5分钟即达港铁南昌站，1站到西九高铁站、3站直达中环金融区及机场，无缝接轨九龙站及西九文化区，兼具艺术人文与极速通勤。",
@@ -3416,16 +3736,16 @@
     "is_suspended": false,
     "stats": {
       "total": 407,
-      "sold": 345,
-      "sale": 25,
+      "sold": 346,
+      "sale": 24,
       "priced": 0,
       "stopped": 0,
       "pending": 37,
-      "sold_rate": 84.8
+      "sold_rate": 85.0
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 17
+    "hkp_rank": 20
   },
   {
     "name": "天御第1期",
@@ -3858,7 +4178,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 18
+    "hkp_rank": 21
   },
   {
     "name": "海德园第2期",
@@ -4252,7 +4572,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 19
+    "hkp_rank": 22
   },
   {
     "name": "Miami Quay II",
@@ -4265,8 +4585,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000",
     "total_units": 571,
-    "sale_units": 82,
-    "sold_units": 126,
+    "sale_units": 81,
+    "sold_units": 127,
     "priced_units": 0,
     "pending_units": 443,
     "basic_price_desc": "1000万左右",
@@ -4677,8 +4997,8 @@
       },
       {
         "layout": "1 房",
-        "unsold_count": 193,
-        "on_sale_count": 59,
+        "unsold_count": 192,
+        "on_sale_count": 58,
         "sqft_range": "307 - 334 呎",
         "price_range": "691.9 万 - 841.7 万 (含招标)"
       },
@@ -4715,20 +5035,20 @@
         "date": "2026-05-13"
       },
       {
+        "unit_name": "6座 16楼 F室",
+        "layout": "1 房",
+        "sqft": "334 呎",
+        "price": "720 万",
+        "unit_price": "$21,557/呎",
+        "date": "2026-12-28"
+      },
+      {
         "unit_name": "6座 11楼 F室",
         "layout": "1 房",
         "sqft": "334 呎",
         "price": "714.6 万",
         "unit_price": "$21,395/呎",
         "date": "2026-12-22"
-      },
-      {
-        "unit_name": "8座 5楼 B室",
-        "layout": "1 房",
-        "sqft": "307 呎",
-        "price": "807.4 万",
-        "unit_price": "$26,300/呎",
-        "date": "2026-12-16"
       },
       {
         "unit_name": "6座 8楼 A室",
@@ -4812,16 +5132,16 @@
     "is_suspended": false,
     "stats": {
       "total": 571,
-      "sold": 126,
-      "sale": 30,
-      "priced": 52,
+      "sold": 127,
+      "sale": 31,
+      "priced": 50,
       "stopped": 2,
       "pending": 361,
-      "sold_rate": 22.1
+      "sold_rate": 22.2
     },
     "stopped_units": 2,
     "is_tender_project": false,
-    "hkp_rank": 23
+    "hkp_rank": 26
   },
   {
     "name": "Deep Water South 第6A期",
@@ -4839,8 +5159,8 @@
     "priced_units": 0,
     "pending_units": 218,
     "basic_price_desc": "3500万左右",
-    "excel_min_price_desc": "$895.84万 - $1931.92万",
-    "min_price_wan": 895.84,
+    "excel_min_price_desc": "$916.43万 - $1976.33万",
+    "min_price_wan": 916.43,
     "sqft_price_desc": "3.8万左右",
     "main_layout": "3房918呎",
     "reason": "1.港岛南区罕见的港铁黄竹坑站上盖巨型综合体项目，交通与下楼购物极便利。\n2.坐拥港岛南区的优美山海景观，同时享有传统南区豪宅圈层的阶层光环。\n3.邻近香港多所顶尖国际学校（如弘立书院、加拿大国际等），极其吸引重视国际教育的家庭。",
@@ -4886,14 +5206,14 @@
         "unsold_count": 109,
         "on_sale_count": 48,
         "sqft_range": "297 - 342 呎",
-        "price_range": "895.8 万 - 984.9 万 (含招标)"
+        "price_range": "916.4 万 - 1019.2 万 (含招标)"
       },
       {
         "layout": "2 房",
         "unsold_count": 47,
         "on_sale_count": 42,
         "sqft_range": "363 - 577 呎",
-        "price_range": "1697.5 万 - 1931.9 万 (含招标)"
+        "price_range": "1736.6 万 - 1976.3 万 (含招标)"
       },
       {
         "layout": "3 房",
@@ -4968,7 +5288,7 @@
     "primary_school_net": "18校网",
     "secondary_school_net": "南區校网",
     "school_net": "18校网 / 南區校网",
-    "max_price_wan": 1931.92,
+    "max_price_wan": 1976.33,
     "has_price_data": true,
     "building_count": 3,
     "selling_points": "1、港岛30年唯一新房地铁上盖：自带60万呎THE SOUTHSIDE大型商业配套，3站直达中环。\n2、会德丰与港铁联合匠心打造：拥有独立会所和联合会所，交楼精装品质与品牌口碑极高。\n3、紧邻多所顶尖国际名校圈：紧邻新加坡国际学校、弘立书院与加拿大国际学校，教育资源极度雄厚。",
@@ -5010,7 +5330,7 @@
     },
     "stopped_units": 19,
     "is_tender_project": false,
-    "hkp_rank": 24
+    "hkp_rank": 27
   },
   {
     "name": "映汇",
@@ -5023,13 +5343,13 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 263,
-    "sale_units": 48,
-    "sold_units": 215,
+    "sale_units": 44,
+    "sold_units": 219,
     "priced_units": 111,
     "pending_units": 152,
     "basic_price_desc": "公开价单 / 详见正式版",
-    "excel_min_price_desc": "$733.68万 - $971.64万",
-    "min_price_wan": 733.68,
+    "excel_min_price_desc": "$744.21万 - $971.64万",
+    "min_price_wan": 744.21,
     "max_price_wan": 971.64,
     "has_price_data": true,
     "sqft_price_desc": "",
@@ -5224,17 +5544,17 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 30,
-        "on_sale_count": 30,
+        "unsold_count": 28,
+        "on_sale_count": 28,
         "sqft_range": "306 - 363 呎",
-        "price_range": "733.7 万 - 943.6 万 (含招标)"
+        "price_range": "744.2 万 - 943.6 万 (含招标)"
       },
       {
         "layout": "3 房",
-        "unsold_count": 9,
-        "on_sale_count": 9,
+        "unsold_count": 7,
+        "on_sale_count": 7,
         "sqft_range": "348 - 630 呎",
-        "price_range": "857.6 万 - 971.6 万 (含招标)"
+        "price_range": "912.5 万 - 971.6 万 (含招标)"
       }
     ],
     "recent_transactions": [
@@ -5244,7 +5564,7 @@
         "sqft": "317 呎",
         "price": "710.4 万",
         "unit_price": "$22,409/呎",
-        "date": "2026-12-15"
+        "date": "2026-12-29"
       },
       {
         "unit_name": "映汇座 27楼 G室",
@@ -5255,36 +5575,36 @@
         "date": "2026-12-07"
       },
       {
-        "unit_name": "映汇座 7楼 J室",
+        "unit_name": "映汇座 25楼 E室",
         "layout": "2 房",
-        "sqft": "344 呎",
-        "price": "736 万",
-        "unit_price": "$21,396/呎",
-        "date": "2026-12-22"
+        "sqft": "362 呎",
+        "price": "902.5 万",
+        "unit_price": "$24,931/呎",
+        "date": "2026-12-30"
       },
       {
-        "unit_name": "映汇座 8楼 J室",
+        "unit_name": "映汇座 26楼 B室",
         "layout": "2 房",
-        "sqft": "344 呎",
-        "price": "736.4 万",
-        "unit_price": "$21,406/呎",
-        "date": "2026-12-19"
+        "sqft": "363 呎",
+        "price": "924.4 万",
+        "unit_price": "$25,465/呎",
+        "date": "2026-12-29"
       },
       {
-        "unit_name": "映汇座 26楼 A室",
+        "unit_name": "映汇座 29楼 F室",
         "layout": "3 房",
-        "sqft": "418 呎",
-        "price": "1096.7 万",
-        "unit_price": "$26,238/呎",
-        "date": "2026-12-01"
+        "sqft": "387 呎",
+        "price": "1246.1 万",
+        "unit_price": "$32,200/呎",
+        "date": "2026-12-29"
       },
       {
-        "unit_name": "映汇座 27楼 A室",
+        "unit_name": "映汇座 10楼 M室",
         "layout": "3 房",
-        "sqft": "418 呎",
-        "price": "1105.9 万",
-        "unit_price": "$26,457/呎",
-        "date": "2026-11-30"
+        "sqft": "386 呎",
+        "price": "857.6 万",
+        "unit_price": "$22,218/呎",
+        "date": "2026-12-26"
       }
     ],
     "selling_points": "1、九龙核心百万呎巨无霸都会重建：恒基兆业倾力打造的全港最大型私人市区重建项目之一，横跨多个街区，自设近百万平方呎立体商业步行街，生活、娱乐与社交配套完全熟透。\n2、红磡/黄埔/何文田三站环绕立体枢纽：地处九龙枢纽黄金三角，坐拥港铁红磡站（东铁线/屯马线）、黄埔站及何文田站，1站直达港岛会展/金钟，速通西九高铁站及深圳口岸。\n3、年轻新贵极度青睐的高流动性资产：打造活力轻奢时尚社区，全天候智能家居配备，户型以精品一房及两房为主，低总价入场，极其契合海外及内地高薪专才自住与高租金回报投资需求。",
@@ -5315,16 +5635,16 @@
     "is_suspended": false,
     "stats": {
       "total": 263,
-      "sold": 215,
-      "sale": 48,
+      "sold": 219,
+      "sale": 44,
       "priced": 0,
       "stopped": 0,
       "pending": 0,
-      "sold_rate": 81.7
+      "sold_rate": 83.3
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 28
+    "hkp_rank": 31
   },
   {
     "name": "启德海湾 2",
@@ -5337,8 +5657,8 @@
     "is_coming_soon": false,
     "price_tier": "1000-2000",
     "total_units": 1121,
-    "sale_units": 143,
-    "sold_units": 507,
+    "sale_units": 140,
+    "sold_units": 510,
     "priced_units": 0,
     "pending_units": 715,
     "basic_price_desc": "1200万",
@@ -5689,15 +6009,15 @@
       },
       {
         "layout": "1 房",
-        "unsold_count": 221,
-        "on_sale_count": 56,
+        "unsold_count": 219,
+        "on_sale_count": 54,
         "sqft_range": "278 - 313 呎",
         "price_range": "591.8 万 - 823.5 万"
       },
       {
         "layout": "2 房",
-        "unsold_count": 346,
-        "on_sale_count": 81,
+        "unsold_count": 345,
+        "on_sale_count": 80,
         "sqft_range": "416 - 613 呎",
         "price_range": "862.2 万 - 1218.5 万 (含招标)"
       },
@@ -5711,36 +6031,36 @@
     ],
     "recent_transactions": [
       {
-        "unit_name": "1A座 21楼 N室",
+        "unit_name": "1A座 32楼 J室",
         "layout": "1 房",
-        "sqft": "288 呎",
-        "price": "659.2 万",
-        "unit_price": "$22,889/呎",
-        "date": "2026-12-19"
+        "sqft": "305 呎",
+        "price": "687.8 万",
+        "unit_price": "$22,551/呎",
+        "date": "2026-12-28"
       },
       {
-        "unit_name": "1A座 32楼 G室",
+        "unit_name": "1A座 29楼 K室",
         "layout": "1 房",
-        "sqft": "306 呎",
-        "price": "683.3 万",
-        "unit_price": "$22,330/呎",
-        "date": "2026-12-15"
+        "sqft": "308 呎",
+        "price": "677.6 万",
+        "unit_price": "$22,000/呎",
+        "date": "2026-12-24"
       },
       {
-        "unit_name": "1C座 15楼 E室",
+        "unit_name": "1A座 8楼 L室",
         "layout": "2 房",
-        "sqft": "499 呎",
-        "price": "1136 万",
-        "unit_price": "$22,766/呎",
-        "date": "2026-12-18"
+        "sqft": "430 呎",
+        "price": "906.8 万",
+        "unit_price": "$21,088/呎",
+        "date": "2026-12-30"
       },
       {
-        "unit_name": "1A座 8楼 E室",
+        "unit_name": "1A座 11楼 C室",
         "layout": "2 房",
-        "sqft": "437 呎",
-        "price": "957.6 万",
-        "unit_price": "$21,913/呎",
-        "date": "2026-12-15"
+        "sqft": "498 呎",
+        "price": "1056.8 万",
+        "unit_price": "$21,221/呎",
+        "date": "2026-12-28"
       },
       {
         "unit_name": "1A座 8楼 A室",
@@ -5799,16 +6119,16 @@
     "is_suspended": false,
     "stats": {
       "total": 1121,
-      "sold": 507,
-      "sale": 97,
+      "sold": 510,
+      "sale": 94,
       "priced": 46,
       "stopped": 69,
       "pending": 402,
-      "sold_rate": 45.2
+      "sold_rate": 45.5
     },
     "stopped_units": 69,
     "is_tender_project": false,
-    "hkp_rank": 29
+    "hkp_rank": 32
   },
   {
     "name": "皇璇",
@@ -6090,7 +6410,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 31
+    "hkp_rank": 34
   },
   {
     "name": "Double Coast III",
@@ -6103,8 +6423,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 525,
-    "sale_units": 91,
-    "sold_units": 263,
+    "sale_units": 90,
+    "sold_units": 264,
     "priced_units": 5,
     "pending_units": 299,
     "basic_price_desc": "",
@@ -6507,8 +6827,8 @@
       },
       {
         "layout": "1 房",
-        "unsold_count": 74,
-        "on_sale_count": 64,
+        "unsold_count": 73,
+        "on_sale_count": 63,
         "sqft_range": "292 - 340 呎",
         "price_range": "592.9 万 - 732.7 万"
       },
@@ -6545,20 +6865,20 @@
         "date": "2026-10-28"
       },
       {
+        "unit_name": "1B座 31楼 H室",
+        "layout": "1 房",
+        "sqft": "322 呎",
+        "price": "677.3 万",
+        "unit_price": "$21,034/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "1B座 22楼 H室",
         "layout": "1 房",
         "sqft": "322 呎",
         "price": "662.2 万",
         "unit_price": "$20,565/呎",
         "date": "2026-12-23"
-      },
-      {
-        "unit_name": "1B座 18楼 H室",
-        "layout": "1 房",
-        "sqft": "322 呎",
-        "price": "655.6 万",
-        "unit_price": "$20,360/呎",
-        "date": "2026-12-18"
       },
       {
         "unit_name": "1A座 36楼 E室",
@@ -6641,16 +6961,16 @@
     "is_suspended": false,
     "stats": {
       "total": 525,
-      "sold": 263,
-      "sale": 41,
-      "priced": 50,
+      "sold": 264,
+      "sale": 45,
+      "priced": 45,
       "stopped": 10,
       "pending": 161,
-      "sold_rate": 50.1
+      "sold_rate": 50.3
     },
     "stopped_units": 10,
     "is_tender_project": false,
-    "hkp_rank": 33
+    "hkp_rank": 36
   },
   {
     "name": "叡璟I",
@@ -7043,7 +7363,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 34
+    "hkp_rank": 37
   },
   {
     "name": "首岸第4期",
@@ -7352,7 +7672,7 @@
     },
     "stopped_units": 36,
     "is_tender_project": false,
-    "hkp_rank": 35
+    "hkp_rank": 38
   },
   {
     "name": "海德园第1期",
@@ -7704,7 +8024,7 @@
     },
     "stopped_units": 19,
     "is_tender_project": false,
-    "hkp_rank": 36
+    "hkp_rank": 39
   },
   {
     "name": "海盈山第4B期",
@@ -7836,20 +8156,20 @@
     ],
     "recent_transactions": [
       {
+        "unit_name": "1B座 22楼 E室",
+        "layout": "2 房",
+        "sqft": "499 呎",
+        "price": "1447.6 万",
+        "unit_price": "$29,010/呎",
+        "date": "2026-12-29"
+      },
+      {
         "unit_name": "1B座 36楼 E室",
         "layout": "2 房",
         "sqft": "499 呎",
         "price": "1564.3 万",
         "unit_price": "$31,349/呎",
         "date": "2026-12-18"
-      },
-      {
-        "unit_name": "1B座 25楼 D室",
-        "layout": "2 房",
-        "sqft": "484 呎",
-        "price": "1425.5 万",
-        "unit_price": "$29,452/呎",
-        "date": "2026-12-08"
       },
       {
         "unit_name": "1B座 31楼 A室",
@@ -7933,7 +8253,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 37
+    "hkp_rank": 40
   },
   {
     "name": "应天",
@@ -8509,7 +8829,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 38
+    "hkp_rank": 41
   },
   {
     "name": "滶蕴",
@@ -8935,7 +9255,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 39
+    "hkp_rank": 42
   },
   {
     "name": "海瑅湾 I",
@@ -9195,20 +9515,20 @@
         "date": "2026-07-22"
       },
       {
-        "unit_name": "2A座 57楼 A室",
+        "unit_name": "2A座 12楼 B室",
         "layout": "2 房",
-        "sqft": "472 呎",
-        "price": "893.4 万",
-        "unit_price": "$18,929/呎",
-        "date": "2026-12-21"
+        "sqft": "599 呎",
+        "price": "1087.9 万",
+        "unit_price": "$18,162/呎",
+        "date": "2026-12-29"
       },
       {
-        "unit_name": "1B座 7楼 A室",
+        "unit_name": "2B座 70楼 E室",
         "layout": "2 房",
-        "sqft": "612 呎",
-        "price": "1148.2 万",
-        "unit_price": "$18,761/呎",
-        "date": "2026-12-17"
+        "sqft": "452 呎",
+        "price": "784.6 万",
+        "unit_price": "$17,359/呎",
+        "date": "2026-12-28"
       },
       {
         "unit_name": "2B座 56楼 B室",
@@ -9216,7 +9536,7 @@
         "sqft": "628 呎",
         "price": "1306.4 万",
         "unit_price": "$20,803/呎",
-        "date": "2026-12-14"
+        "date": "2026-12-30"
       },
       {
         "unit_name": "1A座 10楼 A室",
@@ -9275,7 +9595,7 @@
     },
     "stopped_units": 1,
     "is_tender_project": false,
-    "hkp_rank": 40
+    "hkp_rank": 43
   },
   {
     "name": "泓璟",
@@ -9288,8 +9608,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 91,
-    "sale_units": 19,
-    "sold_units": 25,
+    "sale_units": 18,
+    "sold_units": 26,
     "priced_units": 0,
     "pending_units": 54,
     "basic_price_desc": "招标发售 / 详见价单",
@@ -9458,8 +9778,8 @@
     "sales_control_summary": [
       {
         "layout": "开放式",
-        "unsold_count": 62,
-        "on_sale_count": 17,
+        "unsold_count": 61,
+        "on_sale_count": 16,
         "sqft_range": "144 - 250 呎",
         "price_range": "招标"
       },
@@ -9473,20 +9793,20 @@
     ],
     "recent_transactions": [
       {
+        "unit_name": "泓璟座 5楼 B室",
+        "layout": "开放式",
+        "sqft": "187 呎",
+        "price": "488 万",
+        "unit_price": "$26,096/呎",
+        "date": "2026-12-24"
+      },
+      {
         "unit_name": "泓璟座 7楼 A室",
         "layout": "开放式",
         "sqft": "243 呎",
         "price": "543.8 万",
         "unit_price": "$22,379/呎",
         "date": "2026-12-23"
-      },
-      {
-        "unit_name": "泓璟座 12楼 E室",
-        "layout": "开放式",
-        "sqft": "168 呎",
-        "price": "399.8 万",
-        "unit_price": "$23,798/呎",
-        "date": "2026-12-19"
       },
       {
         "unit_name": "泓璟座 25楼 C室",
@@ -9532,16 +9852,16 @@
     "is_suspended": false,
     "stats": {
       "total": 91,
-      "sold": 25,
-      "sale": 19,
+      "sold": 26,
+      "sale": 18,
       "priced": 0,
       "stopped": 0,
       "pending": 47,
-      "sold_rate": 27.5
+      "sold_rate": 28.6
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 41
+    "hkp_rank": 44
   },
   {
     "name": "首岸第3期",
@@ -9870,7 +10190,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 43
+    "hkp_rank": 46
   },
   {
     "name": "壹沐第2期",
@@ -10078,7 +10398,7 @@
         "sqft": "349 呎",
         "price": "721.8 万",
         "unit_price": "$20,682/呎",
-        "date": "2026-12-12"
+        "date": "2026-12-30"
       },
       {
         "unit_name": "2座 9楼 F室",
@@ -10153,7 +10473,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 45
+    "hkp_rank": 48
   },
   {
     "name": "The Boundary",
@@ -10553,7 +10873,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 47
+    "hkp_rank": 50
   },
   {
     "name": "博峰",
@@ -11020,7 +11340,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 49
+    "hkp_rank": 52
   },
   {
     "name": "峻誉．渣甸山",
@@ -11605,7 +11925,7 @@
     },
     "stopped_units": 31,
     "is_tender_project": true,
-    "hkp_rank": 50
+    "hkp_rank": 53
   },
   {
     "name": "PORTO",
@@ -11741,7 +12061,7 @@
         "sqft": "241 呎",
         "price": "705 万",
         "unit_price": "$29,253/呎",
-        "date": "2026-12-05"
+        "date": "2026-12-30"
       },
       {
         "unit_name": "PORTO座 26楼 B室",
@@ -11815,7 +12135,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 51
+    "hkp_rank": 54
   },
   {
     "name": "The Monet 第1期",
@@ -12284,7 +12604,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 52
+    "hkp_rank": 55
   },
   {
     "name": "The Monet 第2期",
@@ -12712,7 +13032,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 54
+    "hkp_rank": 57
   },
   {
     "name": "The Monet 第3期",
@@ -13140,7 +13460,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 55
+    "hkp_rank": 58
   },
   {
     "name": "天玺．海第2B期",
@@ -13633,7 +13953,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 57
+    "hkp_rank": 60
   },
   {
     "name": "首岸第1期",
@@ -13963,7 +14283,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 58
+    "hkp_rank": 61
   },
   {
     "name": "首汇",
@@ -13976,8 +14296,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 241,
-    "sale_units": 18,
-    "sold_units": 221,
+    "sale_units": 17,
+    "sold_units": 222,
     "priced_units": 2,
     "pending_units": 1,
     "basic_price_desc": "",
@@ -14209,7 +14529,7 @@
       }
     },
     "developer": "恒基兆业",
-    "completion_date": "预计2026年入伙",
+    "completion_date": "现楼发售 (已入伙)",
     "sales_control_summary": [
       {
         "layout": "1 房",
@@ -14234,8 +14554,8 @@
       },
       {
         "layout": "4 房",
-        "unsold_count": 9,
-        "on_sale_count": 8,
+        "unsold_count": 8,
+        "on_sale_count": 7,
         "sqft_range": "600 呎",
         "price_range": "招标"
       }
@@ -14290,20 +14610,20 @@
         "date": "2026-06-16"
       },
       {
+        "unit_name": "首汇座 18楼 A室",
+        "layout": "4 房",
+        "sqft": "600 呎",
+        "price": "1581 万",
+        "unit_price": "$26,350/呎",
+        "date": "2026-12-28"
+      },
+      {
         "unit_name": "首汇座 12楼 A室",
         "layout": "4 房",
         "sqft": "600 呎",
         "price": "1501 万",
         "unit_price": "$25,017/呎",
         "date": "2026-09-28"
-      },
-      {
-        "unit_name": "首汇座 21楼 A室",
-        "layout": "4 房",
-        "sqft": "600 呎",
-        "price": "1603 万",
-        "unit_price": "$26,717/呎",
-        "date": "2026-09-23"
       }
     ],
     "address": "寶其利街121號",
@@ -14322,14 +14642,14 @@
     "tower_names": [
       "首汇"
     ],
-    "property_type": "forward",
-    "property_type_desc": "期房 (预计2026年入伙)",
+    "property_type": "ready",
+    "property_type_desc": "现房 (现楼发售)",
     "intro_url": "https://mp.weixin.qq.com/s/szPavdQWMLhrGXT5nBjMwQ",
     "marketing_url": "https://drive.google.com/drive/folders/1rqghcwztmFTJK2d4NFZS7acWDN4iu8ES",
     "has_marketing_materials": true,
     "property_positioning": "💷 投资型产品",
-    "core_pros": "★ 红磡核心枢纽珍罕999年期地契\n🏡【社区】大型重建综合体分期，享会所与区域配套绿化\n🚇【轨交】步行约 7 分钟即达港铁何文田站（轨交通勤从容便捷）\n🛍️【商业】邻近/周边1.5km聚合黄埔天地等大型地标商圈",
-    "quantified_cons": "🎓【校网】非传统四大名校网（所属35校网，升学建议搭配优质私立或国际学校）\n⏳【交付】属预售楼花阶段（预计2026年交付，需等待工程竣工）",
+    "core_pros": "★ 红磡核心枢纽珍罕999年期地契\n🏡【社区】大型重建综合体分期，享会所与区域配套绿化\n🚇【轨交】步行约 7 分钟即达港铁何文田站（轨交通勤从容便捷）\n🛍️【商业】邻近/周边1.5km聚合黄埔天地等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
+    "quantified_cons": "🎓【校网】非传统四大名校网（所属35校网，升学建议搭配优质私立或国际学校）",
     "commute_guidance": "步行约 599米 (7分) 到何文田站\n港铁 2站达金钟 | 🚅 高铁 2站\n✈️ 机场约 28分 | 🚘 皇岗口岸 32分*",
     "is_sold_out": false,
     "comparison_commute": {
@@ -14345,16 +14665,16 @@
     "is_suspended": false,
     "stats": {
       "total": 241,
-      "sold": 221,
-      "sale": 16,
+      "sold": 222,
+      "sale": 15,
       "priced": 2,
       "stopped": 1,
       "pending": 1,
-      "sold_rate": 91.7
+      "sold_rate": 92.1
     },
     "stopped_units": 1,
     "is_tender_project": false,
-    "hkp_rank": 59
+    "hkp_rank": 62
   },
   {
     "name": "映居",
@@ -14755,7 +15075,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 62
+    "hkp_rank": 65
   },
   {
     "name": "壹沐第1期",
@@ -15024,7 +15344,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 63
+    "hkp_rank": 66
   },
   {
     "name": "海嵎",
@@ -15254,7 +15574,7 @@
         "sqft": "471 呎",
         "price": "2320 万",
         "unit_price": "$49,257/呎",
-        "date": "2026-12-11"
+        "date": "2026-12-30"
       },
       {
         "unit_name": "海嵎座 27楼 A室",
@@ -15313,7 +15633,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 64
+    "hkp_rank": 67
   },
   {
     "name": "维港．湾畔第2B期",
@@ -15326,8 +15646,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 509,
-    "sale_units": 18,
-    "sold_units": 49,
+    "sale_units": 16,
+    "sold_units": 51,
     "priced_units": 0,
     "pending_units": 465,
     "basic_price_desc": "",
@@ -15582,8 +15902,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 236,
-        "on_sale_count": 5,
+        "unsold_count": 234,
+        "on_sale_count": 3,
         "sqft_range": "434 - 570 呎",
         "price_range": "招标"
       },
@@ -15604,20 +15924,20 @@
     ],
     "recent_transactions": [
       {
-        "unit_name": "5A座 9楼 J室",
+        "unit_name": "5A座 20楼 J室",
         "layout": "2 房",
         "sqft": "555 呎",
-        "price": "1732.6 万",
-        "unit_price": "$31,218/呎",
-        "date": "2026-12-22"
+        "price": "1821.7 万",
+        "unit_price": "$32,823/呎",
+        "date": "2026-12-24"
       },
       {
-        "unit_name": "5A座 12楼 J室",
+        "unit_name": "5A座 18楼 J室",
         "layout": "2 房",
         "sqft": "555 呎",
-        "price": "1798.9 万",
-        "unit_price": "$32,413/呎",
-        "date": "2026-12-01"
+        "price": "1803.5 万",
+        "unit_price": "$32,495/呎",
+        "date": "2026-12-24"
       },
       {
         "unit_name": "5B座 16楼 D室",
@@ -15676,16 +15996,16 @@
     "is_suspended": false,
     "stats": {
       "total": 509,
-      "sold": 49,
-      "sale": 18,
+      "sold": 51,
+      "sale": 16,
       "priced": 0,
       "stopped": 0,
       "pending": 442,
-      "sold_rate": 9.6
+      "sold_rate": 10.0
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 65
+    "hkp_rank": 68
   },
   {
     "name": "Deep Water South 第6B期",
@@ -15843,7 +16163,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 68
+    "hkp_rank": 71
   },
   {
     "name": "悦麓",
@@ -16123,7 +16443,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 69
+    "hkp_rank": 72
   },
   {
     "name": "天御第2期",
@@ -16545,7 +16865,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 70
+    "hkp_rank": 73
   },
   {
     "name": "雅盈峰",
@@ -16954,7 +17274,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 71
+    "hkp_rank": 74
   },
   {
     "name": "嘉居．天后",
@@ -17155,7 +17475,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 72
+    "hkp_rank": 75
   },
   {
     "name": "璟南",
@@ -17465,318 +17785,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 73
-  },
-  {
-    "name": "VAU Residence",
-    "region": "九龙",
-    "district": "何文田",
-    "lat": 22.319,
-    "lng": 114.174554,
-    "sell_status": "on_sale",
-    "sell_status_cn": "出售中",
-    "is_coming_soon": false,
-    "price_tier": "",
-    "total_units": 165,
-    "sale_units": 8,
-    "sold_units": 157,
-    "priced_units": 1,
-    "pending_units": 0,
-    "basic_price_desc": "",
-    "excel_min_price_desc": "$800.53万 - $1508.33万",
-    "min_price_wan": 800.53,
-    "sqft_price_desc": "",
-    "main_layout": "",
-    "reason": "",
-    "mainland_selling_points": "1、何文田自由道万科品质轻奢地标：万科香港倾心打造，坐落何文田传统豪宅区自由道11号，步行约7分钟即达港铁旺角东站，立体交通通达全港。\n2、南欧复古轻奢美学与多功能会所：融入南欧度假庄园设计风格，配备「Club VAU」精品会所及户外空中花园，户型开间方正，配置智能化家居。\n3、顶尖34名校网加持与高投资收益：位处九龙34名校网与九龙城名校圈，学区资源雄厚，深受港漂中产及本地陪读家庭青睐，租赁承接力与租金回报卓越。",
-    "nearest_mtr": {
-      "nearest_mtr_id": "mtr_mong_kok_east",
-      "nearest_mtr_name": "旺角東站 (東鐵綫)",
-      "nearest_mtr_cn": "旺角東",
-      "nearest_mtr_en": "Mong Kok East",
-      "nearest_mtr_lines": "東鐵綫",
-      "nearest_mtr_lat": 22.3221,
-      "nearest_mtr_lng": 114.1722,
-      "dist_straight_m": 421,
-      "dist_walk_m": 606,
-      "walk_time_min": 7.3,
-      "route_geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            114.174589,
-            22.318921
-          ],
-          [
-            114.174638,
-            22.31894
-          ],
-          [
-            114.174676,
-            22.318954
-          ],
-          [
-            114.174211,
-            22.320079
-          ],
-          [
-            114.17384,
-            22.320011
-          ],
-          [
-            114.173772,
-            22.319997
-          ],
-          [
-            114.173759,
-            22.320056
-          ],
-          [
-            114.173742,
-            22.320121
-          ],
-          [
-            114.173809,
-            22.32013
-          ],
-          [
-            114.173796,
-            22.320174
-          ],
-          [
-            114.173766,
-            22.32021
-          ],
-          [
-            114.173688,
-            22.320205
-          ],
-          [
-            114.173627,
-            22.320197
-          ],
-          [
-            114.173619,
-            22.320185
-          ],
-          [
-            114.17329,
-            22.32013
-          ],
-          [
-            114.172764,
-            22.320041
-          ],
-          [
-            114.172741,
-            22.320102
-          ],
-          [
-            114.172679,
-            22.320262
-          ],
-          [
-            114.172671,
-            22.320282
-          ],
-          [
-            114.172663,
-            22.320303
-          ],
-          [
-            114.172594,
-            22.320486
-          ],
-          [
-            114.172568,
-            22.320551
-          ],
-          [
-            114.172629,
-            22.320573
-          ],
-          [
-            114.17248,
-            22.32099
-          ],
-          [
-            114.172416,
-            22.321062
-          ],
-          [
-            114.172196,
-            22.321644
-          ],
-          [
-            114.172265,
-            22.32166
-          ],
-          [
-            114.172323,
-            22.321691
-          ],
-          [
-            114.172369,
-            22.321732
-          ],
-          [
-            114.172396,
-            22.321816
-          ],
-          [
-            114.172415,
-            22.322079
-          ],
-          [
-            114.172289,
-            22.322096
-          ],
-          [
-            114.172204,
-            22.322115
-          ]
-        ]
-      }
-    },
-    "developer": "万科香港",
-    "completion_date": "现楼发售 (已入伙)",
-    "sales_control_summary": [
-      {
-        "layout": "开放式",
-        "unsold_count": 2,
-        "on_sale_count": 2,
-        "sqft_range": "209 - 210 呎",
-        "price_range": "招标"
-      },
-      {
-        "layout": "1 房",
-        "unsold_count": 5,
-        "on_sale_count": 5,
-        "sqft_range": "264 - 283 呎",
-        "price_range": "800.5 万 - 948.3 万 (含招标)"
-      },
-      {
-        "layout": "3 房",
-        "unsold_count": 1,
-        "on_sale_count": 1,
-        "sqft_range": "499 呎",
-        "price_range": "1508.3 万"
-      }
-    ],
-    "recent_transactions": [
-      {
-        "unit_name": "VAU Residence座 7楼 G室",
-        "layout": "开放式",
-        "sqft": "211 呎",
-        "price": "609.5 万",
-        "unit_price": "$28,886/呎",
-        "date": "2026-08-24"
-      },
-      {
-        "unit_name": "VAU Residence座 27楼 E室",
-        "layout": "开放式",
-        "sqft": "209 呎",
-        "price": "618.4 万",
-        "unit_price": "$29,589/呎",
-        "date": "2026-06-02"
-      },
-      {
-        "unit_name": "VAU Residence座 16楼 C室",
-        "layout": "1 房",
-        "sqft": "264 呎",
-        "price": "792.6 万",
-        "unit_price": "$30,023/呎",
-        "date": "2026-10-20"
-      },
-      {
-        "unit_name": "VAU Residence座 19楼 B室",
-        "layout": "1 房",
-        "sqft": "277 呎",
-        "price": "785.3 万",
-        "unit_price": "$28,350/呎",
-        "date": "2026-06-15"
-      },
-      {
-        "unit_name": "VAU Residence座 26楼 F室",
-        "layout": "2 房",
-        "sqft": "384 呎",
-        "price": "1164.3 万",
-        "unit_price": "$30,320/呎",
-        "date": "2026-04-28"
-      },
-      {
-        "unit_name": "VAU Residence座 22楼 H室",
-        "layout": "2 房",
-        "sqft": "388 呎",
-        "price": "874.6 万",
-        "unit_price": "$22,541/呎",
-        "date": "2026-01-26"
-      },
-      {
-        "unit_name": "VAU Residence座 28楼 G室",
-        "layout": "3 房",
-        "sqft": "499 呎",
-        "price": "1696.6 万",
-        "unit_price": "$34,000/呎",
-        "date": "2025-07-15"
-      },
-      {
-        "unit_name": "VAU Residence座 27楼 G室",
-        "layout": "3 房",
-        "sqft": "499 呎",
-        "price": "1272.3 万",
-        "unit_price": "$25,497/呎",
-        "date": "2025-07-11"
-      }
-    ],
-    "address": "自由道11號",
-    "main_area": "九龙中（九龙城/何文田）",
-    "micro_district": "何文田及加多利山",
-    "micro_district_en": "Ho Man Tin & Kadoorie Hill",
-    "plan_id": "OZP-S-K7-24",
-    "primary_school_net": "34校网",
-    "secondary_school_net": "九龍城校网",
-    "school_net": "34校网 / 九龍城校网",
-    "max_price_wan": 1508.33,
-    "has_price_data": true,
-    "building_count": 1,
-    "selling_points": "1、何文田自由道万科品质轻奢地标：万科香港倾心打造，坐落何文田传统豪宅区自由道11号，步行约7分钟即达港铁旺角东站，立体交通通达全港。\n2、南欧复古轻奢美学与多功能会所：融入南欧度假庄园设计风格，配备「Club VAU」精品会所及户外空中花园，户型开间方正，配置智能化家居。\n3、顶尖34名校网加持与高投资收益：位处九龙34名校网与九龙城名校圈，学区资源雄厚，深受港漂中产及本地陪读家庭青睐，租赁承接力与租金回报卓越。",
-    "tower_count": 1,
-    "tower_names": [
-      "VAU Residence"
-    ],
-    "property_type": "ready",
-    "property_type_desc": "现房 (现楼发售)",
-    "marketing_url": "https://drive.google.com/drive/folders/1xK0Y6--v6NFAd64ec81IsHvwOU7o978u",
-    "has_marketing_materials": false,
-    "property_positioning": "💷 投资型产品",
-    "core_pros": "★ 何文田自由道万科品质轻奢地标\n🚇【轨交】步行约 7 分钟即达港铁旺角東站（轨交通勤从容便捷）\n🎓【名校】全港顶尖 34 名校网，享传统公立名校优质升学梯队\n🛍️【商业】邻近/周边1.5km聚合MOKO 新世纪广场等大型地标商圈\n🔑【交付】现楼发售（即买即住 / 即时收租，实景所见即所得）",
-    "quantified_cons": "🏢【社区】属单幢精致物业，公用绿化及大型会所相对小巧",
-    "commute_guidance": "步行约 606米 (7分) 到旺角東站\n港铁 2站达金钟 | 🚅 高铁 2站\n✈️ 机场约 28分 | 🚘 皇岗口岸 28分*",
-    "is_sold_out": false,
-    "comparison_commute": {
-      "line1": "步行约 606米 (7分) 到旺角東站",
-      "line2": "港铁 2站达金钟 | 🚅 高铁 2站",
-      "line3": "✈️ 机场约 28分 | 🚘 皇岗口岸 28分*"
-    },
-    "community_type": "E",
-    "community_type_name": "市区单幢精致物业",
-    "is_community": false,
-    "parent_community": "VAU Residence",
-    "volume_format": "single",
-    "is_suspended": false,
-    "stats": {
-      "total": 165,
-      "sold": 157,
-      "sale": 7,
-      "priced": 1,
-      "stopped": 0,
-      "pending": 0,
-      "sold_rate": 95.2
-    },
-    "stopped_units": 0,
-    "is_tender_project": false,
-    "hkp_rank": 75
+    "hkp_rank": 76
   },
   {
     "name": "天玺．海第1期",
@@ -17789,7 +17798,7 @@
     "is_coming_soon": false,
     "price_tier": "1亿以上",
     "total_units": 256,
-    "sale_units": 14,
+    "sale_units": 16,
     "sold_units": 110,
     "priced_units": 0,
     "pending_units": 117,
@@ -18229,7 +18238,7 @@
       {
         "layout": "4 房",
         "unsold_count": 94,
-        "on_sale_count": 13,
+        "on_sale_count": 15,
         "sqft_range": "1089 - 4608 呎",
         "price_range": "招标"
       }
@@ -18297,15 +18306,15 @@
     "stats": {
       "total": 256,
       "sold": 110,
-      "sale": 14,
+      "sale": 16,
       "priced": 0,
-      "stopped": 15,
+      "stopped": 13,
       "pending": 117,
       "sold_rate": 43.0
     },
-    "stopped_units": 15,
+    "stopped_units": 13,
     "is_tender_project": true,
-    "hkp_rank": 77
+    "hkp_rank": 78
   },
   {
     "name": "天玺．天第2期",
@@ -18319,7 +18328,7 @@
     "price_tier": "10000+",
     "total_units": 584,
     "sale_units": 65,
-    "sold_units": 288,
+    "sold_units": 289,
     "priced_units": 44,
     "pending_units": 232,
     "basic_price_desc": "1亿左右",
@@ -18446,7 +18455,7 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 101,
+        "unsold_count": 100,
         "on_sale_count": 13,
         "sqft_range": "443 - 612 呎",
         "price_range": "1275.4 万 (含招标)"
@@ -18484,20 +18493,20 @@
         "date": "2025-12-23"
       },
       {
+        "unit_name": "1座 15楼 A5室",
+        "layout": "2 房",
+        "sqft": "612 呎",
+        "price": "2163.1 万",
+        "unit_price": "$35,345/呎",
+        "date": "2026-12-29"
+      },
+      {
         "unit_name": "1座 6楼 A2室",
         "layout": "2 房",
         "sqft": "450 呎",
         "price": "1492.9 万",
         "unit_price": "$33,176/呎",
         "date": "2026-12-23"
-      },
-      {
-        "unit_name": "1座 22楼 A5室",
-        "layout": "2 房",
-        "sqft": "612 呎",
-        "price": "2316 万",
-        "unit_price": "$37,843/呎",
-        "date": "2026-12-17"
       },
       {
         "unit_name": "1座 5楼 B8室",
@@ -18571,16 +18580,16 @@
     "is_suspended": false,
     "stats": {
       "total": 584,
-      "sold": 291,
+      "sold": 292,
       "sale": 25,
       "priced": 40,
-      "stopped": 21,
+      "stopped": 20,
       "pending": 210,
-      "sold_rate": 49.8
+      "sold_rate": 50.0
     },
-    "stopped_units": 21,
+    "stopped_units": 20,
     "is_tender_project": false,
-    "hkp_rank": 78
+    "hkp_rank": 79
   },
   {
     "name": "柏蔚森 II",
@@ -19097,7 +19106,7 @@
     },
     "stopped_units": 2,
     "is_tender_project": false,
-    "hkp_rank": 81
+    "hkp_rank": 82
   },
   {
     "name": "启德海湾 1",
@@ -19567,7 +19576,7 @@
     },
     "stopped_units": 26,
     "is_tender_project": false,
-    "hkp_rank": 83
+    "hkp_rank": 84
   },
   {
     "name": "维港．湾畔第1A期",
@@ -19580,8 +19589,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 635,
-    "sale_units": 55,
-    "sold_units": 197,
+    "sale_units": 54,
+    "sold_units": 198,
     "priced_units": 17,
     "pending_units": 433,
     "basic_price_desc": "",
@@ -19836,8 +19845,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 222,
-        "on_sale_count": 50,
+        "unsold_count": 221,
+        "on_sale_count": 49,
         "sqft_range": "426 - 548 呎",
         "price_range": "1193.1 万 - 1594.6 万 (含招标)"
       },
@@ -19874,20 +19883,20 @@
         "date": "2026-07-16"
       },
       {
+        "unit_name": "1C座 18楼 A室",
+        "layout": "2 房",
+        "sqft": "451 呎",
+        "price": "1320.5 万",
+        "unit_price": "$29,279/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "1C座 9楼 A室",
         "layout": "2 房",
         "sqft": "451 呎",
         "price": "1268.6 万",
         "unit_price": "$28,129/呎",
         "date": "2026-12-22"
-      },
-      {
-        "unit_name": "1C座 2楼 A室",
-        "layout": "2 房",
-        "sqft": "451 呎",
-        "price": "1182.3 万",
-        "unit_price": "$26,215/呎",
-        "date": "2026-12-17"
       },
       {
         "unit_name": "1A座 23楼 B室",
@@ -19947,16 +19956,16 @@
     "is_suspended": false,
     "stats": {
       "total": 635,
-      "sold": 197,
-      "sale": 45,
+      "sold": 198,
+      "sale": 44,
       "priced": 10,
       "stopped": 0,
       "pending": 383,
-      "sold_rate": 31.0
+      "sold_rate": 31.2
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 84
+    "hkp_rank": 85
   },
   {
     "name": "Woodis",
@@ -20356,7 +20365,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 85
+    "hkp_rank": 86
   },
   {
     "name": "维港．湾畔第1B期",
@@ -20837,7 +20846,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 90
+    "hkp_rank": 91
   },
   {
     "name": "天泷",
@@ -20851,7 +20860,7 @@
     "price_tier": "5000-10000",
     "total_units": 566,
     "sale_units": 31,
-    "sold_units": 323,
+    "sold_units": 322,
     "priced_units": 0,
     "pending_units": 214,
     "basic_price_desc": "最低4000万左右",
@@ -21288,9 +21297,9 @@
       },
       {
         "layout": "4 房",
-        "unsold_count": 54,
+        "unsold_count": 55,
         "on_sale_count": 19,
-        "sqft_range": "1173 - 1677 呎",
+        "sqft_range": "1173 - 1942 呎",
         "price_range": "招标"
       }
     ],
@@ -21374,16 +21383,16 @@
     "is_suspended": false,
     "stats": {
       "total": 566,
-      "sold": 323,
+      "sold": 322,
       "sale": 31,
       "priced": 0,
       "stopped": 3,
-      "pending": 209,
-      "sold_rate": 57.1
+      "pending": 210,
+      "sold_rate": 56.9
     },
     "stopped_units": 3,
     "is_tender_project": true,
-    "hkp_rank": 92
+    "hkp_rank": 93
   },
   {
     "name": "The Haddon",
@@ -21731,7 +21740,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 96
+    "hkp_rank": 97
   },
   {
     "name": "瑧博",
@@ -21933,7 +21942,7 @@
     "property_type": "forward",
     "property_type_desc": "期房 (预计2027年入伙)",
     "is_tender_project": false,
-    "hkp_rank": 97
+    "hkp_rank": 98
   },
   {
     "name": "Blue Coast II",
@@ -22099,7 +22108,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 98
+    "hkp_rank": 99
   },
   {
     "name": "Beacon Peak 第1期",
@@ -22772,7 +22781,7 @@
     },
     "stopped_units": 17,
     "is_tender_project": false,
-    "hkp_rank": 100
+    "hkp_rank": 101
   },
   {
     "name": "花语海第1期",
@@ -23213,7 +23222,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 101
+    "hkp_rank": 102
   },
   {
     "name": "The Henley II",
@@ -23477,7 +23486,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 102
+    "hkp_rank": 103
   },
   {
     "name": "滶晨",
@@ -23734,7 +23743,7 @@
     },
     "stopped_units": 3,
     "is_tender_project": true,
-    "hkp_rank": 104
+    "hkp_rank": 105
   },
   {
     "name": "The Henley I",
@@ -23747,8 +23756,8 @@
     "is_coming_soon": false,
     "price_tier": "2000-5000万",
     "total_units": 479,
-    "sale_units": 71,
-    "sold_units": 406,
+    "sale_units": 70,
+    "sold_units": 407,
     "priced_units": 32,
     "pending_units": 0,
     "basic_price_desc": "2400万左右",
@@ -23887,8 +23896,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 61,
-        "on_sale_count": 59,
+        "unsold_count": 60,
+        "on_sale_count": 58,
         "sqft_range": "546 - 550 呎",
         "price_range": "1640.6 万 - 1963.4 万"
       },
@@ -23934,20 +23943,20 @@
         "date": "2026-06-24"
       },
       {
+        "unit_name": "2座 28楼 C室",
+        "layout": "2 房",
+        "sqft": "550 呎",
+        "price": "1867.8 万",
+        "unit_price": "$33,961/呎",
+        "date": "2026-12-29"
+      },
+      {
         "unit_name": "2座 33楼 B室",
         "layout": "2 房",
         "sqft": "550 呎",
         "price": "1913.9 万",
         "unit_price": "$34,798/呎",
         "date": "2026-11-20"
-      },
-      {
-        "unit_name": "2座 22楼 C室",
-        "layout": "2 房",
-        "sqft": "550 呎",
-        "price": "1835 万",
-        "unit_price": "$33,364/呎",
-        "date": "2026-08-26"
       },
       {
         "unit_name": "2座 6楼 A室",
@@ -24009,16 +24018,16 @@
     "is_suspended": false,
     "stats": {
       "total": 479,
-      "sold": 407,
-      "sale": 61,
+      "sold": 408,
+      "sale": 60,
       "priced": 10,
       "stopped": 2,
       "pending": 0,
-      "sold_rate": 85.0
+      "sold_rate": 85.2
     },
     "stopped_units": 2,
     "is_tender_project": false,
-    "hkp_rank": 106
+    "hkp_rank": 107
   },
   {
     "name": "南首",
@@ -24263,7 +24272,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 107
+    "hkp_rank": 108
   },
   {
     "name": "花语海第2期",
@@ -24720,7 +24729,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 110
+    "hkp_rank": 111
   },
   {
     "name": "海盈山第4A期",
@@ -24956,7 +24965,7 @@
     },
     "stopped_units": 18,
     "is_tender_project": false,
-    "hkp_rank": 112
+    "hkp_rank": 113
   },
   {
     "name": "Double Coast I",
@@ -25499,7 +25508,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 113
+    "hkp_rank": 114
   },
   {
     "name": "天玺．海第2A期",
@@ -26008,7 +26017,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 114
+    "hkp_rank": 115
   },
   {
     "name": "傲华",
@@ -26255,7 +26264,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 115
+    "hkp_rank": 116
   },
   {
     "name": "天玺．天",
@@ -26540,7 +26549,7 @@
     },
     "stopped_units": 19,
     "is_tender_project": false,
-    "hkp_rank": 116
+    "hkp_rank": 117
   },
   {
     "name": "101 Kings Road",
@@ -26788,7 +26797,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 121
+    "hkp_rank": 122
   },
   {
     "name": "维港．双钻",
@@ -27334,7 +27343,7 @@
     },
     "stopped_units": 1,
     "is_tender_project": false,
-    "hkp_rank": 123
+    "hkp_rank": 124
   },
   {
     "name": "FINNIE",
@@ -27488,7 +27497,7 @@
     "property_type": "ready",
     "property_type_desc": "现房 (现楼发售)",
     "is_tender_project": false,
-    "hkp_rank": 124
+    "hkp_rank": 125
   },
   {
     "name": "名钻",
@@ -27501,7 +27510,7 @@
     "is_coming_soon": false,
     "price_tier": "2000-5000",
     "total_units": 80,
-    "sale_units": 3,
+    "sale_units": 4,
     "sold_units": 75,
     "priced_units": 0,
     "pending_units": 2,
@@ -27723,7 +27732,7 @@
       {
         "layout": "3 房",
         "unsold_count": 4,
-        "on_sale_count": 2,
+        "on_sale_count": 3,
         "sqft_range": "671 - 1083 呎",
         "price_range": "招标"
       },
@@ -27809,15 +27818,15 @@
     "stats": {
       "total": 80,
       "sold": 75,
-      "sale": 3,
+      "sale": 4,
       "priced": 0,
       "stopped": 0,
-      "pending": 2,
+      "pending": 1,
       "sold_rate": 93.8
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 125
+    "hkp_rank": 126
   },
   {
     "name": "Miami Quay I",
@@ -28304,20 +28313,20 @@
         "date": "2026-12-08"
       },
       {
+        "unit_name": "3座 29楼 A室",
+        "layout": "3 房",
+        "sqft": "620 呎",
+        "price": "1586.6 万",
+        "unit_price": "$25,590/呎",
+        "date": "2026-12-29"
+      },
+      {
         "unit_name": "3座 26楼 A室",
         "layout": "3 房",
         "sqft": "620 呎",
         "price": "1567.7 万",
         "unit_price": "$25,285/呎",
         "date": "2026-12-22"
-      },
-      {
-        "unit_name": "3座 29楼 A室",
-        "layout": "3 房",
-        "sqft": "620 呎",
-        "price": "1586.6 万",
-        "unit_price": "$25,590/呎",
-        "date": "2026-11-30"
       },
       {
         "unit_name": "1座 30楼 A室",
@@ -28378,7 +28387,7 @@
     },
     "stopped_units": 1,
     "is_tender_project": false,
-    "hkp_rank": 126
+    "hkp_rank": 127
   },
   {
     "name": "太子道西233号",
@@ -28634,7 +28643,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 127
+    "hkp_rank": 128
   },
   {
     "name": "Upper Central",
@@ -29041,7 +29050,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 129
+    "hkp_rank": 130
   },
   {
     "name": "海璇 II (第2B-3期)",
@@ -29277,7 +29286,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 130
+    "hkp_rank": 131
   },
   {
     "name": "Elize Park",
@@ -29458,7 +29467,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 131
+    "hkp_rank": 132
   },
   {
     "name": "沄璟",
@@ -29471,8 +29480,8 @@
     "is_coming_soon": false,
     "price_tier": "1亿以上",
     "total_units": 582,
-    "sale_units": 67,
-    "sold_units": 500,
+    "sale_units": 70,
+    "sold_units": 499,
     "priced_units": 40,
     "pending_units": 11,
     "basic_price_desc": "1.3亿起",
@@ -29735,15 +29744,15 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 18,
-        "on_sale_count": 18,
+        "unsold_count": 19,
+        "on_sale_count": 19,
         "sqft_range": "509 - 577 呎",
         "price_range": "1039.4 万 - 1219.7 万 (含招标)"
       },
       {
         "layout": "4 房",
         "unsold_count": 36,
-        "on_sale_count": 21,
+        "on_sale_count": 23,
         "sqft_range": "1870 - 4850 呎",
         "price_range": "招标"
       }
@@ -29861,15 +29870,15 @@
     "stats": {
       "total": 582,
       "sold": 500,
-      "sale": 38,
+      "sale": 41,
       "priced": 29,
       "stopped": 6,
-      "pending": 9,
+      "pending": 7,
       "sold_rate": 85.9
     },
     "stopped_units": 6,
     "is_tender_project": false,
-    "hkp_rank": 132
+    "hkp_rank": 133
   },
   {
     "name": "柏蔚森 I",
@@ -30426,7 +30435,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 134
+    "hkp_rank": 135
   },
   {
     "name": "海璇 II",
@@ -30662,7 +30671,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": true,
-    "hkp_rank": 136
+    "hkp_rank": 137
   },
   {
     "name": "朗贤峰第IIB期",
@@ -30940,7 +30949,7 @@
     },
     "stopped_units": 25,
     "is_tender_project": false,
-    "hkp_rank": 137
+    "hkp_rank": 138
   },
   {
     "name": "柏蔚森 III",
@@ -30953,8 +30962,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 264,
-    "sale_units": 25,
-    "sold_units": 231,
+    "sale_units": 24,
+    "sold_units": 232,
     "priced_units": 0,
     "pending_units": 18,
     "basic_price_desc": "",
@@ -31369,8 +31378,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 19,
-        "on_sale_count": 16,
+        "unsold_count": 18,
+        "on_sale_count": 15,
         "sqft_range": "382 - 395 呎",
         "price_range": "招标"
       },
@@ -31400,20 +31409,20 @@
         "date": "2026-07-16"
       },
       {
+        "unit_name": "1座 19楼 B室",
+        "layout": "2 房",
+        "sqft": "382 呎",
+        "price": "961 万",
+        "unit_price": "$25,157/呎",
+        "date": "2026-12-29"
+      },
+      {
         "unit_name": "1座 15楼 B室",
         "layout": "2 房",
         "sqft": "382 呎",
         "price": "913.4 万",
         "unit_price": "$23,911/呎",
         "date": "2026-10-08"
-      },
-      {
-        "unit_name": "1座 9楼 L室",
-        "layout": "2 房",
-        "sqft": "390 呎",
-        "price": "842.2 万",
-        "unit_price": "$21,595/呎",
-        "date": "2026-08-20"
       },
       {
         "unit_name": "1座 2楼 A室",
@@ -31470,16 +31479,16 @@
     "is_suspended": false,
     "stats": {
       "total": 264,
-      "sold": 231,
-      "sale": 25,
+      "sold": 232,
+      "sale": 24,
       "priced": 0,
       "stopped": 0,
       "pending": 8,
-      "sold_rate": 87.5
+      "sold_rate": 87.9
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 138
+    "hkp_rank": 139
   },
   {
     "name": "Henley Park",
@@ -31775,7 +31784,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 139
+    "hkp_rank": 140
   },
   {
     "name": "隆敍",
@@ -32157,7 +32166,7 @@
     },
     "stopped_units": 0,
     "is_tender_project": false,
-    "hkp_rank": 140
+    "hkp_rank": 141
   },
   {
     "name": "晋环",
@@ -32791,19 +32800,19 @@
         "date": "2026-05-28"
       },
       {
-        "unit_name": "1A座 21楼 B室",
-        "layout": "4 房",
-        "sqft": "1267 呎",
-        "price": "4307.8 万",
-        "unit_price": "$34,000/呎",
-        "date": "2026-12-07"
-      },
-      {
         "unit_name": "1A座 20楼 A室",
         "layout": "4 房",
         "sqft": "1263 呎",
         "price": "4193.2 万",
         "unit_price": "$33,200/呎",
+        "date": "2026-12-29"
+      },
+      {
+        "unit_name": "1A座 21楼 B室",
+        "layout": "4 房",
+        "sqft": "1267 呎",
+        "price": "4307.8 万",
+        "unit_price": "$34,000/呎",
         "date": "2026-12-07"
       }
     ],
@@ -38716,8 +38725,8 @@
     "is_coming_soon": false,
     "price_tier": "5000-10000",
     "total_units": 447,
-    "sale_units": 33,
-    "sold_units": 398,
+    "sale_units": 30,
+    "sold_units": 401,
     "priced_units": 2,
     "pending_units": 25,
     "basic_price_desc": "7000万左右",
@@ -38816,8 +38825,8 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 41,
-        "on_sale_count": 25,
+        "unsold_count": 38,
+        "on_sale_count": 22,
         "sqft_range": "925 - 1116 呎",
         "price_range": "招标"
       },
@@ -38847,6 +38856,14 @@
         "date": "2025-05-30"
       },
       {
+        "unit_name": "2A座 7楼 C室",
+        "layout": "2 房",
+        "sqft": "593 呎",
+        "price": "1826.5 万",
+        "unit_price": "$30,801/呎",
+        "date": "2026-12-24"
+      },
+      {
         "unit_name": "2A座 5楼 C室",
         "layout": "2 房",
         "sqft": "593 呎",
@@ -38855,28 +38872,20 @@
         "date": "2026-12-16"
       },
       {
-        "unit_name": "2A座 7楼 C室",
-        "layout": "2 房",
-        "sqft": "593 呎",
-        "price": "1826.5 万",
-        "unit_price": "$30,801/呎",
-        "date": "2026-12-09"
+        "unit_name": "1A座 3楼 D室",
+        "layout": "3 房",
+        "sqft": "996 呎",
+        "price": "3187.2 万",
+        "unit_price": "$32,000/呎",
+        "date": "2026-12-30"
       },
       {
-        "unit_name": "2A座 19楼 D室",
+        "unit_name": "2A座 16楼 D室",
         "layout": "3 房",
         "sqft": "992 呎",
-        "price": "3521.6 万",
-        "unit_price": "$35,500/呎",
-        "date": "2026-12-23"
-      },
-      {
-        "unit_name": "2A座 25楼 A室",
-        "layout": "3 房",
-        "sqft": "997 呎",
-        "price": "3788.6 万",
-        "unit_price": "$38,000/呎",
-        "date": "2026-12-22"
+        "price": "3372.8 万",
+        "unit_price": "$34,000/呎",
+        "date": "2026-12-30"
       },
       {
         "unit_name": "1A座 28楼 A室",
@@ -38936,12 +38945,12 @@
     "is_suspended": false,
     "stats": {
       "total": 447,
-      "sold": 398,
-      "sale": 33,
+      "sold": 401,
+      "sale": 30,
       "priced": 0,
       "stopped": 0,
       "pending": 16,
-      "sold_rate": 89.0
+      "sold_rate": 89.7
     },
     "stopped_units": 0,
     "is_tender_project": true,
@@ -41343,8 +41352,8 @@
     "is_coming_soon": false,
     "price_tier": "2000-5000万",
     "total_units": 404,
-    "sale_units": 49,
-    "sold_units": 301,
+    "sale_units": 48,
+    "sold_units": 302,
     "priced_units": 10,
     "pending_units": 52,
     "basic_price_desc": "2400万左右",
@@ -41497,8 +41506,8 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 43,
-        "on_sale_count": 27,
+        "unsold_count": 42,
+        "on_sale_count": 26,
         "sqft_range": "776 - 778 呎",
         "price_range": "2075.7 万 - 2324.8 万 (含招标)"
       }
@@ -41553,20 +41562,20 @@
         "date": "2024-04-16"
       },
       {
+        "unit_name": "3B座 23楼 A室",
+        "layout": "3 房",
+        "sqft": "778 呎",
+        "price": "2549.2 万",
+        "unit_price": "$32,766/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "3B座 25楼 A室",
         "layout": "3 房",
         "sqft": "778 呎",
         "price": "2479.8 万",
         "unit_price": "$31,874/呎",
         "date": "2026-12-19"
-      },
-      {
-        "unit_name": "3A座 28楼 A室",
-        "layout": "3 房",
-        "sqft": "776 呎",
-        "price": "2578.8 万",
-        "unit_price": "$33,232/呎",
-        "date": "2026-11-24"
       }
     ],
     "address": "沐泰街7號",
@@ -41609,12 +41618,12 @@
     "is_suspended": false,
     "stats": {
       "total": 404,
-      "sold": 301,
-      "sale": 39,
+      "sold": 302,
+      "sale": 38,
       "priced": 10,
       "stopped": 2,
       "pending": 52,
-      "sold_rate": 74.5
+      "sold_rate": 74.8
     },
     "stopped_units": 2,
     "is_tender_project": false,
@@ -45351,13 +45360,13 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 172,
-    "sale_units": 3,
+    "sale_units": 1,
     "sold_units": 167,
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$673.6万+)",
-    "min_price_wan": 673.6,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$804.8万+)",
+    "min_price_wan": 804.8,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -45458,9 +45467,9 @@
       {
         "layout": "开放式",
         "unsold_count": 2,
-        "on_sale_count": 2,
+        "on_sale_count": 0,
         "sqft_range": "233 - 235 呎",
-        "price_range": "招标"
+        "price_range": "待定/详见价单"
       },
       {
         "layout": "1 房",
@@ -45582,10 +45591,10 @@
     "stats": {
       "total": 172,
       "sold": 167,
-      "sale": 3,
+      "sale": 1,
       "priced": 0,
       "stopped": 2,
-      "pending": 0,
+      "pending": 2,
       "sold_rate": 97.1
     },
     "stopped_units": 2,
@@ -47456,7 +47465,7 @@
         "sqft": "534 呎",
         "price": "1894.3 万",
         "unit_price": "$35,474/呎",
-        "date": "2026-11-26"
+        "date": "2026-12-29"
       },
       {
         "unit_name": "128 Waterloo座 20楼 F室",
@@ -50029,7 +50038,7 @@
     "price_tier": "2000-5000",
     "total_units": 401,
     "sale_units": 4,
-    "sold_units": 376,
+    "sold_units": 377,
     "priced_units": 0,
     "pending_units": 47,
     "basic_price_desc": "2房1800万左右、3房2500万起",
@@ -50304,7 +50313,7 @@
       },
       {
         "layout": "3 房",
-        "unsold_count": 22,
+        "unsold_count": 21,
         "on_sale_count": 4,
         "sqft_range": "1251 - 1747 呎",
         "price_range": "招标"
@@ -50335,19 +50344,19 @@
         "date": "2026-09-23"
       },
       {
+        "unit_name": "5座 3楼 A室",
+        "layout": "3 房",
+        "sqft": "1399 呎",
+        "price": "3231.7 万",
+        "unit_price": "$23,100/呎",
+        "date": "2026-12-29"
+      },
+      {
         "unit_name": "1座 9楼 C室",
         "layout": "3 房",
         "sqft": "1251 呎",
         "price": "2783.5 万",
         "unit_price": "$22,250/呎",
-        "date": "2026-12-15"
-      },
-      {
-        "unit_name": "5座 10楼 B室",
-        "layout": "3 房",
-        "sqft": "1398 呎",
-        "price": "3495 万",
-        "unit_price": "$25,000/呎",
         "date": "2026-12-15"
       },
       {
@@ -50375,7 +50384,7 @@
     "primary_school_net": "34校网",
     "secondary_school_net": "九龍城校网",
     "school_net": "34校网 / 九龍城校网",
-    "max_price_wan": 3605.68,
+    "max_price_wan": 3495.0,
     "has_price_data": true,
     "building_count": 6,
     "selling_points": "1、何文田核心传统豪宅区现楼大宅：坐落九龙传统老牌豪宅常盛街17号，背靠何文田半山清幽环境，现楼发售，实景大宅所见即所得，出入皆为低调富豪与专业精英。\n2、全盘纯大户型设计与极高实用率：主打近900至逾2,500平方呎中大户型及复式大宅，全户型开间阔绰实用，楼底高旷，配设豪华住客双会所及室内恒温泳池，居住舒适度极高。\n3、34名校网加持与区域极高性价比：位处九龙34名校网核心圈，名校资源丰富；相较同区其他铁路上盖项目，单价具极强竞争力，是家庭自住与名校配置的优质选择。",
@@ -50411,12 +50420,12 @@
     "is_suspended": false,
     "stats": {
       "total": 401,
-      "sold": 376,
+      "sold": 377,
       "sale": 4,
       "priced": 0,
       "stopped": 1,
-      "pending": 20,
-      "sold_rate": 93.8
+      "pending": 19,
+      "sold_rate": 94.0
     },
     "stopped_units": 1,
     "is_tender_project": true,
@@ -51861,13 +51870,13 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 54,
-    "sale_units": 1,
-    "sold_units": 24,
+    "sale_units": 0,
+    "sold_units": 25,
     "priced_units": 0,
     "pending_units": 34,
     "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$2.13亿+)",
-    "min_price_wan": 21348.26,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$1.75亿+)",
+    "min_price_wan": 17476.5,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -52305,10 +52314,10 @@
       },
       {
         "layout": "4 房",
-        "unsold_count": 22,
-        "on_sale_count": 1,
+        "unsold_count": 21,
+        "on_sale_count": 0,
         "sqft_range": "3407 - 12566 呎",
-        "price_range": "招标"
+        "price_range": "待定/详见价单"
       }
     ],
     "recent_transactions": [
@@ -52329,20 +52338,20 @@
         "date": "2020-11-27"
       },
       {
+        "unit_name": "2座 9楼 C室",
+        "layout": "4 房",
+        "sqft": "4214 呎",
+        "price": "2.65 亿",
+        "unit_price": "$63,000/呎",
+        "date": "2026-12-28"
+      },
+      {
         "unit_name": "2座 17楼 C室",
         "layout": "4 房",
         "sqft": "4214 呎",
         "price": "2.95 亿",
         "unit_price": "$70,000/呎",
         "date": "2026-12-11"
-      },
-      {
-        "unit_name": "1座 15楼 B室",
-        "layout": "4 房",
-        "sqft": "3641 呎",
-        "price": "2.60 亿",
-        "unit_price": "$71,409/呎",
-        "date": "2026-11-24"
       }
     ],
     "address": "深水灣徑8號",
@@ -52353,7 +52362,7 @@
     "primary_school_net": "18校网",
     "secondary_school_net": "南區校网",
     "school_net": "18校网 / 南區校网",
-    "max_price_wan": 29498.0,
+    "max_price_wan": 60544.0,
     "has_price_data": true,
     "building_count": 3,
     "selling_points": "1、港岛南区深水湾径超级隐秘纯豪宅：中信泰富倾力打造，坐落港岛南区深水湾径8号高尚地段，背靠寿臣山，面向深水湾，群山环抱，风水绝佳，私密性与尊贵感极强。\n2、全盘纯大户型奢宅与顶级绿色建筑认证：全盘提供约2,800至7,700平方呎超大分层及复式大宅，全户型开间恢宏，获LEED金级及WELL等多项国际顶级绿色健康建筑认证。\n3、顶级富豪圈层与无可挑剔的传世属性：深水湾历来是香港顶级富豪世家扎根之地，项目安保严密、出入尊崇，买家皆为商界领袖与两地显赫家族，具备无可替代的资产传世价值。",
@@ -52386,12 +52395,12 @@
     "is_suspended": false,
     "stats": {
       "total": 54,
-      "sold": 24,
-      "sale": 1,
+      "sold": 25,
+      "sale": 0,
       "priced": 0,
       "stopped": 0,
       "pending": 29,
-      "sold_rate": 44.4
+      "sold_rate": 46.3
     },
     "stopped_units": 0,
     "is_tender_project": true,
@@ -53187,13 +53196,13 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 514,
-    "sale_units": 1,
+    "sale_units": 0,
     "sold_units": 512,
     "priced_units": 0,
     "pending_units": 1,
     "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$1300万+)",
-    "min_price_wan": 1300.0,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$380万+)",
+    "min_price_wan": 380.0,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -53425,9 +53434,9 @@
       {
         "layout": "3 房",
         "unsold_count": 2,
-        "on_sale_count": 1,
+        "on_sale_count": 0,
         "sqft_range": "509 - 632 呎",
-        "price_range": "招标"
+        "price_range": "待定/详见价单"
       }
     ],
     "recent_transactions": [
@@ -53536,10 +53545,10 @@
     "stats": {
       "total": 514,
       "sold": 512,
-      "sale": 1,
+      "sale": 0,
       "priced": 0,
       "stopped": 0,
-      "pending": 1,
+      "pending": 2,
       "sold_rate": 99.6
     },
     "stopped_units": 0,
@@ -56311,7 +56320,7 @@
         "sqft": "2206 呎",
         "price": "9806.4 万",
         "unit_price": "$44,453/呎",
-        "date": "2026-12-21"
+        "date": "2026-12-28"
       },
       {
         "unit_name": "尚璟座 11楼 B室",
@@ -64985,24 +64994,24 @@
     "is_suspended": false,
     "stats": {
       "total": 139,
-      "sold": 107,
-      "sale": 26,
-      "priced": 6,
+      "sold": 108,
+      "sale": 31,
+      "priced": 0,
       "stopped": 0,
       "pending": 0,
-      "sold_rate": 77.0
+      "sold_rate": 77.7
     },
     "stopped_units": 0,
     "is_sold_out": false,
     "price_tier": "",
     "total_units": 139,
-    "sale_units": 32,
-    "sold_units": 107,
+    "sale_units": 31,
+    "sold_units": 108,
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
-    "excel_min_price_desc": "招标发售 (参考近期成交约$429.19万+)",
-    "min_price_wan": 429.19,
+    "excel_min_price_desc": "招标发售 (参考近期成交约$429万+)",
+    "min_price_wan": 429.0,
     "sqft_price_desc": "",
     "main_layout": "",
     "reason": "",
@@ -65026,8 +65035,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 3,
-        "on_sale_count": 3,
+        "unsold_count": 2,
+        "on_sale_count": 2,
         "sqft_range": "357 呎",
         "price_range": "招标"
       },
@@ -65041,52 +65050,52 @@
     ],
     "recent_transactions": [
       {
-        "unit_name": "太子壹号座 28楼 F室",
+        "unit_name": "太子壹号座 8楼 G室",
+        "layout": "开放式",
+        "sqft": "215 呎",
+        "price": "429 万",
+        "unit_price": "$19,953/呎",
+        "date": "2026-12-29"
+      },
+      {
+        "unit_name": "太子壹号座 26楼 F室",
         "layout": "开放式",
         "sqft": "205 呎",
-        "price": "467.6 万",
-        "unit_price": "$22,810/呎",
-        "date": "2026-12-22"
+        "price": "453.8 万",
+        "unit_price": "$22,137/呎",
+        "date": "2026-12-23"
       },
       {
-        "unit_name": "太子壹号座 27楼 F室",
-        "layout": "开放式",
-        "sqft": "205 呎",
-        "price": "466.6 万",
-        "unit_price": "$22,761/呎",
-        "date": "2026-12-22"
-      },
-      {
-        "unit_name": "太子壹号座 10楼 E室",
+        "unit_name": "太子壹号座 8楼 D室",
         "layout": "1 房",
-        "sqft": "265 呎",
-        "price": "535.9 万",
-        "unit_price": "$20,223/呎",
-        "date": "2026-12-22"
+        "sqft": "271 呎",
+        "price": "549.1 万",
+        "unit_price": "$20,262/呎",
+        "date": "2026-12-28"
       },
       {
-        "unit_name": "太子壹号座 12楼 E室",
+        "unit_name": "太子壹号座 9楼 F室",
         "layout": "1 房",
-        "sqft": "357 呎",
-        "price": "722.8 万",
-        "unit_price": "$20,246/呎",
-        "date": "2026-12-21"
+        "sqft": "301 呎",
+        "price": "599.4 万",
+        "unit_price": "$19,914/呎",
+        "date": "2026-12-27"
       },
       {
-        "unit_name": "太子壹号座 22楼 E室",
+        "unit_name": "太子壹号座 25楼 E室",
         "layout": "2 房",
         "sqft": "357 呎",
-        "price": "784.2 万",
-        "unit_price": "$21,966/呎",
-        "date": "2026-12-22"
+        "price": "800 万",
+        "unit_price": "$22,409/呎",
+        "date": "2026-12-27"
       },
       {
-        "unit_name": "太子壹号座 16楼 E室",
+        "unit_name": "太子壹号座 27楼 E室",
         "layout": "2 房",
         "sqft": "357 呎",
-        "price": "749.1 万",
-        "unit_price": "$20,983/呎",
-        "date": "2026-12-15"
+        "price": "831.4 万",
+        "unit_price": "$23,289/呎",
+        "date": "2026-12-23"
       },
       {
         "unit_name": "太子壹号座 16楼 D室",
@@ -65426,8 +65435,8 @@
     "is_coming_soon": false,
     "price_tier": "",
     "total_units": 98,
-    "sale_units": 7,
-    "sold_units": 76,
+    "sale_units": 6,
+    "sold_units": 77,
     "priced_units": 0,
     "pending_units": 0,
     "basic_price_desc": "",
@@ -65634,8 +65643,8 @@
       },
       {
         "layout": "2 房",
-        "unsold_count": 15,
-        "on_sale_count": 7,
+        "unsold_count": 14,
+        "on_sale_count": 6,
         "sqft_range": "527 呎",
         "price_range": "969.5 万 - 1070.9 万"
       },
@@ -65665,20 +65674,20 @@
         "date": "2014-12-09"
       },
       {
+        "unit_name": "远晴座 21楼 D室",
+        "layout": "2 房",
+        "sqft": "527 呎",
+        "price": "1029.1 万",
+        "unit_price": "$19,528/呎",
+        "date": "2026-12-23"
+      },
+      {
         "unit_name": "远晴座 30楼 D室",
         "layout": "2 房",
         "sqft": "527 呎",
         "price": "1114.4 万",
         "unit_price": "$21,146/呎",
         "date": "2026-12-04"
-      },
-      {
-        "unit_name": "远晴座 11楼 D室",
-        "layout": "2 房",
-        "sqft": "527 呎",
-        "price": "950.4 万",
-        "unit_price": "$18,034/呎",
-        "date": "2026-12-01"
       }
     ],
     "address": "筲箕灣東大街23號",
@@ -65719,12 +65728,12 @@
     "is_suspended": false,
     "stats": {
       "total": 98,
-      "sold": 76,
-      "sale": 7,
+      "sold": 77,
+      "sale": 6,
       "priced": 0,
       "stopped": 14,
       "pending": 1,
-      "sold_rate": 77.6
+      "sold_rate": 78.6
     },
     "stopped_units": 14,
     "is_tender_project": false,
@@ -74062,7 +74071,7 @@
         "sqft": "821 呎",
         "price": "2651.8 万",
         "unit_price": "$32,300/呎",
-        "date": "2026-12-10"
+        "date": "2026-12-29"
       },
       {
         "unit_name": "吉喆座 30楼 A室",
